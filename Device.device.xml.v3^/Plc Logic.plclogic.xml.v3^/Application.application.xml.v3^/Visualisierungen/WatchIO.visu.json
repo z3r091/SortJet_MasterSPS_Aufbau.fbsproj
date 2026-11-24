@@ -1,0 +1,144 @@
+{
+	"v3Meta": {
+		"objectGuid": "816be53c-0614-4189-87ea-3a536f63af05"
+	},
+	"visuVersion": "4.11.0.0",
+	"visuProfileVersion": "4.10.0.0",
+	"elementList": [
+		{
+			"element": {"name":"GenElemInst_0","type":"rectangle","elementId":0},
+			"properties": {
+				"position": {"x":10,"y":10,"width":250,"height":100,"angle":0},
+				"center": {"x":135,"y":60},
+				"colors": {
+					"normalColors": {
+						"frameColor": {"color":"RGBA(0,0,0,255)"},
+						"fillColor": {"color":"RGBA(255,0,0,255)"}
+					},
+					"alarmColors": {
+						"frameColor": {"color":"RGBA(0,0,0,255)"},
+						"fillColor": {"color":"RGBA(0,255,0,255)"}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {"text":"WatchIO Nummer:\n\n%d","id":"1923"}
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"font": {"family":"Arial","size":9,"style":"Regular","fontColor":{"color":"RGBA(0,0,0,255)"}}
+				},
+				"textVariables": {
+					"text": "VISU_VARS.wgVISUWatchIONr"
+				},
+				"colorVariables": {
+					"toggleColor": "VISU_VARS.bgVISUWatchIOAktiv"
+				}
+			},
+			"inputConfiguration": {
+				"inputEvents": [
+					{
+						"event": "onMouseDown",
+						"actions": [
+							{
+								"action": "writeVariable",
+								"params": {
+									"inputType": "Edit",
+									"useTextOutputVariable": true,
+									"min": "0",
+									"max": "2500",
+									"passwordField": false,
+									"positionToOpenInputDialog": "useGlobalSetting"
+								}
+							}
+						]
+					}
+				]
+			}
+		},
+		{
+			"element": {"name":"GenElemInst_1","type":"rectangle","elementId":1},
+			"properties": {
+				"position": {"x":10,"y":120,"width":250,"height":40,"angle":0},
+				"center": {"x":135,"y":140},
+				"colors": {
+					"normalColors": {
+						"frameColor": {"color":"RGBA(0,0,0,255)"},
+						"fillColor": {"color":"RGBA(255,255,255,255)"}
+					},
+					"alarmColors": {
+						"frameColor": {"color":"RGBA(0,0,0,255)"},
+						"fillColor": {"color":"RGBA(255,255,255,255)"}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {"text":"Set WatchIO","id":"1927"}
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"font": {"family":"Arial","size":9,"style":"Regular","fontColor":{"color":"RGBA(0,0,0,255)"}}
+				}
+			},
+			"inputConfiguration": {
+				"tap": {
+					"variable": "VISU_VARS.bgVISUSetWatchIO"
+				}
+			}
+		},
+		{
+			"element": {"name":"GenElemInst_2","type":"rectangle","elementId":2},
+			"properties": {
+				"position": {"x":270,"y":10,"width":185,"height":35,"angle":0},
+				"center": {"x":363,"y":28},
+				"colors": {
+					"normalColors": {
+						"frameColor": {"color":"RGBA(0,0,0,255)"},
+						"fillColor": {"color":"RGBA(0,0,0,255)"}
+					},
+					"alarmColors": {
+						"frameColor": {"color":"RGBA(0,0,0,255)"},
+						"fillColor": {"color":"RGBA(0,0,0,255)"}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {"text":"Fehler auslösen","id":"1931"}
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"font": {"family":"Arial","size":8.25,"style":"Regular","fontColor":{"color":"RGBA(255,255,255,255)"}}
+				}
+			},
+			"inputConfiguration": {
+				"tap": {
+					"variable": "VISU_VARS.bgVISUFehlerAusloesen"
+				}
+			}
+		}
+	],
+	"visuSizeManager": {
+		"sizes": [
+			{
+				"version": 2,
+				"width": 456,
+				"height": 161
+			}
+		]
+	}
+}

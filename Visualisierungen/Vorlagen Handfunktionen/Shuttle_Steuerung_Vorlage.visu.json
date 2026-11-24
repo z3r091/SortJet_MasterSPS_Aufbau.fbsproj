@@ -1,0 +1,735 @@
+{
+	"v3Meta": {
+		"objectGuid": "22b485e8-e118-4994-952a-dae7e8417f7e",
+		"properties": {
+			"_3S.CoDeSys.LanguageModelManager.BuildProperty": "<?xml version=\"1.0\" encoding=\"utf-8\"?><Single xml:space=\"preserve\" Type=\"{24568a24-c491-472c-a21f-ee5d33859fab}\" Method=\"IArchivable\"><Single Name=\"MemoryReserveForOnlineChange\" Type=\"int\">0</Single><Single Name=\"ExcludeFromBuild\" Type=\"bool\">False</Single><Single Name=\"External\" Type=\"bool\">False</Single><Single Name=\"EnableSystemCall\" Type=\"bool\">False</Single><Single Name=\"CompilerDefines\" Type=\"string\"></Single><Single Name=\"LinkAlways\" Type=\"bool\">False</Single><Array Name=\"Undefines\" Type=\"string\" /></Single>"
+		}
+	},
+	"visuVersion": "4.11.0.0",
+	"visuProfileVersion": "4.10.0.0",
+	"interface": [
+		"VAR_IN_OUT",
+		"<TAB>wStationsnummer : WORD;",
+		"<TAB>",
+		"END_VAR"
+	],
+	"elementList": [
+		{
+			"element": {"name":"GenElemInst_157","type":"rectangle","elementId":98},
+			"properties": {
+				"position": {"x":0,"y":0,"width":300,"height":45,"angle":0},
+				"center": {"x":150,"y":23},
+				"colors": {
+					"normalColors": {
+						"frameColor": {"color":"RGBA(0,0,0,255)"},
+						"fillColor": {"color":"RGBA(255,255,0,255)"}
+					},
+					"alarmColors": {
+						"frameColor": {"color":"RGBA(0,0,0,255)"},
+						"fillColor": {"color":"RGBA(0,255,0,255)"}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {"text":"Shuttle %i","id":"1055"}
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"font": {"family":"Arial","size":9,"style":"Regular","fontColor":{"color":"RGBA(0,0,0,255)"}}
+				},
+				"textVariables": {
+					"text": "wStationsnummer"
+				},
+				"colorVariables": {
+					"toggleColor": "Globale_Bausteine.aShuttle[wStationsnummer].Querfahrt.bpVerfahrfreigabe"
+				}
+			}
+		},
+		{
+			"element": {"name":"GenElemInst_158","type":"rectangle","elementId":100},
+			"properties": {
+				"position": {"x":0,"y":130,"width":210,"height":35,"angle":0},
+				"center": {"x":105,"y":148},
+				"colors": {
+					"normalColors": {
+						"frameColor": {"color":"RGBA(0,0,0,255)"},
+						"fillColor": {"color":"RGBA(255,255,0,255)"}
+					},
+					"alarmColors": {
+						"frameColor": {"color":"RGBA(0,0,0,255)"},
+						"fillColor": {"color":"RGBA(255,255,255,255)"}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {"text":"Zielposition: %f","id":"3361"}
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"font": {"family":"Arial","size":9,"style":"Regular","fontColor":{"color":"RGBA(0,0,0,255)"}}
+				},
+				"textVariables": {
+					"text": "Globale_Bausteine.aShuttle[wStationsnummer].Querfahrt.rpDestinationPosition"
+				}
+			},
+			"inputConfiguration": {
+				"inputEvents": [
+					{
+						"event": "onMouseDown",
+						"actions": [
+							{
+								"action": "writeVariable",
+								"params": {
+									"inputType": "Edit",
+									"useTextOutputVariable": true,
+									"passwordField": false,
+									"positionToOpenInputDialog": "useGlobalSetting"
+								}
+							}
+						]
+					}
+				]
+			}
+		},
+		{
+			"element": {"name":"GenElemInst_159","type":"rectangle","elementId":102},
+			"properties": {
+				"position": {"x":0,"y":330,"width":300,"height":35,"angle":0},
+				"center": {"x":150,"y":348},
+				"colors": {
+					"normalColors": {
+						"frameColor": {"color":"RGBA(0,0,0,255)"},
+						"fillColor": {"color":"RGBA(255,128,0,255)"}
+					},
+					"alarmColors": {
+						"frameColor": {"color":"RGBA(0,0,0,255)"},
+						"fillColor": {"color":"RGBA(255,0,0,255)"}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {"text":"!!! START !!!","id":"3368"}
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"font": {"family":"Arial","size":9,"style":"Regular","fontColor":{"color":"RGBA(0,0,0,255)"}}
+				},
+				"colorVariables": {
+					"toggleColor": "VISU_VARS.bgVISUVerfahreShuttle[wStationsnummer]"
+				}
+			},
+			"inputConfiguration": {
+				"toggle": {
+					"variable": "VISU_VARS.bgVISUVerfahreShuttle[wStationsnummer]"
+				}
+			}
+		},
+		{
+			"element": {"name":"GenElemInst_160","type":"rectangle","elementId":104},
+			"properties": {
+				"position": {"x":0,"y":170,"width":210,"height":35,"angle":0},
+				"center": {"x":105,"y":188},
+				"colors": {
+					"normalColors": {
+						"frameColor": {"color":"RGBA(0,0,0,255)"},
+						"fillColor": {"color":"RGBA(255,255,0,255)"}
+					},
+					"alarmColors": {
+						"frameColor": {"color":"RGBA(0,0,0,255)"},
+						"fillColor": {"color":"RGBA(255,255,255,255)"}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {"text":"Geschwindigkeit: %f","id":"369"}
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"font": {"family":"Arial","size":9,"style":"Regular","fontColor":{"color":"RGBA(0,0,0,255)"}}
+				},
+				"textVariables": {
+					"text": "pgAntriebe[apgInfoShuttleQuerfahrt[wStationsnummer].wAchsID].rpGeschwindigkeit"
+				}
+			},
+			"inputConfiguration": {
+				"inputEvents": [
+					{
+						"event": "onMouseDown",
+						"actions": [
+							{
+								"action": "writeVariable",
+								"params": {
+									"inputType": "Edit",
+									"useTextOutputVariable": true,
+									"passwordField": false,
+									"positionToOpenInputDialog": "useGlobalSetting"
+								}
+							}
+						]
+					}
+				]
+			}
+		},
+		{
+			"element": {"name":"GenElemInst_161","type":"rectangle","elementId":106},
+			"properties": {
+				"position": {"x":0,"y":210,"width":210,"height":35,"angle":0},
+				"center": {"x":105,"y":228},
+				"colors": {
+					"normalColors": {
+						"frameColor": {"color":"RGBA(0,0,0,255)"},
+						"fillColor": {"color":"RGBA(255,255,0,255)"}
+					},
+					"alarmColors": {
+						"frameColor": {"color":"RGBA(0,0,0,255)"},
+						"fillColor": {"color":"RGBA(255,255,255,255)"}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {"text":"Beschleunigung: %f","id":"370"}
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"font": {"family":"Arial","size":9,"style":"Regular","fontColor":{"color":"RGBA(0,0,0,255)"}}
+				},
+				"textVariables": {
+					"text": "pgAntriebe[apgInfoShuttleQuerfahrt[wStationsnummer].wAchsID].rpBeschleunigung"
+				}
+			},
+			"inputConfiguration": {
+				"inputEvents": [
+					{
+						"event": "onMouseDown",
+						"actions": [
+							{
+								"action": "writeVariable",
+								"params": {
+									"inputType": "Edit",
+									"useTextOutputVariable": true,
+									"passwordField": false,
+									"positionToOpenInputDialog": "useGlobalSetting"
+								}
+							}
+						]
+					}
+				]
+			}
+		},
+		{
+			"element": {"name":"GenElemInst_162","type":"rectangle","elementId":108},
+			"properties": {
+				"position": {"x":0,"y":250,"width":210,"height":35,"angle":0},
+				"center": {"x":105,"y":268},
+				"colors": {
+					"normalColors": {
+						"frameColor": {"color":"RGBA(0,0,0,255)"},
+						"fillColor": {"color":"RGBA(255,255,0,255)"}
+					},
+					"alarmColors": {
+						"frameColor": {"color":"RGBA(0,0,0,255)"},
+						"fillColor": {"color":"RGBA(255,255,255,255)"}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {"text":"Verzögerung: %f","id":"371"}
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"font": {"family":"Arial","size":9,"style":"Regular","fontColor":{"color":"RGBA(0,0,0,255)"}}
+				},
+				"textVariables": {
+					"text": "pgAntriebe[apgInfoShuttleQuerfahrt[wStationsnummer].wAchsID].rpVerzoegerung"
+				}
+			},
+			"inputConfiguration": {
+				"inputEvents": [
+					{
+						"event": "onMouseDown",
+						"actions": [
+							{
+								"action": "writeVariable",
+								"params": {
+									"inputType": "Edit",
+									"useTextOutputVariable": true,
+									"passwordField": false,
+									"positionToOpenInputDialog": "useGlobalSetting"
+								}
+							}
+						]
+					}
+				]
+			}
+		},
+		{
+			"element": {"name":"GenElemInst_163","type":"rectangle","elementId":110},
+			"properties": {
+				"position": {"x":215,"y":130,"width":85,"height":25,"angle":0},
+				"center": {"x":258,"y":143},
+				"colors": {
+					"normalColors": {
+						"frameColor": {"color":"RGBA(0,0,0,255)"},
+						"fillColor": {"color":"RGBA(255,255,255,255)"}
+					},
+					"alarmColors": {
+						"frameColor": {"color":"RGBA(0,0,0,255)"},
+						"fillColor": {"color":"RGBA(255,255,255,255)"}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {"text":"Hand +","id":"372"}
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"font": {"family":"Arial","size":9,"style":"Regular","fontColor":{"color":"RGBA(0,0,0,255)"}}
+				}
+			},
+			"inputConfiguration": {
+				"tap": {
+					"variable": "VISU_VARS.bgVISUQuerfahrtVor[wStationsnummer]"
+				}
+			}
+		},
+		{
+			"element": {"name":"GenElemInst_164","type":"rectangle","elementId":112},
+			"properties": {
+				"position": {"x":215,"y":160,"width":85,"height":25,"angle":0},
+				"center": {"x":258,"y":173},
+				"colors": {
+					"normalColors": {
+						"frameColor": {"color":"RGBA(0,0,0,255)"},
+						"fillColor": {"color":"RGBA(255,255,255,255)"}
+					},
+					"alarmColors": {
+						"frameColor": {"color":"RGBA(0,0,0,255)"},
+						"fillColor": {"color":"RGBA(255,255,255,255)"}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {"text":"Hand -","id":"373"}
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"font": {"family":"Arial","size":9,"style":"Regular","fontColor":{"color":"RGBA(0,0,0,255)"}}
+				}
+			},
+			"inputConfiguration": {
+				"tap": {
+					"variable": "VISU_VARS.bgVISUQuerfahrtZurueck[wStationsnummer]"
+				}
+			}
+		},
+		{
+			"element": {"name":"GenElemInst_165","type":"rectangle","elementId":114},
+			"properties": {
+				"position": {"x":215,"y":190,"width":85,"height":25,"angle":0},
+				"center": {"x":258,"y":203},
+				"colors": {
+					"normalColors": {
+						"frameColor": {"color":"RGBA(0,0,0,255)"},
+						"fillColor": {"color":"RGBA(255,255,255,255)"}
+					},
+					"alarmColors": {
+						"frameColor": {"color":"RGBA(0,0,0,255)"},
+						"fillColor": {"color":"RGBA(255,255,255,255)"}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {"text":"REF","id":"374"}
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"font": {"family":"Arial","size":9,"style":"Regular","fontColor":{"color":"RGBA(0,0,0,255)"}}
+				}
+			},
+			"inputConfiguration": {
+				"tap": {
+					"variable": "VISU_VARS.bgVISUQuerfahrtReferenz[wStationsnummer]"
+				}
+			}
+		},
+		{
+			"element": {"name":"GenElemInst_166","type":"rectangle","elementId":116},
+			"properties": {
+				"position": {"x":0,"y":75,"width":100,"height":45,"angle":0},
+				"center": {"x":50,"y":98},
+				"colors": {
+					"normalColors": {
+						"frameColor": {"color":"RGBA(0,0,0,255)"},
+						"fillColor": {"color":"RGBA(0,255,0,255)"}
+					},
+					"alarmColors": {
+						"frameColor": {"color":"RGBA(0,0,0,255)"},
+						"fillColor": {"color":"RGBA(255,0,0,255)"}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {"text":"Querfahrt","id":"1922"}
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"font": {"family":"Arial","size":9,"style":"Bold","fontColor":{"color":"RGBA(0,0,0,255)"}}
+				},
+				"colorVariables": {
+					"toggleColor": "Global_Vars.gbFlashbit05sec AND .aShuttle[wStationsnummer].Querfahrt.bpFehler"
+				}
+			}
+		},
+		{
+			"element": {"name":"GenElemInst_167","type":"rectangle","elementId":118},
+			"properties": {
+				"position": {"x":100,"y":105,"width":200,"height":15,"angle":0},
+				"center": {"x":200,"y":113},
+				"colors": {
+					"normalColors": {
+						"frameColor": {"color":"RGBA(0,0,0,255)"},
+						"fillColor": {"color":"RGBA(255,255,128,255)"}
+					},
+					"alarmColors": {
+						"frameColor": {"color":"RGBA(0,0,0,255)"},
+						"fillColor": {"color":"RGBA(255,255,255,255)"}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {"text":"Position: %5.2f","id":"36"}
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"font": {"family":"Arial","size":6.75,"style":"Regular","fontColor":{"color":"RGBA(0,0,0,255)"}}
+				},
+				"textVariables": {
+					"text": "Globale_Bausteine.aShuttle[wStationsnummer].Querfahrt.rpAktPosition"
+				}
+			}
+		},
+		{
+			"element": {"name":"GenElemInst_168","type":"rectangle","elementId":120},
+			"properties": {
+				"position": {"x":100,"y":30,"width":200,"height":15,"angle":0},
+				"center": {"x":200,"y":38},
+				"colors": {
+					"normalColors": {
+						"frameColor": {"color":"RGBA(0,0,0,255)"},
+						"fillColor": {"color":"RGBA(255,255,128,255)"}
+					},
+					"alarmColors": {
+						"frameColor": {"color":"RGBA(0,0,0,255)"},
+						"fillColor": {"color":"RGBA(255,255,255,255)"}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {"text":"Geschw: %5.2f","id":"376"}
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"font": {"family":"Arial","size":6.75,"style":"Regular","fontColor":{"color":"RGBA(0,0,0,255)"}}
+				},
+				"textVariables": {
+					"text": "Globale_Bausteine.aShuttle[wStationsnummer].Querfahrt.rpAktSpeed"
+				}
+			}
+		},
+		{
+			"element": {"name":"GenElemInst_169","type":"rectangle","elementId":122},
+			"properties": {
+				"position": {"x":100,"y":75,"width":200,"height":15,"angle":0},
+				"center": {"x":200,"y":83},
+				"colors": {
+					"normalColors": {
+						"frameColor": {"color":"RGBA(0,0,0,255)"},
+						"fillColor": {"color":"RGBA(0,255,0,255)"}
+					},
+					"alarmColors": {
+						"frameColor": {"color":"RGBA(0,0,0,255)"},
+						"fillColor": {"color":"RGBA(255,0,0,255)"}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {"text":"Max Endschalter","id":"1929"}
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"font": {"family":"Arial","size":6.75,"style":"Regular","fontColor":{"color":"RGBA(0,0,0,255)"}}
+				},
+				"colorVariables": {
+					"toggleColor": "pgAntriebe[apgInfoShuttleQuerfahrt[wStationsnummer].wAchsID].bpMaxSchalterBelegt"
+				}
+			}
+		},
+		{
+			"element": {"name":"GenElemInst_170","type":"rectangle","elementId":124},
+			"properties": {
+				"position": {"x":100,"y":90,"width":200,"height":15,"angle":0},
+				"center": {"x":200,"y":98},
+				"colors": {
+					"normalColors": {
+						"frameColor": {"color":"RGBA(0,0,0,255)"},
+						"fillColor": {"color":"RGBA(0,255,0,255)"}
+					},
+					"alarmColors": {
+						"frameColor": {"color":"RGBA(0,0,0,255)"},
+						"fillColor": {"color":"RGBA(255,0,0,255)"}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {"text":"Min Endschalter","id":"1937"}
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"font": {"family":"Arial","size":6.75,"style":"Regular","fontColor":{"color":"RGBA(0,0,0,255)"}}
+				},
+				"colorVariables": {
+					"toggleColor": "pgAntriebe[apgInfoShuttleQuerfahrt[wStationsnummer].wAchsID].bpMinSchalterBelegt"
+				}
+			}
+		},
+		{
+			"element": {"name":"GenElemInst_172","type":"rectangle","elementId":128},
+			"properties": {
+				"position": {"x":215,"y":220,"width":85,"height":25,"angle":0},
+				"center": {"x":258,"y":233},
+				"colors": {
+					"normalColors": {
+						"frameColor": {"color":"RGBA(0,0,0,255)"},
+						"fillColor": {"color":"RGBA(255,255,255,255)"}
+					},
+					"alarmColors": {
+						"frameColor": {"color":"RGBA(0,0,0,255)"},
+						"fillColor": {"color":"RGBA(255,0,0,255)"}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {"text":"Reset","id":"43"}
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"font": {"family":"Arial","size":9,"style":"Regular","fontColor":{"color":"RGBA(0,0,0,255)"}}
+				},
+				"colorVariables": {
+					"toggleColor": "(StationBasisParameter.starrShuttleBasisParameter[wStationsnummer].bReset OR .starrShuttleBasisParameter[wStationsnummer].bFehler) <> 0"
+				}
+			},
+			"inputConfiguration": {
+				"tap": {
+					"variable": "StationBasisParameter.starrShuttleBasisParameter[wStationsnummer].bReset"
+				}
+			}
+		},
+		{
+			"element": {"name":"GenElemInst_173","type":"rectangle","elementId":130},
+			"properties": {
+				"position": {"x":0,"y":60,"width":300,"height":15,"angle":0},
+				"center": {"x":150,"y":68},
+				"colors": {
+					"normalColors": {
+						"frameColor": {"color":"RGBA(0,0,0,255)"},
+						"fillColor": {"color":"RGBA(0,255,0,255)"}
+					},
+					"alarmColors": {
+						"frameColor": {"color":"RGBA(0,0,0,255)"},
+						"fillColor": {"color":"RGBA(255,0,0,255)"}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {"text":"Fehler","id":"42"}
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"font": {"family":"Arial","size":6.75,"style":"Regular","fontColor":{"color":"RGBA(0,0,0,255)"}}
+				},
+				"colorVariables": {
+					"toggleColor": "StationBasisParameter.starrShuttleBasisParameter[wStationsnummer].bFehler"
+				}
+			},
+			"inputConfiguration": {
+				"tap": {
+					"variable": "StationBasisParameter.starrShuttleBasisParameter[wStationsnummer].bReset"
+				}
+			}
+		},
+		{
+			"element": {"name":"GenElemInst_174","type":"rectangle","elementId":132},
+			"properties": {
+				"position": {"x":0,"y":45,"width":300,"height":15,"angle":0},
+				"center": {"x":150,"y":53},
+				"colors": {
+					"normalColors": {
+						"frameColor": {"color":"RGBA(0,0,0,255)"},
+						"fillColor": {"color":"RGBA(0,255,0,255)"}
+					},
+					"alarmColors": {
+						"frameColor": {"color":"RGBA(0,0,0,255)"},
+						"fillColor": {"color":"RGBA(255,0,0,255)"}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {"text":"Nicht Referenziert","id":"1914"}
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"font": {"family":"Arial","size":6.75,"style":"Regular","fontColor":{"color":"RGBA(0,0,0,255)"}}
+				},
+				"colorVariables": {
+					"toggleColor": "NOT StationBasisParameter.starrShuttleBasisParameter[wStationsnummer].bIstReferenziert"
+				}
+			}
+		},
+		{
+			"element": {"name":"GenElemInst_175","type":"rectangle","elementId":134},
+			"properties": {
+				"position": {"x":0,"y":290,"width":210,"height":35,"angle":0},
+				"center": {"x":105,"y":308},
+				"colors": {
+					"normalColors": {
+						"frameColor": {"color":"RGBA(0,0,0,255)"},
+						"fillColor": {"color":"RGBA(255,255,0,255)"}
+					},
+					"alarmColors": {
+						"frameColor": {"color":"RGBA(0,0,0,255)"},
+						"fillColor": {"color":"RGBA(255,255,255,255)"}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {"text":"Ruckzeit: %f mm/sek³","id":"740"}
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"font": {"family":"Arial","size":9,"style":"Regular","fontColor":{"color":"RGBA(0,0,0,255)"}}
+				},
+				"textVariables": {
+					"text": "pgAntriebe[apgInfoShuttleQuerfahrt[wStationsnummer].wAchsID].rpRuckzeit"
+				}
+			},
+			"inputConfiguration": {
+				"inputEvents": [
+					{
+						"event": "onMouseDown",
+						"actions": [
+							{
+								"action": "writeVariable",
+								"params": {
+									"inputType": "Edit",
+									"useTextOutputVariable": true,
+									"passwordField": false,
+									"positionToOpenInputDialog": "useGlobalSetting"
+								}
+							}
+						]
+					}
+				]
+			}
+		}
+	],
+	"visuSizeManager": {
+		"sizes": [
+			{
+				"version": 2,
+				"width": 301,
+				"height": 366
+			}
+		]
+	}
+}

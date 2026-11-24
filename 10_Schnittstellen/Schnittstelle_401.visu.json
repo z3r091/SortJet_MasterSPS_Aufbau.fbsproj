@@ -1,0 +1,62 @@
+{
+	"v3Meta": {
+		"objectGuid": "a3e9f0aa-2154-4b70-bc85-8db9c383c652"
+	},
+	"visualizationProperties": {
+		"useParentSizeProperties": true
+	},
+	"visuVersion": "4.11.0.0",
+	"visuProfileVersion": "4.10.0.0",
+	"elementList": [
+		{
+			"element": {"name":"GenElemInst_1","type":"frame","elementId":0},
+			"properties": {
+				"center": {"x":96,"y":73},
+				"colors": {
+					"normalColor": {"color":"RGBA(212,208,200,255)"},
+					"alarmColor": {"color":"RGBA(255,0,0,255)"}
+				},
+				"appearance": {
+					"lineWidth": 1
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"textFormat": "default",
+					"font": {"name":"Font-Standard","family":"Arial","size":9,"style":"Regular","fontColor":{"color":"RGBA(0,0,0,255)"}}
+				},
+				"colorVariables": {
+					"toggleColor": "<toggle/tap variable>"
+				},
+				"frameType": "noFrame",
+				"scalingType": "anisotropic",
+				"references": [
+					{
+						"referencedVisualization": "Schneidanlage_Schnittstelle_Vorlage",
+						"arguments": [
+							{
+								"name": "wStationsnummer",
+								"type": "WORD",
+								"argType": "VAR_IN_OUT",
+								"value": "StationBasisParameter.starrFremdanlageAuslaufStationBasisParameter[401].stMKs.stStationsNummern.NummerIntern"
+							}
+						]
+					}
+				],
+				"position": {"x":21,"y":58,"width":348,"height":292,"angle":0},
+				"common": {
+					"staticOptimized": true
+				}
+			}
+		}
+	],
+	"visuSizeManager": {
+		"sizes": [
+			{
+				"version": 2,
+				"width": 369,
+				"height": 350
+			}
+		]
+	}
+}

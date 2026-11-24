@@ -1,0 +1,345 @@
+{
+	"v3Meta": {
+		"objectGuid": "a84a8c8b-44d0-43e5-9fd7-3c61559e91f7"
+	},
+	"visualizationProperties": {
+		"useParentSizeProperties": true
+	},
+	"visuVersion": "4.11.0.0",
+	"visuProfileVersion": "4.10.0.0",
+	"interface": [
+		"VAR_IN_OUT",
+		"<TAB>wStationsnummer : WORD;",
+		"<TAB>",
+		"END_VAR",
+		""
+	],
+	"elementList": [
+		{
+			"element": {"name":"GenElemInst_13","type":"rectangle","elementId":19},
+			"properties": {
+				"position": {"x":9,"y":0,"width":338,"height":291,"angle":0},
+				"center": {"x":178,"y":145},
+				"colors": {
+					"normalColors": {
+						"frameColor": {"color":"RGBA(0,0,0,255)"},
+						"fillColor": {"color":"RGBA(135,206,235,255)"}
+					},
+					"alarmColors": {
+						"frameColor": {"color":"RGBA(255,0,0,255)"},
+						"fillColor": {"color":"RGBA(255,207,207,255)"}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"textFormat": "default",
+					"font": {"name":"Font-Standard","family":"Arial","size":9,"style":"Regular","fontColor":{"color":"RGBA(0,0,0,255)"}}
+				},
+				"colorVariables": {
+					"toggleColor": "<toggle/tap variable>"
+				},
+				"common": {
+					"staticOptimized": true
+				}
+			}
+		},
+		{
+			"element": {"name":"GenElemInst_4","type":"textField","elementId":3},
+			"properties": {
+				"colors": {
+					"normalColors": {
+						"frameColor": {"name":"Element-Frame-Color","color":"RGBA(212,208,200,255)"},
+						"fillColor": {"color":"RGBA(255,255,255,255)"}
+					},
+					"alarmColors": {
+						"frameColor": {"name":"Dialog-HeaderColor","color":"RGBA(153,153,153,255)"},
+						"fillColor": {"color":"RGBA(0,255,0,255)"}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1
+				},
+				"shadowType": "fromStyle",
+				"texts": {
+					"text": {"text":"IN Glas Bereit Transport","id":"264"}
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"textFormat": "default",
+					"font": {"name":"Font-Standard","family":"Arial","size":9,"style":"Regular","fontColor":{"name":"Font-Default-Color","color":"RGBA(0,0,0,255)"}}
+				},
+				"colorVariables": {
+					"toggleColor": "bgVisu_Schnittstelle_Einlauf_Status_GlasBereit[wStationsnummer]"
+				},
+				"position": {"x":20,"y":79,"width":150,"height":30,"angle":0},
+				"center": {"x":259,"y":114}
+			}
+		},
+		{
+			"element": {"name":"GenElemInst_5","type":"textField","elementId":5},
+			"properties": {
+				"colors": {
+					"normalColors": {
+						"frameColor": {"name":"Element-Frame-Color","color":"RGBA(212,208,200,255)"},
+						"fillColor": {"color":"RGBA(255,255,255,255)"}
+					},
+					"alarmColors": {
+						"frameColor": {"name":"Dialog-HeaderColor","color":"RGBA(153,153,153,255)"},
+						"fillColor": {"color":"RGBA(0,255,0,255)"}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1
+				},
+				"shadowType": "fromStyle",
+				"texts": {
+					"text": {"text":"IN Automatik Betrieb","id":"2254"}
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"textFormat": "default",
+					"font": {"name":"Font-Standard","family":"Arial","size":9,"style":"Regular","fontColor":{"name":"Font-Default-Color","color":"RGBA(0,0,0,255)"}}
+				},
+				"colorVariables": {
+					"toggleColor": "bgVisu_Schnittstelle_Status_AutomatikBetrieb[wStationsnummer]"
+				},
+				"position": {"x":20,"y":113,"width":150,"height":30,"angle":0},
+				"center": {"x":259,"y":114}
+			}
+		},
+		{
+			"element": {"name":"GenElemInst_6","type":"label","elementId":6},
+			"properties": {
+				"texts": {
+					"text": {"text":"Eingangs Signale","id":"3459"}
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"textFormat": "default",
+					"font": {"name":"Font-Standard","family":"Arial","size":9,"style":"Regular","fontColor":{"color":"RGBA(0,0,0,255)"}}
+				},
+				"position": {"x":20,"y":39,"width":150,"height":30,"angle":0},
+				"center": {"x":0,"y":0},
+				"common": {
+					"staticOptimized": true
+				}
+			}
+		},
+		{
+			"element": {"name":"GenElemInst_7","type":"textField","elementId":8},
+			"properties": {
+				"colors": {
+					"normalColors": {
+						"frameColor": {"name":"Element-Frame-Color","color":"RGBA(212,208,200,255)"},
+						"fillColor": {"color":"RGBA(255,255,255,255)"}
+					},
+					"alarmColors": {
+						"frameColor": {"name":"Dialog-HeaderColor","color":"RGBA(153,153,153,255)"},
+						"fillColor": {"color":"RGBA(0,255,0,255)"}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1
+				},
+				"shadowType": "fromStyle",
+				"texts": {
+					"text": {"text":"Out Sensor Einlauf","id":"184"}
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"textFormat": "default",
+					"font": {"name":"Font-Standard","family":"Arial","size":9,"style":"Regular","fontColor":{"name":"Font-Default-Color","color":"RGBA(0,0,0,255)"}}
+				},
+				"colorVariables": {
+					"toggleColor": "bgVisu_Schnittstelle_Status_Einlaufsensor[wStationsnummer]"
+				},
+				"position": {"x":180,"y":79,"width":150,"height":30,"angle":0},
+				"center": {"x":259,"y":114}
+			}
+		},
+		{
+			"element": {"name":"GenElemInst_8","type":"textField","elementId":10},
+			"properties": {
+				"colors": {
+					"normalColors": {
+						"frameColor": {"name":"Element-Frame-Color","color":"RGBA(212,208,200,255)"},
+						"fillColor": {"color":"RGBA(255,255,255,255)"}
+					},
+					"alarmColors": {
+						"frameColor": {"name":"Dialog-HeaderColor","color":"RGBA(153,153,153,255)"},
+						"fillColor": {"color":"RGBA(0,255,0,255)"}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1
+				},
+				"shadowType": "fromStyle",
+				"texts": {
+					"text": {"text":"Out Bereit Eintransport","id":"1431"}
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"textFormat": "default",
+					"font": {"name":"Font-Standard","family":"Arial","size":9,"style":"Regular","fontColor":{"name":"Font-Default-Color","color":"RGBA(0,0,0,255)"}}
+				},
+				"colorVariables": {
+					"toggleColor": "bgVisu_Schnittstelle_Status_BereitZumEintrasport[wStationsnummer]"
+				},
+				"position": {"x":180,"y":113,"width":150,"height":30,"angle":0},
+				"center": {"x":259,"y":114}
+			}
+		},
+		{
+			"element": {"name":"GenElemInst_9","type":"label","elementId":12},
+			"properties": {
+				"texts": {
+					"text": {"text":"Ausgangs Signale","id":"3313"}
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"textFormat": "default",
+					"font": {"name":"Font-Standard","family":"Arial","size":9,"style":"Regular","fontColor":{"color":"RGBA(0,0,0,255)"}}
+				},
+				"position": {"x":180,"y":39,"width":150,"height":30,"angle":0},
+				"center": {"x":0,"y":0},
+				"common": {
+					"staticOptimized": true
+				}
+			}
+		},
+		{
+			"element": {"name":"GenElemInst_10","type":"button","elementId":14},
+			"properties": {
+				"position": {"x":20,"y":211,"width":150,"height":30,"angle":0},
+				"center": {"x":95,"y":226},
+				"colors": {
+					"normalColor": {"name":"Element-Control-Color","color":"RGBA(212,208,200,255)"},
+					"alarmColor": {"color":"RGBA(0,255,0,255)"}
+				},
+				"texts": {
+					"text": {"text":"In Glas Bereit","id":"1050"}
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"textFormat": "default",
+					"font": {"name":"Font-Standard","family":"Arial","size":9,"style":"Regular","fontColor":{"name":"Element-Button-FontColor","color":"RGBA(0,0,0,255)"}}
+				},
+				"colorVariables": {
+					"toggleColor": "bgVisu_Schnittstelle_Einlauf_Force_GlasBereit[wStationsnummer]"
+				},
+				"buttonStateVariable": "<toggle/tap variable>"
+			},
+			"inputConfiguration": {
+				"toggle": {
+					"variable": "bgVisu_Schnittstelle_Einlauf_Force_GlasBereit[wStationsnummer]"
+				}
+			}
+		},
+		{
+			"element": {"name":"GenElemInst_11","type":"label","elementId":16},
+			"properties": {
+				"texts": {
+					"text": {"text":"Signale Forcen","id":"1162"}
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"textFormat": "default",
+					"font": {"name":"Font-Standard","family":"Arial","size":9,"style":"Regular","fontColor":{"color":"RGBA(0,0,0,255)"}}
+				},
+				"position": {"x":20,"y":171,"width":150,"height":30,"angle":0},
+				"center": {"x":0,"y":0},
+				"common": {
+					"staticOptimized": true
+				}
+			}
+		},
+		{
+			"element": {"name":"GenElemInst_12","type":"button","elementId":18},
+			"properties": {
+				"position": {"x":20,"y":244,"width":150,"height":30,"angle":0},
+				"center": {"x":95,"y":259},
+				"colors": {
+					"normalColor": {"name":"Element-Control-Color","color":"RGBA(212,208,200,255)"},
+					"alarmColor": {"color":"RGBA(0,255,0,255)"}
+				},
+				"texts": {
+					"text": {"text":"IN Automatik Betrieb","id":"2254"}
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"textFormat": "default",
+					"font": {"name":"Font-Standard","family":"Arial","size":9,"style":"Regular","fontColor":{"name":"Element-Button-FontColor","color":"RGBA(0,0,0,255)"}}
+				},
+				"colorVariables": {
+					"toggleColor": "bgVisu_Schnittstelle_Force_AutomatikBetrieb[wStationsnummer]"
+				},
+				"buttonStateVariable": "<toggle/tap variable>"
+			},
+			"inputConfiguration": {
+				"toggle": {
+					"variable": "bgVisu_Schnittstelle_Force_AutomatikBetrieb[wStationsnummer]"
+				}
+			}
+		},
+		{
+			"element": {"name":"GenElemInst_15","type":"rectangle","elementId":21},
+			"properties": {
+				"position": {"x":99,"y":8,"width":150,"height":30,"angle":0},
+				"center": {"x":174,"y":23},
+				"colors": {
+					"normalColors": {
+						"frameColor": {"color":"RGBA(0,0,0,255)"},
+						"fillColor": {"color":"RGBA(255,255,255,255)"}
+					},
+					"alarmColors": {
+						"frameColor": {"color":"RGBA(255,0,0,255)"},
+						"fillColor": {"color":"RGBA(255,207,207,255)"}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "invisible",
+					"lineStyle": "hollow"
+				},
+				"texts": {
+					"text": {"text":"Schnittstelle %s","id":"364"}
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"textFormat": "default",
+					"font": {"family":"Microsoft Sans Serif","size":12,"style":"Bold","fontColor":{"color":"RGBA(0,0,0,255)"}}
+				},
+				"textVariables": {
+					"text": "wStationsnummer"
+				},
+				"colorVariables": {
+					"toggleColor": "<toggle/tap variable>"
+				}
+			}
+		}
+	],
+	"frameInterfaceConfiguration": [],
+	"visuSizeManager": {
+		"sizes": [
+			{
+				"version": 2,
+				"width": 348,
+				"height": 292
+			}
+		]
+	}
+}

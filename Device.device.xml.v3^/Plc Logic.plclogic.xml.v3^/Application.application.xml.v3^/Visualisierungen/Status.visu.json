@@ -1,0 +1,229 @@
+{
+	"v3Meta": {
+		"objectGuid": "4a5cd988-9ff5-4727-9825-fe2428451980"
+	},
+	"visualizationProperties": {
+		"useParentSizeProperties": true
+	},
+	"visuVersion": "4.11.0.0",
+	"visuProfileVersion": "4.10.0.0",
+	"elementList": [
+		{
+			"element": {"name":"GenElemInst_2","type":"table","elementId":2},
+			"properties": {
+				"columns": {
+					"column": [
+						{
+							"title": {"text":"Systemcheck aktiv","id":"2814"},
+							"textAlignment": "centeredHorizontal",
+							"useTemplate": true,
+							"useTextAlignmentInTitle": false,
+							"columnVariable": "SystemCheck.ablStationCheckAktiv[INDEX]",
+							"width": 120,
+							"useImageColumn": false,
+							"selected": true,
+							"template": {
+								"type": "rectangle",
+								"position": {"x":0,"y":0,"width":150,"height":30,"angle":0},
+								"colors": {
+									"normalColors": {
+										"frameColor": {"color":"RGBA(0,0,0,255)"},
+										"fillColor": {"color":"RGBA(255,255,255,255)"}
+									},
+									"alarmColors": {
+										"frameColor": {"color":"RGBA(255,0,0,255)"},
+										"fillColor": {"color":"RGBA(0,255,0,255)"}
+									}
+								},
+								"useGradientColor": false,
+								"appearance": {
+									"lineWidth": 1
+								},
+								"texts": {
+									"text": "%s"
+								},
+								"textProperties": {
+									"horizontalAlignment": "centeredHorizontal",
+									"verticalAlignment": "centered",
+									"textFormat": "default",
+									"font": {"name":"Font-Standard","family":"Arial","size":9,"style":"Regular","fontColor":{"color":"RGBA(0,0,0,255)"}},
+									"fontAlarmColor": {"color":"RGBA(0,0,0,255)"}
+								},
+								"textVariables": {
+									"text": "SystemCheck.ablStationCheckAktiv[INDEX]"
+								},
+								"colorVariables": {
+									"toggleColor": "SystemCheck.ablStationCheckAktiv[INDEX] = true"
+								}
+							},
+							"rowCount": 8,
+							"arrayIndex": 0
+						}
+					]
+				},
+				"showRowHeader": true,
+				"showColumnHeader": true,
+				"rowHeaderWidth": 40,
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"font": {"name":"Font-Standard","family":"Arial","size":9,"style":"Regular","fontColor":{"color":"RGBA(0,0,0,255)"}}
+				},
+				"selectionConfiguration": {
+					"selectionColor": {"color":"RGBA(0,243,255,255)"},
+					"selectionFontColor": {"color":"RGBA(0,0,0,255)"}
+				},
+				"dataArray": "SystemCheck.ablStationCheckAktiv",
+				"rowHeight": 20,
+				"scrollbarSize": 20,
+				"position": {"x":10,"y":14,"width":164,"height":291,"angle":0},
+				"firstRowIndex": 201,
+				"additionalTableInformation": {
+					"dataArrayInfo": {
+						"dataArrayType": "ARRAY [cERSTE_STATION..cLETZTE_STATION] OF BOOL",
+						"columnCount": 1,
+						"rowCount": 8,
+						"firstColumnIndex": 0,
+						"firstRowIndex": 201,
+						"columnTypes": [
+							0
+						],
+						"columnNames": [
+							"SystemCheck.ablStationCheckAktiv[INDEX]"
+						],
+						"baseType": true,
+						"arrayType": 1,
+						"bounds": [
+							{
+								"identifier": "Stations_Konfig.cERSTE_STATION",
+								"boundValue": 201,
+								"isVariableBound": true
+							},
+							{
+								"identifier": "Stations_Konfig.cLETZTE_STATION",
+								"boundValue": 208,
+								"isVariableBound": true
+							}
+						]
+					},
+					"firstRowIndexExpression": "Stations_Konfig.cERSTE_STATION",
+					"rowCountExpression": "Stations_Konfig.cLETZTE_STATION - Stations_Konfig.cERSTE_STATION + INT#1",
+					"firstRowIndexValue": 201
+				}
+			}
+		},
+		{
+			"element": {"name":"GenElemInst_3","type":"table","elementId":5},
+			"properties": {
+				"columns": {
+					"column": [
+						{
+							"title": {"text":"Systemcheck aktiv","id":"2814"},
+							"textAlignment": "centeredHorizontal",
+							"useTemplate": true,
+							"useTextAlignmentInTitle": false,
+							"columnVariable": "SystemCheck.ablShuttleCheckAktiv[INDEX]",
+							"width": 120,
+							"useImageColumn": false,
+							"selected": true,
+							"template": {
+								"type": "rectangle",
+								"position": {"x":0,"y":0,"width":150,"height":30,"angle":0},
+								"colors": {
+									"normalColors": {
+										"frameColor": {"color":"RGBA(0,0,0,255)"},
+										"fillColor": {"color":"RGBA(255,255,255,255)"}
+									},
+									"alarmColors": {
+										"frameColor": {"color":"RGBA(255,0,0,255)"},
+										"fillColor": {"color":"RGBA(0,255,0,255)"}
+									}
+								},
+								"useGradientColor": false,
+								"appearance": {
+									"lineWidth": 1
+								},
+								"texts": {
+									"text": "%s"
+								},
+								"textProperties": {
+									"horizontalAlignment": "centeredHorizontal",
+									"verticalAlignment": "centered",
+									"textFormat": "default",
+									"font": {"name":"Font-Standard","family":"Arial","size":9,"style":"Regular","fontColor":{"color":"RGBA(0,0,0,255)"}},
+									"fontAlarmColor": {"color":"RGBA(0,0,0,255)"}
+								},
+								"textVariables": {
+									"text": "SystemCheck.ablShuttleCheckAktiv[INDEX]"
+								},
+								"colorVariables": {
+									"toggleColor": "SystemCheck.ablShuttleCheckAktiv[INDEX] = true"
+								}
+							},
+							"rowCount": 1,
+							"arrayIndex": 0
+						}
+					]
+				},
+				"showRowHeader": true,
+				"showColumnHeader": true,
+				"rowHeaderWidth": 40,
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"font": {"name":"Font-Standard","family":"Arial","size":9,"style":"Regular","fontColor":{"color":"RGBA(0,0,0,255)"}}
+				},
+				"selectionConfiguration": {
+					"selectionColor": {"color":"RGBA(0,243,255,255)"},
+					"selectionFontColor": {"color":"RGBA(0,0,0,255)"}
+				},
+				"dataArray": "SystemCheck.ablShuttleCheckAktiv",
+				"rowHeight": 20,
+				"scrollbarSize": 20,
+				"position": {"x":184,"y":14,"width":163,"height":291,"angle":0},
+				"firstRowIndex": 101,
+				"additionalTableInformation": {
+					"dataArrayInfo": {
+						"dataArrayType": "ARRAY [cERSTES_SHUTTLE..cLETZTES_SHUTTLE] OF BOOL",
+						"columnCount": 1,
+						"rowCount": 1,
+						"firstColumnIndex": 0,
+						"firstRowIndex": 101,
+						"columnTypes": [
+							0
+						],
+						"columnNames": [
+							"SystemCheck.ablShuttleCheckAktiv[INDEX]"
+						],
+						"baseType": true,
+						"arrayType": 1,
+						"bounds": [
+							{
+								"identifier": "Stations_Konfig.cERSTES_SHUTTLE",
+								"boundValue": 101,
+								"isVariableBound": true
+							},
+							{
+								"identifier": "Stations_Konfig.cLETZTES_SHUTTLE",
+								"boundValue": 101,
+								"isVariableBound": true
+							}
+						]
+					},
+					"firstRowIndexExpression": "Stations_Konfig.cERSTES_SHUTTLE",
+					"rowCountExpression": "Stations_Konfig.cLETZTES_SHUTTLE - Stations_Konfig.cERSTES_SHUTTLE + INT#1",
+					"firstRowIndexValue": 101
+				}
+			}
+		}
+	],
+	"visuSizeManager": {
+		"sizes": [
+			{
+				"version": 2,
+				"width": 348,
+				"height": 306
+			}
+		]
+	}
+}

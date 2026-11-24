@@ -1,0 +1,461 @@
+{
+	"v3Meta": {
+		"objectGuid": "7b8db532-0834-40a7-be76-be8e1f775a84"
+	},
+	"visuVersion": "4.11.0.0",
+	"visuProfileVersion": "4.10.0.0",
+	"elementList": [
+		{
+			"element": {"name":"GenElemInst_69","type":"rectangle","elementId":69},
+			"properties": {
+				"position": {"x":3,"y":3,"width":346,"height":39,"angle":0},
+				"center": {"x":98,"y":28},
+				"colors": {
+					"normalColors": {
+						"frameColor": {"color":"RGBA(0,0,0,255)"},
+						"fillColor": {"name":"Green","color":"RGBA(0,255,0,255)"}
+					},
+					"alarmColors": {
+						"frameColor": {"color":"RGBA(0,0,0,255)"},
+						"fillColor": {"name":"Red","color":"RGBA(255,0,0,255)"}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {"text":"Operator Acknowledge Requested\n(grün = ok ; rot = OA aktiv)","id":"2385"}
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"font": {"name":"Font-Standard","family":"Tahoma","size":9,"style":"Regular","fontColor":{"color":"RGBA(0,0,0,255)"}}
+				},
+				"colorVariables": {
+					"toggleColor": "EV_ToPLC_bOperatorAckReq"
+				}
+			},
+			"inputConfiguration": {
+				"tap": {
+					"variable": "Interface_SLC.bpVisuResetFSoEMaster",
+					"tapFalse": false
+				}
+			}
+		},
+		{
+			"element": {"name":"GenElemInst_325","type":"roundedRectangle","elementId":325},
+			"properties": {
+				"position": {"x":3,"y":167,"width":128,"height":50,"angle":0},
+				"center": {"x":67,"y":192},
+				"colors": {
+					"normalColors": {
+						"frameColor": {"color":"RGBA(0,0,0,255)"},
+						"fillColor": {"color":"RGBA(255,0,0,255)"}
+					},
+					"alarmColors": {
+						"frameColor": {"color":"RGBA(0,0,0,255)"},
+						"fillColor": {"color":"RGBA(0,255,0,255)"}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {"text":"SK 1","id":"1116"}
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"font": {"name":"Font-Standard","family":"Tahoma","size":9,"style":"Regular","fontColor":{"name":"Black","color":"RGBA(0,0,0,255)"}}
+				},
+				"colorVariables": {
+					"toggleColor": "EV_ToPLC_SK_OK.0"
+				}
+			}
+		},
+		{
+			"element": {"name":"GenElemInst_326","type":"roundedRectangle","elementId":326},
+			"properties": {
+				"position": {"x":133,"y":167,"width":128,"height":50,"angle":0},
+				"center": {"x":197,"y":192},
+				"colors": {
+					"normalColors": {
+						"frameColor": {"color":"RGBA(0,0,0,255)"},
+						"fillColor": {"color":"RGBA(255,0,0,255)"}
+					},
+					"alarmColors": {
+						"frameColor": {"color":"RGBA(0,0,0,255)"},
+						"fillColor": {"color":"RGBA(0,255,0,255)"}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {"text":"SK 2","id":"552"}
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"font": {"name":"Font-Standard","family":"Tahoma","size":9,"style":"Regular","fontColor":{"name":"Black","color":"RGBA(0,0,0,255)"}}
+				},
+				"colorVariables": {
+					"toggleColor": "EV_ToPLC_SK_OK.1"
+				},
+				"stateVariables": {
+					"invisible": "cLETZTER_SICHERHEITSKREIS < 2",
+					"inputDeactivated": "cLETZTER_SICHERHEITSKREIS < 2"
+				}
+			}
+		},
+		{
+			"element": {"name":"GenElemInst_327","type":"roundedRectangle","elementId":327},
+			"properties": {
+				"position": {"x":176,"y":50,"width":173,"height":49,"angle":0},
+				"center": {"x":180,"y":75},
+				"colors": {
+					"normalColors": {
+						"frameColor": {"color":"RGBA(0,0,0,255)"},
+						"fillColor": {"color":"RGBA(255,0,0,255)"}
+					},
+					"alarmColors": {
+						"frameColor": {"color":"RGBA(0,0,0,255)"},
+						"fillColor": {"color":"RGBA(0,255,0,255)"}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {"text":"Notaus Quittieren","id":"1653"}
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"font": {"name":"Font-Standard","family":"Tahoma","size":9,"style":"Regular","fontColor":{"name":"Black","color":"RGBA(0,0,0,255)"}}
+				},
+				"colorVariables": {
+					"toggleColor": "EV_ToPLC_bNothalt_OK"
+				}
+			},
+			"inputConfiguration": {
+				"tap": {
+					"variable": "Interface_SLC.bpVisuResetNothalt"
+				}
+			}
+		},
+		{
+			"element": {"name":"GenElemInst_562","type":"roundedRectangle","elementId":330},
+			"properties": {
+				"position": {"x":3,"y":50,"width":170,"height":49,"angle":0},
+				"center": {"x":7,"y":75},
+				"colors": {
+					"normalColors": {
+						"frameColor": {"color":"RGBA(0,0,0,255)"},
+						"fillColor": {"name":"Green","color":"RGBA(0,255,0,255)"}
+					},
+					"alarmColors": {
+						"frameColor": {"color":"RGBA(0,0,0,255)"},
+						"fillColor": {"name":"Red","color":"RGBA(255,0,0,255)"}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {"text":"EDM Fehler quittieren\n(grün=kein EDM-Fehler aktiv)","id":"368"}
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"font": {"name":"Font-Standard","family":"Tahoma","size":9,"style":"Regular","fontColor":{"name":"Black","color":"RGBA(0,0,0,255)"}}
+				},
+				"colorVariables": {
+					"toggleColor": "Interface_SLC.bpEDMFehlerAktiv"
+				}
+			},
+			"inputConfiguration": {
+				"tap": {
+					"variable": "Interface_SLC.bpVisuResetEDM"
+				}
+			}
+		},
+		{
+			"element": {"name":"GenElemInst_564","type":"roundedRectangle","elementId":332},
+			"properties": {
+				"position": {"x":3,"y":220,"width":128,"height":50,"angle":0},
+				"center": {"x":67,"y":245},
+				"colors": {
+					"normalColors": {
+						"frameColor": {"color":"RGBA(0,0,0,255)"},
+						"fillColor": {"color":"RGBA(255,0,0,255)"}
+					},
+					"alarmColors": {
+						"frameColor": {"color":"RGBA(0,0,0,255)"},
+						"fillColor": {"color":"RGBA(0,255,0,255)"}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {"text":"SK 3","id":"2802"}
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"font": {"name":"Font-Standard","family":"Tahoma","size":9,"style":"Regular","fontColor":{"name":"Black","color":"RGBA(0,0,0,255)"}}
+				},
+				"colorVariables": {
+					"toggleColor": "EV_ToPLC_SK_OK.2"
+				},
+				"stateVariables": {
+					"invisible": "cLETZTER_SICHERHEITSKREIS < 3",
+					"inputDeactivated": "cLETZTER_SICHERHEITSKREIS < 3"
+				}
+			}
+		},
+		{
+			"element": {"name":"GenElemInst_566","type":"roundedRectangle","elementId":334},
+			"properties": {
+				"position": {"x":133,"y":220,"width":128,"height":50,"angle":0},
+				"center": {"x":197,"y":245},
+				"colors": {
+					"normalColors": {
+						"frameColor": {"color":"RGBA(0,0,0,255)"},
+						"fillColor": {"color":"RGBA(255,0,0,255)"}
+					},
+					"alarmColors": {
+						"frameColor": {"color":"RGBA(0,0,0,255)"},
+						"fillColor": {"color":"RGBA(0,255,0,255)"}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {"text":"SK 4","id":"839"}
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"font": {"name":"Font-Standard","family":"Tahoma","size":9,"style":"Regular","fontColor":{"name":"Black","color":"RGBA(0,0,0,255)"}}
+				},
+				"colorVariables": {
+					"toggleColor": "EV_ToPLC_SK_OK.3"
+				},
+				"stateVariables": {
+					"invisible": "cLETZTER_SICHERHEITSKREIS < 4",
+					"inputDeactivated": "cLETZTER_SICHERHEITSKREIS < 4"
+				}
+			}
+		},
+		{
+			"element": {"name":"GenElemInst_1174","type":"roundedRectangle","elementId":942},
+			"properties": {
+				"position": {"x":176,"y":102,"width":173,"height":49,"angle":0},
+				"center": {"x":180,"y":127},
+				"colors": {
+					"normalColors": {
+						"frameColor": {"color":"RGBA(0,0,0,255)"},
+						"fillColor": {"color":"RGBA(255,0,0,255)"}
+					},
+					"alarmColors": {
+						"frameColor": {"color":"RGBA(0,0,0,255)"},
+						"fillColor": {"color":"RGBA(0,255,0,255)"}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {"text":"NOTAUS FREIGABE SPS","id":"819"}
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"font": {"name":"Font-Standard","family":"Tahoma","size":9,"style":"Regular","fontColor":{"name":"Black","color":"RGBA(0,0,0,255)"}}
+				},
+				"colorVariables": {
+					"toggleColor": "bgNotHalt_SPS_OK"
+				}
+			},
+			"inputConfiguration": {
+				"toggle": {
+					"variable": "bgNotHalt_SPS_OK"
+				}
+			}
+		},
+		{
+			"element": {"name":"GenElemInst_1176","type":"rectangle","elementId":945},
+			"properties": {
+				"position": {"x":384,"y":32,"width":232,"height":30,"angle":0},
+				"center": {"x":500,"y":47},
+				"colors": {
+					"normalColors": {
+						"frameColor": {"name":"Black","color":"RGBA(0,0,0,255)"},
+						"fillColor": {"name":"Green","color":"RGBA(0,255,0,255)"}
+					},
+					"alarmColors": {
+						"frameColor": {"name":"Black","color":"RGBA(0,0,0,255)"},
+						"fillColor": {"name":"Red","color":"RGBA(255,0,0,255)"}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1
+				},
+				"texts": {
+					"text": {"text":"Tür 1","id":"914"}
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"textFormat": "default",
+					"font": {"name":"Font-Standard","family":"Arial","size":9,"style":"Regular","fontColor":{"name":"Font-Default-Color","color":"RGBA(0,0,0,255)"}}
+				},
+				"colorVariables": {
+					"toggleColor": "aTuer[1].out_bTuerZuhaltungDeaktivieren"
+				},
+				"stateVariables": {
+					"invisible": " cLETZTE_TUER < 1",
+					"inputDeactivated": " cLETZTE_TUER < 1"
+				}
+			},
+			"inputConfiguration": {
+				"inputEvents": [
+					{
+						"event": "onMouseClick",
+						"actions": [
+							{
+								"action": "executeSTCode",
+								"params": {
+									"codeSnippet": [
+										"Globale_Bausteine.aTuer[1].bpAnforderungZumTuerOffnenGestellt := NOT Globale_Bausteine.aTuer[1].out_bTuerZuhaltungDeaktivieren;",
+										"Globale_Bausteine.aTuer[1].out_bTuerZuhaltungDeaktivieren := NOT Globale_Bausteine.aTuer[1].out_bTuerZuhaltungDeaktivieren;",
+										""
+									]
+								}
+							}
+						]
+					}
+				]
+			}
+		},
+		{
+			"element": {"name":"GenElemInst_1215","type":"rectangle","elementId":0},
+			"properties": {
+				"position": {"x":384,"y":3,"width":232,"height":29,"angle":0},
+				"center": {"x":500,"y":17},
+				"colors": {
+					"normalColors": {
+						"frameColor": {"color":"RGBA(0,0,0,255)"},
+						"fillColor": {"color":"RGBA(255,255,255,255)"}
+					},
+					"alarmColors": {
+						"frameColor": {"color":"RGBA(255,0,0,255)"},
+						"fillColor": {"color":"RGBA(255,207,207,255)"}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1
+				},
+				"texts": {
+					"text": {"text":"Türzuhaltung deaktivieren","id":"592"}
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"textFormat": "default",
+					"font": {"name":"Font-Standard","family":"Arial","size":9,"style":"Regular","fontColor":{"color":"RGBA(0,0,0,255)"}}
+				},
+				"colorVariables": {
+					"toggleColor": "<toggle/tap variable>"
+				},
+				"common": {
+					"staticOptimized": true
+				}
+			}
+		},
+		{
+			"element": {"name":"GenElemInst_1216","type":"rectangle","elementId":948},
+			"properties": {
+				"position": {"x":384,"y":63,"width":232,"height":30,"angle":0},
+				"center": {"x":500,"y":78},
+				"colors": {
+					"normalColors": {
+						"frameColor": {"name":"Black","color":"RGBA(0,0,0,255)"},
+						"fillColor": {"name":"Green","color":"RGBA(0,255,0,255)"}
+					},
+					"alarmColors": {
+						"frameColor": {"name":"Black","color":"RGBA(0,0,0,255)"},
+						"fillColor": {"name":"Red","color":"RGBA(255,0,0,255)"}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1
+				},
+				"texts": {
+					"text": {"text":"Tür 2","id":"1949"}
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"textFormat": "default",
+					"font": {"name":"Font-Standard","family":"Arial","size":9,"style":"Regular","fontColor":{"name":"Font-Default-Color","color":"RGBA(0,0,0,255)"}}
+				},
+				"colorVariables": {
+					"toggleColor": "aTuer[2].out_bTuerZuhaltungDeaktivieren"
+				},
+				"stateVariables": {
+					"invisible": " cLETZTE_TUER < 2",
+					"inputDeactivated": " cLETZTE_TUER < 2"
+				}
+			},
+			"inputConfiguration": {
+				"inputEvents": [
+					{
+						"event": "onMouseClick",
+						"actions": [
+							{
+								"action": "executeSTCode",
+								"params": {
+									"codeSnippet": [
+										"Globale_Bausteine.aTuer[2].bpAnforderungZumTuerOffnenGestellt := NOT Globale_Bausteine.aTuer[2].out_bTuerZuhaltungDeaktivieren;",
+										"Globale_Bausteine.aTuer[2].out_bTuerZuhaltungDeaktivieren := NOT Globale_Bausteine.aTuer[2].out_bTuerZuhaltungDeaktivieren;",
+										""
+									]
+								}
+							}
+						]
+					}
+				]
+			}
+		}
+	],
+	"frameInterfaceConfiguration": [],
+	"visuSizeManager": {
+		"sizes": [
+			{
+				"version": 2,
+				"width": 617,
+				"height": 271
+			}
+		]
+	}
+}

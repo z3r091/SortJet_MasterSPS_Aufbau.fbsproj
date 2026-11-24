@@ -1,0 +1,835 @@
+{
+	"v3Meta": {
+		"objectGuid": "bf6e7961-0071-434a-aa00-7829a8ed6274"
+	},
+	"visuVersion": "4.11.0.0",
+	"visuProfileVersion": "4.10.0.0",
+	"interface": [
+		"VAR_IN_OUT",
+		"<TAB>wStationsnummer : WORD;<TAB>",
+		"<TAB>",
+		"END_VAR",
+		""
+	],
+	"elementList": [
+		{
+			"element": {"name":"GenElemInst_763","type":"rectangle","elementId":744},
+			"properties": {
+				"position": {"x":7,"y":259,"width":185,"height":20,"angle":0},
+				"center": {"x":99,"y":269},
+				"colors": {
+					"normalColors": {
+						"frameColor": {"color":"RGBA(0,0,0,255)"},
+						"fillColor": {"color":"RGBA(255,255,255,255)"}
+					},
+					"alarmColors": {
+						"frameColor": {"color":"RGBA(0,0,0,255)"},
+						"fillColor": {"color":"RGBA(255,0,0,255)"}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"font": {"family":"Arial","size":9,"style":"Regular","fontColor":{"color":"RGBA(0,0,0,255)"}}
+				},
+				"common": {
+					"staticOptimized": true
+				}
+			}
+		},
+		{
+			"element": {"name":"GenElemInst_248","type":"rectangle","elementId":249},
+			"properties": {
+				"position": {"x":7,"y":356,"width":185,"height":30,"angle":0},
+				"center": {"x":100,"y":371},
+				"colors": {
+					"normalColors": {
+						"frameColor": {"color":"RGBA(0,0,0,255)"},
+						"fillColor": {"color":"RGBA(255,255,255,255)"}
+					},
+					"alarmColors": {
+						"frameColor": {"color":"RGBA(0,0,0,255)"},
+						"fillColor": {"color":"RGBA(0,255,0,255)"}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {"text":"Glastransport vor","id":"2915"}
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"font": {"family":"Arial","size":9,"style":"Regular","fontColor":{"color":"RGBA(0,0,0,255)"}}
+				},
+				"colorVariables": {
+					"toggleColor": "VISU_VARS.bgVISUGlastransportVor[wStationsnummer,1]"
+				}
+			},
+			"inputConfiguration": {
+				"tap": {
+					"variable": "VISU_VARS.bgVISUGlastransportVor[wStationsnummer,1]"
+				}
+			}
+		},
+		{
+			"element": {"name":"GenElemInst_252","type":"rectangle","elementId":253},
+			"properties": {
+				"position": {"x":7,"y":386,"width":185,"height":30,"angle":0},
+				"center": {"x":100,"y":401},
+				"colors": {
+					"normalColors": {
+						"frameColor": {"color":"RGBA(0,0,0,255)"},
+						"fillColor": {"color":"RGBA(255,255,255,255)"}
+					},
+					"alarmColors": {
+						"frameColor": {"color":"RGBA(0,0,0,255)"},
+						"fillColor": {"color":"RGBA(0,255,0,255)"}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {"text":"Glastransport zurück","id":"2905"}
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"font": {"family":"Arial","size":9,"style":"Regular","fontColor":{"color":"RGBA(0,0,0,255)"}}
+				},
+				"colorVariables": {
+					"toggleColor": "VISU_VARS.bgVISUGlastransportZurueck[wStationsnummer,1]"
+				}
+			},
+			"inputConfiguration": {
+				"tap": {
+					"variable": "VISU_VARS.bgVISUGlastransportZurueck[wStationsnummer,1]"
+				}
+			}
+		},
+		{
+			"element": {"name":"GenElemInst_258","type":"rectangle","elementId":259},
+			"properties": {
+				"position": {"x":96,"y":46,"width":95,"height":15,"angle":0},
+				"center": {"x":144,"y":54},
+				"colors": {
+					"normalColors": {
+						"frameColor": {"color":"RGBA(0,0,0,255)"},
+						"fillColor": {"color":"RGBA(0,255,0,255)"}
+					},
+					"alarmColors": {
+						"frameColor": {"color":"RGBA(0,0,0,255)"},
+						"fillColor": {"color":"RGBA(255,0,0,255)"}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {"text":"Fehler %i","id":"1356"}
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"font": {"family":"Arial","size":6.75,"style":"Regular","fontColor":{"color":"RGBA(0,0,0,255)"}}
+				},
+				"textVariables": {
+					"text": "starrStationBasisParameter[wStationsnummer].wFehlerNummer"
+				},
+				"colorVariables": {
+					"toggleColor": "StationBasisParameter.starrStationBasisParameter[wStationsnummer].bFehler"
+				}
+			},
+			"inputConfiguration": {
+				"tap": {
+					"variable": "StationBasisParameter.starrStationBasisParameter[wStationsnummer].bReset"
+				}
+			}
+		},
+		{
+			"element": {"name":"GenElemInst_260","type":"rectangle","elementId":261},
+			"properties": {
+				"position": {"x":6,"y":6,"width":185,"height":25,"angle":0},
+				"center": {"x":99,"y":21},
+				"colors": {
+					"normalColors": {
+						"frameColor": {"color":"RGBA(0,0,0,255)"},
+						"fillColor": {"color":"RGBA(208,211,152,255)"}
+					},
+					"alarmColors": {
+						"frameColor": {"color":"RGBA(0,0,0,255)"},
+						"fillColor": {"color":"RGBA(255,255,255,255)"}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {"text":"%s","id":"2456"}
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"font": {"family":"Arial","size":9,"style":"Regular","fontColor":{"color":"RGBA(0,0,0,255)"}}
+				},
+				"textVariables": {
+					"text": "wStationsnummer"
+				}
+			}
+		},
+		{
+			"element": {"name":"GenElemInst_262","type":"rectangle","elementId":263},
+			"properties": {
+				"position": {"x":96,"y":61,"width":95,"height":15,"angle":0},
+				"center": {"x":144,"y":69},
+				"colors": {
+					"normalColors": {
+						"frameColor": {"color":"RGBA(0,0,0,255)"},
+						"fillColor": {"color":"RGBA(255,0,0,255)"}
+					},
+					"alarmColors": {
+						"frameColor": {"color":"RGBA(0,0,0,255)"},
+						"fillColor": {"color":"RGBA(0,255,0,255)"}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {"text":"Freigabe","id":"1272"}
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"font": {"family":"Arial","size":6.75,"style":"Regular","fontColor":{"color":"RGBA(0,0,0,255)"}}
+				},
+				"colorVariables": {
+					"toggleColor": "StationBasisParameter.starrStationBasisParameter[wStationsnummer].bFreigabe"
+				}
+			}
+		},
+		{
+			"element": {"name":"GenElemInst_264","type":"rectangle","elementId":265},
+			"properties": {
+				"position": {"x":96,"y":31,"width":95,"height":15,"angle":0},
+				"center": {"x":144,"y":39},
+				"colors": {
+					"normalColors": {
+						"frameColor": {"color":"RGBA(0,0,0,255)"},
+						"fillColor": {"color":"RGBA(255,0,0,255)"}
+					},
+					"alarmColors": {
+						"frameColor": {"color":"RGBA(0,0,0,255)"},
+						"fillColor": {"color":"RGBA(0,255,0,255)"}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {"text":"Referenz","id":"591"}
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"font": {"family":"Arial","size":6.75,"style":"Regular","fontColor":{"color":"RGBA(0,0,0,255)"}}
+				},
+				"colorVariables": {
+					"toggleColor": "StationBasisParameter.starrStationBasisParameter[wStationsnummer].bIstReferenziert"
+				}
+			}
+		},
+		{
+			"element": {"name":"GenElemInst_284","type":"rectangle","elementId":285},
+			"properties": {
+				"position": {"x":6,"y":31,"width":90,"height":45,"angle":0},
+				"center": {"x":51,"y":54},
+				"colors": {
+					"normalColors": {
+						"frameColor": {"color":"RGBA(0,0,0,255)"},
+						"fillColor": {"color":"RGBA(128,128,255,255)"}
+					},
+					"alarmColors": {
+						"frameColor": {"color":"RGBA(0,0,0,255)"},
+						"fillColor": {"color":"RGBA(255,0,0,255)"}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {"text":"Status","id":"48"}
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"font": {"family":"Roboto Cn","size":9,"style":"Regular","fontColor":{"color":"RGBA(255,255,255,255)"}}
+				},
+				"colorVariables": {
+					"toggleColor": "(Global_Vars.gbFlashbit05sec AND .starrStationBasisParameter[wStationsnummer].bFehler) <> 0"
+				}
+			}
+		},
+		{
+			"element": {"name":"GenElemInst_286","type":"roundedRectangle","elementId":287},
+			"properties": {
+				"position": {"x":7,"y":287,"width":185,"height":30,"angle":0},
+				"center": {"x":100,"y":302},
+				"colors": {
+					"normalColors": {
+						"frameColor": {"color":"RGBA(0,0,0,255)"},
+						"fillColor": {"color":"RGBA(255,128,0,255)"}
+					},
+					"alarmColors": {
+						"frameColor": {"color":"RGBA(0,0,0,255)"},
+						"fillColor": {"color":"RGBA(255,255,255,255)"}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {"text":"Förderer SF","id":"4053"}
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"font": {"family":"Arial","size":9,"style":"Regular","fontColor":{"color":"RGBA(0,0,0,255)"}}
+				},
+				"common": {
+					"staticOptimized": true
+				}
+			}
+		},
+		{
+			"element": {"name":"GenElemInst_576","type":"ellipse","elementId":583},
+			"properties": {
+				"position": {"x":10,"y":262,"width":13,"height":13,"angle":0},
+				"center": {"x":17,"y":269},
+				"colors": {
+					"normalColors": {
+						"frameColor": {"color":"RGBA(0,0,0,255)"},
+						"fillColor": {"color":"RGBA(255,255,255,255)"}
+					},
+					"alarmColors": {
+						"frameColor": {"color":"RGBA(0,0,0,255)"},
+						"fillColor": {"color":"RGBA(0,255,0,255)"}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"font": {"family":"Arial","size":9,"style":"Regular","fontColor":{"color":"RGBA(0,0,0,255)"}}
+				},
+				"colorVariables": {
+					"toggleColor": "abgStationsstatusVisu[wStationsnummer].bSensorEinlauf[1]"
+				}
+			}
+		},
+		{
+			"element": {"name":"GenElemInst_753","type":"ellipse","elementId":734},
+			"properties": {
+				"position": {"x":173,"y":262,"width":13,"height":13,"angle":0},
+				"center": {"x":180,"y":269},
+				"colors": {
+					"normalColors": {
+						"frameColor": {"color":"RGBA(0,0,0,255)"},
+						"fillColor": {"color":"RGBA(255,255,255,255)"}
+					},
+					"alarmColors": {
+						"frameColor": {"color":"RGBA(0,0,0,255)"},
+						"fillColor": {"color":"RGBA(0,255,0,255)"}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"font": {"family":"Arial","size":9,"style":"Regular","fontColor":{"color":"RGBA(0,0,0,255)"}}
+				},
+				"colorVariables": {
+					"toggleColor": "abgStationsstatusVisu[wStationsnummer].bSensorAuslauf[1]"
+				}
+			}
+		},
+		{
+			"element": {"name":"GenElemInst_765","type":"ellipse","elementId":746},
+			"properties": {
+				"position": {"x":149,"y":262,"width":13,"height":13,"angle":0},
+				"center": {"x":156,"y":269},
+				"colors": {
+					"normalColors": {
+						"frameColor": {"color":"RGBA(0,0,0,255)"},
+						"fillColor": {"color":"RGBA(255,255,255,255)"}
+					},
+					"alarmColors": {
+						"frameColor": {"color":"RGBA(0,0,0,255)"},
+						"fillColor": {"color":"RGBA(0,255,0,255)"}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"font": {"family":"Arial","size":9,"style":"Regular","fontColor":{"color":"RGBA(0,0,0,255)"}}
+				},
+				"colorVariables": {
+					"toggleColor": "abgStationsstatusVisu[wStationsnummer].bSensorAuslaufVorab[1]"
+				}
+			}
+		},
+		{
+			"element": {"name":"GenElemInst_775","type":"ellipse","elementId":756},
+			"properties": {
+				"position": {"x":30,"y":262,"width":13,"height":13,"angle":0},
+				"center": {"x":37,"y":269},
+				"colors": {
+					"normalColors": {
+						"frameColor": {"color":"RGBA(0,0,0,255)"},
+						"fillColor": {"color":"RGBA(255,255,255,255)"}
+					},
+					"alarmColors": {
+						"frameColor": {"color":"RGBA(0,0,0,255)"},
+						"fillColor": {"color":"RGBA(0,255,0,255)"}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"font": {"family":"Arial","size":9,"style":"Regular","fontColor":{"color":"RGBA(0,0,0,255)"}}
+				},
+				"colorVariables": {
+					"toggleColor": "abgStationsstatusVisu[wStationsnummer].bSensorEinlaufVorab[1]"
+				}
+			}
+		},
+		{
+			"element": {"name":"GenElemInst_805","type":"rectangle","elementId":759},
+			"properties": {
+				"position": {"x":7,"y":421,"width":185,"height":30,"angle":0},
+				"center": {"x":100,"y":436},
+				"colors": {
+					"normalColors": {
+						"frameColor": {"color":"RGBA(0,0,0,255)"},
+						"fillColor": {"color":"RGBA(255,255,255,255)"}
+					},
+					"alarmColors": {
+						"frameColor": {"color":"RGBA(0,0,0,255)"},
+						"fillColor": {"color":"RGBA(0,255,0,255)"}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {"text":"Kippen 90°","id":"303"}
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"font": {"family":"Arial","size":9,"style":"Regular","fontColor":{"color":"RGBA(0,0,0,255)"}}
+				},
+				"colorVariables": {
+					"toggleColor": "abgStationsstatusVisu[wStationsnummer].epKippStatus = eKippen_Position_90Grad"
+				},
+				"stateVariables": {
+					"invisible": "NOT StationBasisParameter.starrStationBasisParameter[wStationsnummer].stMKs.stStationsAufbau.bKippen[1]",
+					"inputDeactivated": "NOT StationBasisParameter.starrStationBasisParameter[wStationsnummer].stMKs.stStationsAufbau.bKippen[1]"
+				}
+			},
+			"inputConfiguration": {
+				"tap": {
+					"variable": "VISU_VARS.bgVISUKippen_90_Grad[wStationsnummer]"
+				}
+			}
+		},
+		{
+			"element": {"name":"GenElemInst_807","type":"rectangle","elementId":761},
+			"properties": {
+				"position": {"x":7,"y":451,"width":185,"height":30,"angle":0},
+				"center": {"x":100,"y":466},
+				"colors": {
+					"normalColors": {
+						"frameColor": {"color":"RGBA(0,0,0,255)"},
+						"fillColor": {"color":"RGBA(255,255,255,255)"}
+					},
+					"alarmColors": {
+						"frameColor": {"color":"RGBA(0,0,0,255)"},
+						"fillColor": {"color":"RGBA(0,255,0,255)"}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {"text":"Kippen 84°","id":"1430"}
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"font": {"family":"Arial","size":9,"style":"Regular","fontColor":{"color":"RGBA(0,0,0,255)"}}
+				},
+				"colorVariables": {
+					"toggleColor": "abgStationsstatusVisu[wStationsnummer].epKippStatus = eKippen_Position_84Grad"
+				},
+				"stateVariables": {
+					"invisible": "NOT StationBasisParameter.starrStationBasisParameter[wStationsnummer].stMKs.stStationsAufbau.bKippen[1]",
+					"inputDeactivated": "NOT StationBasisParameter.starrStationBasisParameter[wStationsnummer].stMKs.stStationsAufbau.bKippen[1]"
+				}
+			},
+			"inputConfiguration": {
+				"tap": {
+					"variable": "VISU_VARS.bgVISUKippen_84_Grad[wStationsnummer]"
+				}
+			}
+		},
+		{
+			"element": {"name":"GenElemInst_820","type":"group","elementId":776},
+			"properties": {
+				"scalingType": "anisotropic",
+				"position": {"x":6,"y":76,"width":185,"height":30,"angle":0},
+				"center": {"x":98,"y":91},
+				"colors": {
+					"normalColor": {"color":"RGBA(212,208,200,255)"},
+					"alarmColor": {"color":"RGBA(255,0,0,255)"}
+				},
+				"appearance": {
+					"lineWidth": 1
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"textFormat": "default",
+					"font": {"name":"Font-Standard","family":"Arial","size":9,"style":"Regular","fontColor":{"color":"RGBA(0,0,0,255)"}}
+				},
+				"colorVariables": {
+					"toggleColor": "<toggle/tap variable>"
+				},
+				"stateVariables": {
+					"invisible": "NOT StationBasisParameter.starrStationBasisParameter[wStationsnummer].stMKs.stStationsAufbau.bKippen[1]",
+					"inputDeactivated": "NOT StationBasisParameter.starrStationBasisParameter[wStationsnummer].stMKs.stStationsAufbau.bKippen[1]"
+				}
+			},
+			"nestedElements": [
+				{
+					"element": {"name":"GenElemInst_809","type":"rectangle","elementId":763},
+					"properties": {
+						"position": {"x":0,"y":0,"width":90,"height":30,"angle":0},
+						"center": {"x":45,"y":15},
+						"colors": {
+							"normalColors": {
+								"frameColor": {"color":"RGBA(0,0,0,255)"},
+								"fillColor": {"color":"RGBA(128,128,255,255)"}
+							},
+							"alarmColors": {
+								"frameColor": {"color":"RGBA(0,0,0,255)"},
+								"fillColor": {"color":"RGBA(255,0,0,255)"}
+							}
+						},
+						"appearance": {
+							"lineWidth": 1,
+							"fillAttributes": "filled",
+							"lineStyle": "solid"
+						},
+						"texts": {
+							"text": {"text":"Kippen","id":"2486"}
+						},
+						"textProperties": {
+							"horizontalAlignment": "centeredHorizontal",
+							"verticalAlignment": "centered",
+							"font": {"family":"Roboto Cn","size":9,"style":"Regular","fontColor":{"color":"RGBA(255,255,255,255)"}}
+						},
+						"colorVariables": {
+							"toggleColor": "(Global_Vars.gbFlashbit05sec AND abgStationsstatusVisu[wStationsnummer].bKippenFehler) <> 0"
+						}
+					}
+				},
+				{
+					"element": {"name":"GenElemInst_811","type":"rectangle","elementId":765},
+					"properties": {
+						"position": {"x":90,"y":0,"width":95,"height":15,"angle":0},
+						"center": {"x":138,"y":8},
+						"colors": {
+							"normalColors": {
+								"frameColor": {"color":"RGBA(0,0,0,255)"},
+								"fillColor": {"color":"RGBA(192,192,192,255)"}
+							},
+							"alarmColors": {
+								"frameColor": {"color":"RGBA(0,0,0,255)"},
+								"fillColor": {"color":"RGBA(255,0,0,255)"}
+							}
+						},
+						"appearance": {
+							"lineWidth": 1,
+							"fillAttributes": "filled",
+							"lineStyle": "solid"
+						},
+						"textProperties": {
+							"horizontalAlignment": "centeredHorizontal",
+							"verticalAlignment": "centered",
+							"font": {"family":"Arial","size":6.75,"style":"Regular","fontColor":{"color":"RGBA(0,0,0,255)"}}
+						},
+						"common": {
+							"staticOptimized": true
+						}
+					}
+				},
+				{
+					"element": {"name":"GenElemInst_813","type":"rectangle","elementId":767},
+					"properties": {
+						"position": {"x":90,"y":14,"width":95,"height":16,"angle":0},
+						"center": {"x":138,"y":22},
+						"colors": {
+							"normalColors": {
+								"frameColor": {"color":"RGBA(0,0,0,255)"},
+								"fillColor": {"color":"RGBA(255,255,128,255)"}
+							},
+							"alarmColors": {
+								"frameColor": {"color":"RGBA(0,0,0,255)"},
+								"fillColor": {"color":"RGBA(0,255,0,255)"}
+							}
+						},
+						"appearance": {
+							"lineWidth": 1,
+							"fillAttributes": "filled",
+							"lineStyle": "solid"
+						},
+						"texts": {
+							"text": {"text":"%s","id":"2456"}
+						},
+						"textProperties": {
+							"horizontalAlignment": "centeredHorizontal",
+							"verticalAlignment": "centered",
+							"font": {"family":"Arial","size":6.75,"style":"Regular","fontColor":{"color":"RGBA(0,0,0,255)"}}
+						},
+						"textVariables": {
+							"text": "abgStationsstatusVisu[wStationsnummer].epKippStatus"
+						},
+						"stateVariables": {
+							"invisible": "NOT StationBasisParameter.starrStationBasisParameter[wStationsnummer].stMKs.stStationsAufbau.bKippen[1]"
+						}
+					}
+				}
+			]
+		},
+		{
+			"element": {"name":"GenElemInst_815","type":"rectangle","elementId":770},
+			"properties": {
+				"position": {"x":7,"y":321,"width":185,"height":30,"angle":0},
+				"center": {"x":100,"y":336},
+				"colors": {
+					"normalColors": {
+						"frameColor": {"color":"RGBA(0,0,0,255)"},
+						"fillColor": {"color":"RGBA(255,255,255,255)"}
+					},
+					"alarmColors": {
+						"frameColor": {"color":"RGBA(0,0,0,255)"},
+						"fillColor": {"color":"RGBA(0,255,0,255)"}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {"text":"Gebläse ein / aus","id":"1255"}
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"font": {"family":"Arial","size":9,"style":"Regular","fontColor":{"color":"RGBA(0,0,0,255)"}}
+				},
+				"colorVariables": {
+					"toggleColor": "VISU_VARS.bgVISUGeblaese[wStationsnummer,1]"
+				},
+				"stateVariables": {
+					"invisible": "NOT StationBasisParameter.starrStationBasisParameter[wStationsnummer].stMKs.stStationsAufbau.bGeblase[1]",
+					"inputDeactivated": "NOT StationBasisParameter.starrStationBasisParameter[wStationsnummer].stMKs.stStationsAufbau.bGeblase[1]"
+				}
+			},
+			"inputConfiguration": {
+				"toggle": {
+					"variable": "VISU_VARS.bgVISUGeblaese[wStationsnummer,1]"
+				}
+			}
+		},
+		{
+			"element": {"name":"GenElemInst_817","type":"rectangle","elementId":772},
+			"properties": {
+				"position": {"x":7,"y":487,"width":185,"height":30,"angle":0},
+				"center": {"x":97,"y":500},
+				"colors": {
+					"normalColors": {
+						"frameColor": {"color":"RGBA(0,0,0,255)"},
+						"fillColor": {"color":"RGBA(255,255,255,255)"}
+					},
+					"alarmColors": {
+						"frameColor": {"color":"RGBA(0,0,0,255)"},
+						"fillColor": {"color":"RGBA(0,255,0,255)"}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {"text":"Wandverstellung min","id":"1966"}
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"font": {"family":"Arial","size":9,"style":"Regular","fontColor":{"color":"RGBA(0,0,0,255)"}}
+				},
+				"colorVariables": {
+					"toggleColor": "abgStationsstatusVisu[wStationsnummer].epWandverstellungStatus[1]= eZylinderStellung16mm"
+				},
+				"stateVariables": {
+					"invisible": "NOT StationBasisParameter.starrStationBasisParameter[wStationsnummer].stMKs.stStationsAufbau.bTransportVerstellung[1] AND NOT StationBasisParameter.starrStationBasisParameter[wStationsnummer].stMKs.stStationsAufbau.bRoellchenleiste[1]",
+					"inputDeactivated": "NOT StationBasisParameter.starrStationBasisParameter[wStationsnummer].stMKs.stStationsAufbau.bTransportVerstellung[1] AND NOT StationBasisParameter.starrStationBasisParameter[wStationsnummer].stMKs.stStationsAufbau.bRoellchenleiste[1]"
+				}
+			},
+			"inputConfiguration": {
+				"tap": {
+					"variable": "VISU_VARS.bgVISUGlastransportOeffnungMinimal[wStationsnummer,1]"
+				}
+			}
+		},
+		{
+			"element": {"name":"GenElemInst_819","type":"rectangle","elementId":774},
+			"properties": {
+				"position": {"x":7,"y":517,"width":185,"height":30,"angle":0},
+				"center": {"x":97,"y":530},
+				"colors": {
+					"normalColors": {
+						"frameColor": {"color":"RGBA(0,0,0,255)"},
+						"fillColor": {"color":"RGBA(255,255,255,255)"}
+					},
+					"alarmColors": {
+						"frameColor": {"color":"RGBA(0,0,0,255)"},
+						"fillColor": {"color":"RGBA(0,255,0,255)"}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {"text":"Wandverstellung mittel","id":"1591"}
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"font": {"family":"Arial","size":9,"style":"Regular","fontColor":{"color":"RGBA(0,0,0,255)"}}
+				},
+				"colorVariables": {
+					"toggleColor": "abgStationsstatusVisu[wStationsnummer].epWandverstellungStatus[1]= eZylinderStellung23mm"
+				},
+				"stateVariables": {
+					"invisible": "NOT StationBasisParameter.starrStationBasisParameter[wStationsnummer].stMKs.stStationsAufbau.bTransportVerstellung[1] AND NOT StationBasisParameter.starrStationBasisParameter[wStationsnummer].stMKs.stStationsAufbau.bRoellchenleiste[1]",
+					"inputDeactivated": "NOT StationBasisParameter.starrStationBasisParameter[wStationsnummer].stMKs.stStationsAufbau.bTransportVerstellung[1] AND NOT StationBasisParameter.starrStationBasisParameter[wStationsnummer].stMKs.stStationsAufbau.bRoellchenleiste[1]"
+				}
+			},
+			"inputConfiguration": {
+				"tap": {
+					"variable": "VISU_VARS.bgVISUGlastransportOeffnungMittel[wStationsnummer,1]"
+				}
+			}
+		},
+		{
+			"element": {"name":"GenElemInst_821","type":"rectangle","elementId":779},
+			"properties": {
+				"position": {"x":6,"y":557,"width":185,"height":30,"angle":0},
+				"center": {"x":99,"y":572},
+				"colors": {
+					"normalColors": {
+						"frameColor": {"color":"RGBA(0,0,0,255)"},
+						"fillColor": {"color":"RGBA(255,255,255,255)"}
+					},
+					"alarmColors": {
+						"frameColor": {"color":"RGBA(0,0,0,255)"},
+						"fillColor": {"color":"RGBA(0,255,0,255)"}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {"text":"Quit Eintransport","id":"4624"}
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"font": {"family":"Arial","size":9,"style":"Regular","fontColor":{"color":"RGBA(0,0,0,255)"}}
+				},
+				"stateVariables": {
+					"invisible": "NOT (StationBasisParameter.starrStationBasisParameter[wStationsnummer].stMKs.stSchnittstellendaten.wVorgaengerStation > 500 AND StationBasisParameter.starrStationBasisParameter[wStationsnummer].stMKs.stSchnittstellendaten.wVorgaengerStation < 600)",
+					"inputDeactivated": "NOT (StationBasisParameter.starrStationBasisParameter[wStationsnummer].stMKs.stSchnittstellendaten.wVorgaengerStation > 500 AND StationBasisParameter.starrStationBasisParameter[wStationsnummer].stMKs.stSchnittstellendaten.wVorgaengerStation < 600)"
+				}
+			},
+			"inputConfiguration": {
+				"tap": {
+					"variable": "VISU_VARS.bgVisuQuittEintransport[wStationsnummer]"
+				}
+			}
+		}
+	],
+	"visuSizeManager": {
+		"sizes": [
+			{
+				"version": 2,
+				"width": 193,
+				"height": 588
+			}
+		]
+	}
+}

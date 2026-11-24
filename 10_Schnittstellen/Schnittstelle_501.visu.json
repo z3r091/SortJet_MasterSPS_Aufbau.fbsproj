@@ -1,0 +1,63 @@
+{
+	"v3Meta": {
+		"objectGuid": "a631fb82-bd5a-4f02-b36e-f3de618fee95"
+	},
+	"visualizationProperties": {
+		"useParentSizeProperties": true
+	},
+	"visuVersion": "4.11.0.0",
+	"visuProfileVersion": "4.10.0.0",
+	"elementList": [
+		{
+			"element": {"name":"GenElemInst_3","type":"frame","elementId":1},
+			"properties": {
+				"center": {"x":89,"y":49},
+				"colors": {
+					"normalColor": {"color":"RGBA(212,208,200,255)"},
+					"alarmColor": {"color":"RGBA(255,0,0,255)"}
+				},
+				"appearance": {
+					"lineWidth": 1
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"textFormat": "default",
+					"font": {"name":"Font-Standard","family":"Arial","size":9,"style":"Regular","fontColor":{"color":"RGBA(0,0,0,255)"}}
+				},
+				"colorVariables": {
+					"toggleColor": "<toggle/tap variable>"
+				},
+				"frameType": "noFrame",
+				"scalingType": "anisotropic",
+				"references": [
+					{
+						"referencedVisualization": "Vorlage_Schnittstelle_Portale",
+						"arguments": [
+							{
+								"name": "wStationsnummer",
+								"type": "WORD",
+								"argType": "VAR_IN_OUT",
+								"value": "starrFremdanlageEinlaufStationBasisParameter[501].stMKs.stStationsNummern.NummerIntern"
+							}
+						]
+					}
+				],
+				"position": {"x":14,"y":34,"width":348,"height":292,"angle":0},
+				"common": {
+					"staticOptimized": true
+				}
+			}
+		}
+	],
+	"frameInterfaceConfiguration": [],
+	"visuSizeManager": {
+		"sizes": [
+			{
+				"version": 2,
+				"width": 362,
+				"height": 326
+			}
+		]
+	}
+}

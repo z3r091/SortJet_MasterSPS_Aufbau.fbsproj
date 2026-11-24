@@ -1,0 +1,322 @@
+{
+	"v3Meta": {
+		"objectGuid": "430a445d-9772-4ef0-bb1f-09bebe32be52"
+	},
+	"visuVersion": "4.11.0.0",
+	"visuProfileVersion": "4.10.0.0",
+	"interface": [
+		"VAR_IN_OUT",
+		"<TAB>wStationsnummer : WORD;",
+		"<TAB>",
+		"END_VAR",
+		""
+	],
+	"elementList": [
+		{
+			"element": {"name":"GenElemInst_765","type":"textField","elementId":744},
+			"properties": {
+				"colors": {
+					"normalColors": {
+						"frameColor": {"name":"Element-Frame-Color","color":"RGBA(212,208,200,255)"},
+						"fillColor": {"name":"Element-Fill-Color","color":"RGBA(255,255,255,255)"}
+					},
+					"alarmColors": {
+						"frameColor": {"name":"Dialog-HeaderColor","color":"RGBA(153,153,153,255)"},
+						"fillColor": {"color":"RGBA(0,255,0,255)"}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1
+				},
+				"shadowType": "fromStyle",
+				"texts": {
+					"text": {"text":"Taster Glas angelegt","id":"1510"}
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"textFormat": "default",
+					"font": {"name":"Font-Standard","family":"Arial","size":9,"style":"Regular","fontColor":{"name":"Font-Default-Color","color":"RGBA(0,0,0,255)"}}
+				},
+				"colorVariables": {
+					"toggleColor": "abgStationsstatusVisu[wStationsnummer].bInTasterGlasAngelegt"
+				},
+				"position": {"x":184,"y":99,"width":150,"height":30,"angle":0},
+				"center": {"x":259,"y":114}
+			}
+		},
+		{
+			"element": {"name":"GenElemInst_767","type":"textField","elementId":746},
+			"properties": {
+				"colors": {
+					"normalColors": {
+						"frameColor": {"name":"Element-Frame-Color","color":"RGBA(212,208,200,255)"},
+						"fillColor": {"name":"Element-Fill-Color","color":"RGBA(255,255,255,255)"}
+					},
+					"alarmColors": {
+						"frameColor": {"name":"Dialog-HeaderColor","color":"RGBA(153,153,153,255)"},
+						"fillColor": {"color":"RGBA(0,255,0,255)"}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1
+				},
+				"shadowType": "fromStyle",
+				"texts": {
+					"text": {"text":"Taster Gebläse","id":"206"}
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"textFormat": "default",
+					"font": {"name":"Font-Standard","family":"Arial","size":9,"style":"Regular","fontColor":{"name":"Font-Default-Color","color":"RGBA(0,0,0,255)"}}
+				},
+				"colorVariables": {
+					"toggleColor": "abgStationsstatusVisu[wStationsnummer].bInTasterGeblaese"
+				},
+				"position": {"x":184,"y":129,"width":150,"height":30,"angle":0},
+				"center": {"x":259,"y":144}
+			}
+		},
+		{
+			"element": {"name":"GenElemInst_775","type":"label","elementId":754},
+			"properties": {
+				"texts": {
+					"text": {"text":"Ausgänge","id":"530"}
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"textFormat": "default",
+					"font": {"name":"Font-Standard","family":"Arial","size":9,"style":"Regular","fontColor":{"name":"Font-Default-Color","color":"RGBA(0,0,0,255)"}}
+				},
+				"position": {"x":16,"y":68,"width":156,"height":30,"angle":0},
+				"center": {"x":94,"y":83},
+				"common": {
+					"staticOptimized": true
+				}
+			}
+		},
+		{
+			"element": {"name":"GenElemInst_777","type":"label","elementId":756},
+			"properties": {
+				"texts": {
+					"text": {"text":"Eingänge","id":"4249"}
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"textFormat": "default",
+					"font": {"name":"Font-Standard","family":"Arial","size":9,"style":"Regular","fontColor":{"name":"Font-Default-Color","color":"RGBA(0,0,0,255)"}}
+				},
+				"position": {"x":183,"y":68,"width":156,"height":30,"angle":0},
+				"center": {"x":261,"y":83},
+				"common": {
+					"staticOptimized": true
+				}
+			}
+		},
+		{
+			"element": {"name":"GenElemInst_778","type":"textField","elementId":757},
+			"properties": {
+				"colors": {
+					"normalColors": {
+						"frameColor": {"name":"Element-Frame-Color","color":"RGBA(212,208,200,255)"},
+						"fillColor": {"name":"Element-Fill-Color","color":"RGBA(255,255,255,255)"}
+					},
+					"alarmColors": {
+						"frameColor": {"name":"Element-Alarm-Frame-Color","color":"RGBA(255,0,0,255)"},
+						"fillColor": {"name":"Element-Alarm-Fill-Color","color":"RGBA(255,207,207,255)"}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1
+				},
+				"shadowType": "fromStyle",
+				"texts": {
+					"text": {"text":"Anlegetisch %s","id":"3846"}
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"textFormat": "default",
+					"font": {"name":"Font-Standard","family":"Arial","size":9,"style":"Regular","fontColor":{"name":"Font-Default-Color","color":"RGBA(0,0,0,255)"}}
+				},
+				"textVariables": {
+					"text": "wStationsnummer"
+				},
+				"colorVariables": {
+					"toggleColor": "<toggle/tap variable>"
+				},
+				"position": {"x":20,"y":28,"width":314,"height":30,"angle":0},
+				"center": {"x":177,"y":43}
+			}
+		},
+		{
+			"element": {"name":"GenElemInst_780","type":"textField","elementId":759},
+			"properties": {
+				"colors": {
+					"normalColors": {
+						"frameColor": {"name":"Element-Frame-Color","color":"RGBA(212,208,200,255)"},
+						"fillColor": {"name":"Element-Fill-Color","color":"RGBA(255,255,255,255)"}
+					},
+					"alarmColors": {
+						"frameColor": {"name":"Dialog-HeaderColor","color":"RGBA(153,153,153,255)"},
+						"fillColor": {"color":"RGBA(0,255,0,255)"}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1
+				},
+				"shadowType": "fromStyle",
+				"texts": {
+					"text": {"text":"Taster Fehlmessung","id":"3605"}
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"textFormat": "default",
+					"font": {"name":"Font-Standard","family":"Arial","size":9,"style":"Regular","fontColor":{"name":"Font-Default-Color","color":"RGBA(0,0,0,255)"}}
+				},
+				"colorVariables": {
+					"toggleColor": "abgStationsstatusVisu[wStationsnummer].bInTasterFehlmessung"
+				},
+				"position": {"x":184,"y":189,"width":150,"height":30,"angle":0},
+				"center": {"x":259,"y":204}
+			}
+		},
+		{
+			"element": {"name":"GenElemInst_782","type":"button","elementId":761},
+			"properties": {
+				"position": {"x":20,"y":99,"width":150,"height":30,"angle":0},
+				"center": {"x":95,"y":114},
+				"colors": {
+					"normalColor": {"name":"Element-Control-Color","color":"RGBA(212,208,200,255)"},
+					"alarmColor": {"name":"Element-Alarm-Fill-Color","color":"RGBA(212,208,200,255)"}
+				},
+				"texts": {
+					"text": {"text":"Ampel rot","id":"2169"}
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"textFormat": "default",
+					"font": {"name":"Font-Standard","family":"Arial","size":9,"style":"Regular","fontColor":{"name":"Element-Button-FontColor","color":"RGBA(0,0,0,255)"}}
+				},
+				"colorVariables": {
+					"toggleColor": "abgStationsstatusVisu[wStationsnummer].bOutAmpelRot"
+				},
+				"buttonStateVariable": "<toggle/tap variable>"
+			},
+			"inputConfiguration": {
+				"tap": {
+					"variable": "abgStationsstatusVisu[wStationsnummer].bOutAmpelRot"
+				}
+			}
+		},
+		{
+			"element": {"name":"GenElemInst_784","type":"button","elementId":763},
+			"properties": {
+				"position": {"x":21,"y":133,"width":150,"height":30,"angle":0},
+				"center": {"x":96,"y":148},
+				"colors": {
+					"normalColor": {"name":"Element-Control-Color","color":"RGBA(212,208,200,255)"},
+					"alarmColor": {"name":"Element-Alarm-Fill-Color","color":"RGBA(212,208,200,255)"}
+				},
+				"texts": {
+					"text": {"text":"Ampel grün","id":"2196"}
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"textFormat": "default",
+					"font": {"name":"Font-Standard","family":"Arial","size":9,"style":"Regular","fontColor":{"name":"Element-Button-FontColor","color":"RGBA(0,0,0,255)"}}
+				},
+				"colorVariables": {
+					"toggleColor": "abgStationsstatusVisu[wStationsnummer].bOutAmpelGruen"
+				},
+				"buttonStateVariable": "<toggle/tap variable>"
+			},
+			"inputConfiguration": {
+				"tap": {
+					"variable": "abgStationsstatusVisu[wStationsnummer].bOutAmpelGruen"
+				}
+			}
+		},
+		{
+			"element": {"name":"GenElemInst_788","type":"textField","elementId":767},
+			"properties": {
+				"colors": {
+					"normalColors": {
+						"frameColor": {"name":"Element-Frame-Color","color":"RGBA(212,208,200,255)"},
+						"fillColor": {"name":"Element-Fill-Color","color":"RGBA(255,255,255,255)"}
+					},
+					"alarmColors": {
+						"frameColor": {"name":"Dialog-HeaderColor","color":"RGBA(153,153,153,255)"},
+						"fillColor": {"color":"RGBA(0,255,0,255)"}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1
+				},
+				"shadowType": "fromStyle",
+				"texts": {
+					"text": {"text":"Taster Glasbruch","id":"3856"}
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"textFormat": "default",
+					"font": {"name":"Font-Standard","family":"Arial","size":9,"style":"Regular","fontColor":{"name":"Font-Default-Color","color":"RGBA(0,0,0,255)"}}
+				},
+				"colorVariables": {
+					"toggleColor": "abgStationsstatusVisu[wStationsnummer].bInTasterGlasbruch"
+				},
+				"position": {"x":184,"y":219,"width":150,"height":30,"angle":0},
+				"center": {"x":259,"y":234}
+			}
+		},
+		{
+			"element": {"name":"GenElemInst_790","type":"textField","elementId":769},
+			"properties": {
+				"colors": {
+					"normalColors": {
+						"frameColor": {"name":"Element-Frame-Color","color":"RGBA(212,208,200,255)"},
+						"fillColor": {"name":"Element-Fill-Color","color":"RGBA(255,255,255,255)"}
+					},
+					"alarmColors": {
+						"frameColor": {"name":"Dialog-HeaderColor","color":"RGBA(153,153,153,255)"},
+						"fillColor": {"color":"RGBA(0,255,0,255)"}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1
+				},
+				"shadowType": "fromStyle",
+				"texts": {
+					"text": {"text":"Taster Riemen zurück","id":"1427"}
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"textFormat": "default",
+					"font": {"name":"Font-Standard","family":"Arial","size":9,"style":"Regular","fontColor":{"name":"Font-Default-Color","color":"RGBA(0,0,0,255)"}}
+				},
+				"colorVariables": {
+					"toggleColor": "abgStationsstatusVisu[wStationsnummer].bInRiemenZurueck"
+				},
+				"position": {"x":184,"y":159,"width":150,"height":30,"angle":0},
+				"center": {"x":259,"y":174}
+			}
+		}
+	],
+	"visuSizeManager": {
+		"sizes": [
+			{
+				"version": 2,
+				"width": 338,
+				"height": 250
+			}
+		]
+	}
+}

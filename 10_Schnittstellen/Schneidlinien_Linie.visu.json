@@ -1,0 +1,95 @@
+{
+	"v3Meta": {
+		"objectGuid": "e508f0ac-99e0-4c92-a3f9-47ef087d173a"
+	},
+	"visualizationProperties": {
+		"useParentSizeProperties": true
+	},
+	"visuVersion": "4.11.0.0",
+	"visuProfileVersion": "4.10.0.0",
+	"elementList": [
+		{
+			"element": {"name":"GenElemInst_2","type":"rectangle","elementId":2},
+			"properties": {
+				"position": {"x":265,"y":165,"width":234,"height":30,"angle":0},
+				"center": {"x":382,"y":180},
+				"colors": {
+					"normalColors": {
+						"frameColor": {"color":"RGBA(0,0,0,255)"},
+						"fillColor": {"color":"RGBA(255,255,255,255)"}
+					},
+					"alarmColors": {
+						"frameColor": {"color":"RGBA(0,0,0,255)"},
+						"fillColor": {"color":"RGBA(0,255,0,255)"}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1
+				},
+				"texts": {
+					"text": {"text":"401 Bereit zum Eintransport","id":"815"}
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"textFormat": "default",
+					"font": {"name":"Font-Standard","family":"Arial","size":9,"style":"Regular","fontColor":{"color":"RGBA(0,0,0,255)"}}
+				},
+				"colorVariables": {
+					"toggleColor": "VISU_VARS.abgVISUFreigabeFremdanlage[401]"
+				}
+			},
+			"inputConfiguration": {
+				"toggle": {
+					"variable": "VISU_VARS.abgVISUFreigabeFremdanlage[401]"
+				}
+			}
+		},
+		{
+			"element": {"name":"GenElemInst_3","type":"rectangle","elementId":5},
+			"properties": {
+				"position": {"x":265,"y":208,"width":234,"height":30,"angle":0},
+				"center": {"x":382,"y":223},
+				"colors": {
+					"normalColors": {
+						"frameColor": {"color":"RGBA(0,0,0,255)"},
+						"fillColor": {"color":"RGBA(255,255,255,255)"}
+					},
+					"alarmColors": {
+						"frameColor": {"color":"RGBA(0,0,0,255)"},
+						"fillColor": {"color":"RGBA(0,255,0,255)"}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1
+				},
+				"texts": {
+					"text": {"text":"402 Bereit zum Eintransport","id":"1354"}
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"textFormat": "default",
+					"font": {"name":"Font-Standard","family":"Arial","size":9,"style":"Regular","fontColor":{"color":"RGBA(0,0,0,255)"}}
+				},
+				"colorVariables": {
+					"toggleColor": "VISU_VARS.abgVISUFreigabeFremdanlage[402]"
+				}
+			},
+			"inputConfiguration": {
+				"toggle": {
+					"variable": "VISU_VARS.abgVISUFreigabeFremdanlage[402]"
+				}
+			}
+		}
+	],
+	"visuSizeManager": {
+		"sizes": [
+			{
+				"version": 2,
+				"width": 500,
+				"height": 239
+			}
+		]
+	}
+}
