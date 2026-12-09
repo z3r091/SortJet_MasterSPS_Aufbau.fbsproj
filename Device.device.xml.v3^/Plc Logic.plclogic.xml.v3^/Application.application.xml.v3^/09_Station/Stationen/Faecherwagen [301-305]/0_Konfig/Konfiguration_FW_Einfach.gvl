@@ -11,7 +11,7 @@ VAR_CONFIG
 
 //-------------------------------------------------------------------------------------------------
 // KONFIGURATION: FAECHERWAGENSTATIONEN VARIANTE EINFACH
-// Nur verwenden, wenn aFaecherwagenstation (Globale_Bausteine) vom Typ Faecherwagenstation_Einfach_FB_V01_00_00 ist,
+// Nur verwenden, wenn aFaecherwagenstation (Globale_Bausteine) vom Typ Faecherwagenstation_Einfach_FB_V01_00_02 ist,
 // sonst Attribut excludefrombuild setzen. Es darf immer nur eine Variante im Build sein.
 // Arretierung (Gegenhalter) und Schleusen-Taster/-Leuchte liegen am IO-Link und sind im Geraetebaum gemappt.
 // Faecherwagen vorhanden kommt aus der SLC (Interface_SLC, bpFaecherwagenVorhanden).
@@ -39,5 +39,4 @@ VAR_CONFIG
   Globale_Bausteine.aFaecherwagenstation[305].in_bAbrollsicherungOK                             AT %IX0.1    : BOOL; // IO-L - Abrollsicherung OK (Sammelmeldung Versorgung FW1 Rolltore / Abrollsicherung OK)
 
 END_VAR
-
 END_NAMESPACE

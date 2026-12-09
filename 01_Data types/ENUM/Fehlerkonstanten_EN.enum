@@ -556,6 +556,7 @@ TYPE Fehlerkonstanten_EN :
   cMELDUNG_STATION_KEINE_SCHEIBE_GEFUNDEN                                          := 746,  // Wildcard: Station:%d
   cMELDUNG_STATION_NOPPENSUCHE_FEHLGESCHLAGEN                                      := 747,  // Wildcard: Station:%d
   cMELDUNG_STATION_VORABKOMPONENTENANSTEUERUN_NOT_DONE                             := 748,  // Wildcard: Station:%d
+  cMELDUNG_STATION_ABLAUF_ZEITUEBERSCHREITUNG                                      := 749,  // Wildcard: Station:%d | Schritt:%d
 
   // ---------------------------------------------------------------------------------------
   // KATEGORIE: TRANSFERSHUTTLE ALLGEMEIN
@@ -625,6 +626,7 @@ TYPE Fehlerkonstanten_EN :
   cMELDUNG_FAECHERWAGEN_OBERWAGEN_INPOS_VERLOREN                                   := 831,  // Wildcard: Station:%d
   cMELDUNG_FAECHERWAGEN_KLEMMZYLINDER_NICHT_EINGEFAHREN                            := 832,  // Wildcard: Station:%d
   cMELDUNG_FAECHERWAGEN_HYDRAULIK_LAEUFT_NICHT                                     := 833,  // Wildcard: Station:%d
+  cMELDUNG_FAECHERWAGEN_EIN_UND_AUSTRANSPORT_GLEICHZEITIG                          := 834,  // Wildcard: Station:%d
 
   // ---------------------------------------------------------------------------------------
   // KATEGORIE: AUFTRAGSDATEN
@@ -708,4 +710,3 @@ TYPE Fehlerkonstanten_EN :
 
 ) WORD;
 END_TYPE
-

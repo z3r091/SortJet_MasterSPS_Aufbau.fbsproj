@@ -218,7 +218,14 @@ IF wlSimVorherigeBetriebsart <> wpBetriebsart THEN
       bpRestwegMaterialGefunden := FALSE;
 
     REFERENZ:
-      rlSimZielPosition := rpMinPosition;
+      IF ( ppAntriebsInformationen.stTyp = 'Belt' ) OR ( ppAntriebsInformationen.stTyp = 'BeltSl' ) THEN
+        // Riemenantrieb (Glastransport): wie MC_Home mit Position 0 wird nur die Istposition zurueckgesetzt, keine Fahrt
+        rpIstPosition := REAL#0.0;
+        rpIstGeschwindigkeit := REAL#0.0;
+        rlSimZielPosition := REAL#0.0;
+      ELSE
+        rlSimZielPosition := rpMinPosition;
+      END_IF
       blSimRelativZielGueltig := TRUE;
       blSimRestwegSucheFlanke := FALSE;
 
@@ -410,19 +417,22 @@ END_IF
 
 // Virtuelle Sensorik aus Position ableiten und wie im Echtbetrieb ueber die Umrichter-Eingaenge fuehren
 // (Sensor_1 = XG31_1, Sensor_2 = XG31_2, Sensor_3 = XG31_6, Sensor_4 = XG31_7, Sensor_5 = XG37_4)
-IF bpAktiviereLangsamfahrtNocke THEN
-  // Shuttle: XG31_1 / XG31_2 sind Langsamfahrnocken am positiven / negativen Wegende, Low-aktiv (FALSE = belegt)
-  rlSimNockenBreite := MAX( REAL#50.0, rlSimWegbereich * REAL#0.05 );
-  udipEingaengeUmrichter.cXG31_1_I_1 := NOT ( rpIstPosition >= ( rpMaxPosition - rlSimNockenBreite ) );
-  udipEingaengeUmrichter.cXG31_2_I_2 := NOT ( rpIstPosition <= ( rpMinPosition + rlSimNockenBreite ) );
-ELSE
-  udipEingaengeUmrichter.cXG31_1_I_1 := ( ABS( rpIstPosition - rlSimSensorPos1 ) <= rlSimSensorFenster );
-  udipEingaengeUmrichter.cXG31_2_I_2 := ( ABS( rpIstPosition - rlSimSensorPos2 ) <= rlSimSensorFenster );
+// Ist abgSimSensorenExtern gesetzt, kommen die Sensoren dieser Achse vom Maschinenmodell (SPS-Simulation) und werden hier nicht geschrieben
+IF NOT abgSimSensorenExtern[ppAntriebsInformationen.wAchsID] THEN
+  IF bpAktiviereLangsamfahrtNocke THEN
+    // Shuttle: XG31_1 / XG31_2 sind Langsamfahrnocken am positiven / negativen Wegende, Low-aktiv (FALSE = belegt)
+    rlSimNockenBreite := MAX( REAL#50.0, rlSimWegbereich * REAL#0.05 );
+    udipEingaengeUmrichter.cXG31_1_I_1 := NOT ( rpIstPosition >= ( rpMaxPosition - rlSimNockenBreite ) );
+    udipEingaengeUmrichter.cXG31_2_I_2 := NOT ( rpIstPosition <= ( rpMinPosition + rlSimNockenBreite ) );
+  ELSE
+    udipEingaengeUmrichter.cXG31_1_I_1 := ( ABS( rpIstPosition - rlSimSensorPos1 ) <= rlSimSensorFenster );
+    udipEingaengeUmrichter.cXG31_2_I_2 := ( ABS( rpIstPosition - rlSimSensorPos2 ) <= rlSimSensorFenster );
+  END_IF
+  udipEingaengeUmrichter.cXG31_6_I_4 := TRUE;
+  udipEingaengeUmrichter.cXG31_7_I_5 := ( ABS( rpIstPosition - rlSimSensorPos4 ) <= rlSimSensorFenster );
+  udipEingaengeUmrichter.cXG37_4_I_6 := ( ABS( rpIstPosition - rlSimSensorPos5 ) <= rlSimSensorFenster );
 END_IF
 udipEingaengeUmrichter.cXG31_3_I_3 := TRUE;
-udipEingaengeUmrichter.cXG31_6_I_4 := TRUE;
-udipEingaengeUmrichter.cXG31_7_I_5 := ( ABS( rpIstPosition - rlSimSensorPos4 ) <= rlSimSensorFenster );
-udipEingaengeUmrichter.cXG37_4_I_6 := ( ABS( rpIstPosition - rlSimSensorPos5 ) <= rlSimSensorFenster );
 
 blSensoren[eSensoren.Sensor_1] := udipEingaengeUmrichter.cXG31_1_I_1;
 blSensoren[eSensoren.Sensor_2] := udipEingaengeUmrichter.cXG31_2_I_2;

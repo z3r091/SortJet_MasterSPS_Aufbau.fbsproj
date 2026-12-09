@@ -5,7 +5,7 @@
 	}
 }
 *)
-FUNCTION_BLOCK Anlegetisch_Austransport_FB_V01_00_00 EXTENDS Basic_Station_Austransport_FB_V01_00_00
+FUNCTION_BLOCK Anlegetisch_Austransport_FB_V01_00_00 EXTENDS Basic_Station_Austransport_FB_V01_00_01
 (* Hinweis:
    - Austransport des Anlegetisches: Hubrahmen ausfahren, Austransport, Hubrahmen absenken, sobald die Sensorik
      frei ist, danach die Achsen des Glastransports abnullen

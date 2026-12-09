@@ -13,22 +13,22 @@ VAR_GLOBAL
 //-------------------------------------------------------------------------------------------------
   // Stationen
   // Faecherwagenstationen: eine Variante je Maschine, Variante hier ueber den Typ des Arrays waehlen
-  //   - Faecherwagenstation_Lineareinheit_FB_V01_00_00 (Lineareinheit, Greifer, Gegenhalter, Entriegelung, RFID)
-  //   - Faecherwagenstation_Hydraulik_FB_V01_00_00     (Hubrahmen, Verfahren, Zentrierung, Anschlag)
-  //   - Faecherwagenstation_Einfach_FB_V01_00_00       (Arretierung des ganzen Faecherwagens, Rolltor)
+  //   - Faecherwagenstation_Lineareinheit_FB_V01_00_02 (Lineareinheit, Greifer, Gegenhalter, Entriegelung, RFID)
+  //   - Faecherwagenstation_Hydraulik_FB_V01_00_02     (Hubrahmen, Verfahren, Zentrierung, Anschlag)
+  //   - Faecherwagenstation_Einfach_FB_V01_00_02       (Arretierung des ganzen Faecherwagens, Rolltor)
   //   IOs an Standardmodulen in Konfiguration_FW_*, IOs an IO-Link (Hub/Master) im Geraetebaum gemappt
-  aFaecherwagenstation            : ARRAY[cERSTE_FAECHERWAGENSTATIONS_NR..cLETZTE_FAECHERWAGENSTATIONS_NR] OF Faecherwagenstation_Einfach_FB_V01_00_00;
+  aFaecherwagenstation            : ARRAY[cERSTE_FAECHERWAGENSTATIONS_NR..cLETZTE_FAECHERWAGENSTATIONS_NR] OF Faecherwagenstation_Einfach_FB_V01_00_02;
 
   // Hydraulikaggregate der Faecherwagenstationen (Variante Hydraulik), Zuordnung ueber MK stStationsAufbau.wHydraulikstation
   aHydraulikstation               : ARRAY[cERSTE_HYDRAULIKSTATIONS_NR..cLETZTE_HYDRAULIKSTATIONS_NR] OF Hydraulik_FB_V01_00_00;
 
-  Anlegetisch201                  : Anlegetisch_FB_V01_00_00;
+  Anlegetisch201                  : Anlegetisch_FB_V01_00_01;
   Foerderer202                    : Foerderer_FB_V01_00_00;
   Foerderer203                    : Foerderer_FB_V01_00_00;
   Eckuebergabe204                 : Eckuebergabe_FB_V01_00_00;
-  Anlegetisch205                  : Anlegetisch_FB_V01_00_00;
+  Anlegetisch205                  : Anlegetisch_FB_V01_00_01;
   Kipptisch206                    : Kipptisch_FB_V01_00_00;
-  Combiwand208                    : AnlegeAbnahmeWand_FB_V01_00_00;
+  Combiwand208                    : AnlegeAbnahmeWand_FB_V01_00_01;
   Drehstation207                  : Drehstation_FB_V01_00_00;
 
   //  Shuttle
@@ -60,5 +60,4 @@ VAR_GLOBAL
   Stop_Baustein : BetriebsStop_FB;
 
 END_VAR
-
 END_NAMESPACE

@@ -66,19 +66,19 @@ VAR
   atonlWarteAufMasterAuftrag      : ARRAY [cERSTES_TRANSFERSHUTTLE..cLETZTES_TRANSFERSHUTTLE] OF TON;
 
   // SH - BAUSTEINE
-  Querfahrt                       : ARRAY[cERSTES_SHUTTLE..cLETZTES_SHUTTLE] OF Shuttle_Querfahrt;
-  Racksuche                       : ARRAY[cERSTES_SHUTTLE..cLETZTES_SHUTTLE] OF Shuttle_RackSuche;
-  Eintransport                    : ARRAY[cERSTES_SHUTTLE..cLETZTES_SHUTTLE, cWAND_1..cANZAHL_WAENDE] OF Shuttle_Eintransport;
-  Austransport                    : ARRAY[cERSTES_SHUTTLE..cLETZTES_SHUTTLE, cWAND_1..cANZAHL_WAENDE] OF Shuttle_Austransport;
-  Durchtransport                  : ARRAY[cERSTES_SHUTTLE..cLETZTES_SHUTTLE, cWAND_1..cANZAHL_WAENDE] OF Shuttle_Durchtransport;
-  VorabkomponentenAnsteuerung     : ARRAY[cERSTES_SHUTTLE..cLETZTES_SHUTTLE, cWAND_1..cANZAHL_WAENDE] OF Shuttle_Vorabkomponenten;
+  Querfahrt                       : ARRAY[cERSTES_SHUTTLE..cLETZTES_SHUTTLE] OF Shuttle_Querfahrt_V01_00_00;
+  Racksuche                       : ARRAY[cERSTES_SHUTTLE..cLETZTES_SHUTTLE] OF Shuttle_RackSuche_V01_00_00;
+  Eintransport                    : ARRAY[cERSTES_SHUTTLE..cLETZTES_SHUTTLE, cWAND_1..cANZAHL_WAENDE] OF Shuttle_Eintransport_V01_00_00;
+  Austransport                    : ARRAY[cERSTES_SHUTTLE..cLETZTES_SHUTTLE, cWAND_1..cANZAHL_WAENDE] OF Shuttle_Austransport_V01_00_00;
+  Durchtransport                  : ARRAY[cERSTES_SHUTTLE..cLETZTES_SHUTTLE, cWAND_1..cANZAHL_WAENDE] OF Shuttle_Durchtransport_V01_00_00;
+  VorabkomponentenAnsteuerung     : ARRAY[cERSTES_SHUTTLE..cLETZTES_SHUTTLE, cWAND_1..cANZAHL_WAENDE] OF Shuttle_Vorabkomponenten_V01_00_00;
 
   // TS - BAUSTEINE
-  TS_Querfahrt                    : ARRAY[cERSTES_TRANSFERSHUTTLE..cLETZTES_TRANSFERSHUTTLE] OF TS_Querfahrt;
-  TS_Eintransport                 : ARRAY[cERSTES_TRANSFERSHUTTLE..cLETZTES_TRANSFERSHUTTLE] OF TS_Eintransport;
-  TS_Austransport                 : ARRAY[cERSTES_TRANSFERSHUTTLE..cLETZTES_TRANSFERSHUTTLE] OF TS_Austransport;
-  TS_Transportkopplung            : ARRAY[cERSTES_TRANSFERSHUTTLE..cLETZTES_TRANSFERSHUTTLE] OF TS_Transportkopplung;
-  TS_Vortransport                 : ARRAY[cERSTES_TRANSFERSHUTTLE..cLETZTES_TRANSFERSHUTTLE] OF TS_Vortransport;
+  TS_Querfahrt                    : ARRAY[cERSTES_TRANSFERSHUTTLE..cLETZTES_TRANSFERSHUTTLE] OF TS_Querfahrt_V01_00_00;
+  TS_Eintransport                 : ARRAY[cERSTES_TRANSFERSHUTTLE..cLETZTES_TRANSFERSHUTTLE] OF TS_Eintransport_V01_00_00;
+  TS_Austransport                 : ARRAY[cERSTES_TRANSFERSHUTTLE..cLETZTES_TRANSFERSHUTTLE] OF TS_Austransport_V01_00_00;
+  TS_Transportkopplung            : ARRAY[cERSTES_TRANSFERSHUTTLE..cLETZTES_TRANSFERSHUTTLE] OF TS_Transportkopplung_V01_00_00;
+  TS_Vortransport                 : ARRAY[cERSTES_TRANSFERSHUTTLE..cLETZTES_TRANSFERSHUTTLE] OF TS_Vortransport_V01_00_00;
 
   wlAutomatikkreis2               : WORD := 2; // Variable mit dem Index zum Zugriff auf den 2. Automatikkreis Index. Benötigt zum Austricksen des Compilers
 

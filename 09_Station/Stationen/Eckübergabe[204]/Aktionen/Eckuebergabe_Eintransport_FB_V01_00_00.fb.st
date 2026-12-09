@@ -5,7 +5,7 @@
 	}
 }
 *)
-FUNCTION_BLOCK Eckuebergabe_Eintransport_FB_V01_00_00 EXTENDS Basic_Station_Eintransport_FB_V01_00_00
+FUNCTION_BLOCK Eckuebergabe_Eintransport_FB_V01_00_00 EXTENDS Basic_Station_Eintransport_FB_V01_00_01
 VAR_IN_OUT
 
   // Anforderung an den Hubrahmen der Station

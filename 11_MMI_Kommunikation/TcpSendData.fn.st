@@ -17,8 +17,13 @@ END_VAR
 VAR
   iecResult : RTS_IEC_RESULT;
 END_VAR
-
+iecResult := CmpErrors.Errors.ERR_OK;
+{IF defined(SIMULATION)}
+// Sim (Control Win): Flag 0 statt SOCKET_MSG_DONTWAIT (auf Loopback blockiert ein Send mit wenigen Byte nicht)
+TcpSendData := SysSockSend(diSocket, pbyData, diDataSize, 0, ADR(iecResult));
+{ELSE}
 TcpSendData := SysSockSend(diSocket, pbyData, diDataSize, SOCKET_MSG_DONTWAIT, ADR(iecResult));
+{END_IF}
 IF iecResult = CmpErrors.Errors.ERR_SOCK_WOULDBLOCK THEN
   TcpSendData := 0;
 ELSE

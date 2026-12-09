@@ -5,7 +5,7 @@
 	}
 }
 *)
-FUNCTION_BLOCK Basic_Station_Vortransport_FB_V01_00_00 EXTENDS Basic_Station_Aktion_FB_V01_00_00
+FUNCTION_BLOCK Basic_Station_Vortransport_FB_V01_00_00 EXTENDS Basic_Station_Aktion_FB_V01_00_01
 (* Hinweis:
    - Im Vortransport findet nur der Riemen-Vortransport statt
    - Alles ungleich 0 beim Modellversatz ist eine Modellscheibe: dann kein Vortransport

@@ -321,12 +321,12 @@ IF ppAntriebsInformationen.wAchsID = 65 THEN
   RETURN;
 END_IF
 
-IF bgSPS_SIMULATION THEN
-  Simulation();
-  RETURN;
-ELSE
-  blSimulationAktivVorzyklus := FALSE;
-END_IF
+{IF defined(SIMULATION)}
+Simulation();
+RETURN;
+{ELSE}
+blSimulationAktivVorzyklus := FALSE;
+{END_IF}
 
 IF blErsterZyklus OR blZweiterZyklus THEN
   IF blErsterZyklus THEN

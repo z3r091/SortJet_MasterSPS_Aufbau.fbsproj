@@ -175,5 +175,11 @@ ACTION A_Changelog
     Bei neuem Execute werden o_b_Aborted und der Timeout-Zaehler zurueckgesetzt.
   - BETRIEBSART_MasterSlave Schritt 200: Bei Reglerbereit geht es direkt weiter zu Schritt 400. Der Schritt 300 (Pruefung bpIstReferenziert, Fehler cKeinReferenzpunktBeiPosAbs) entfaellt, ein Slave kann so auch ohne Referenz auf den Master synchronisieren.
 
+- 2026-11-30 - V01_02_02 (Nachtrag, Versionsnummer unveraendert): Daniel Vogelsang
+  - Simulation: Neue globale Variable abgSimSensorenExtern[Achs-ID] (Global_Vars). Ist sie gesetzt, schreibt die Aktion Simulation die Sensor-Eingaenge der Achse (XG31_1, XG31_2, XG31_6, XG31_7, XG37_4) nicht mehr.
+    Sie kommen dann vom Maschinenmodell der SPS-Simulation (Sim_Band_FB, Sim_Messachse_FB). XG31_3 bleibt TRUE. Ohne Maschinenmodell (abgSimSensorenExtern FALSE) verhaelt sich die Simulation wie bisher. Echtbetrieb unveraendert.
+  - Simulation wird nicht mehr ueber die globale Variable bgSPS_SIMULATION, sondern ueber das Compiler-Define SIMULATION aktiviert ({IF defined(SIMULATION)} im Hauptprogramm des Bausteins). In der echten Applikation ist die Aktion Simulation damit nie aktiv.
+  - Simulation: Referenz (REFERENZ) bei Riemenantrieben (stTyp Belt / BeltSl, Glastransport) setzt wie MC_Home mit Position 0 nur die Istposition zurueck. Vorher fuhr die Simulation auf rpMinPosition, bei grosser Istposition dauerte das Minuten und der Systemcheck wartete auf bpDone.
+
 *)
 END_ACTION

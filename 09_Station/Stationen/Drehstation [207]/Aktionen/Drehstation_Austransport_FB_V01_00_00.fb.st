@@ -5,7 +5,7 @@
 	}
 }
 *)
-FUNCTION_BLOCK Drehstation_Austransport_FB_V01_00_00 EXTENDS Basic_Station_Austransport_FB_V01_00_00
+FUNCTION_BLOCK Drehstation_Austransport_FB_V01_00_00 EXTENDS Basic_Station_Austransport_FB_V01_00_01
 VAR_INPUT
 
   // BOOL

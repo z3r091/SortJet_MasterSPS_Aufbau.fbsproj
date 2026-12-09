@@ -12,7 +12,7 @@ VAR_CONFIG
 
 //-------------------------------------------------------------------------------------------------
 // KONFIGURATION: FAECHERWAGENSTATIONEN VARIANTE HYDRAULIK
-// Nur verwenden, wenn aFaecherwagenstation (Globale_Bausteine) vom Typ Faecherwagenstation_Hydraulik_FB_V01_00_00 ist:
+// Nur verwenden, wenn aFaecherwagenstation (Globale_Bausteine) vom Typ Faecherwagenstation_Hydraulik_FB_V01_00_02 ist:
 // dann Attribut excludefrombuild entfernen. Es darf immer nur eine Variante im Build sein.
 // Platzhalter: Eingaenge %MX1.0 (FALSE) / %MX1.1 (TRUE), Ausgaenge je Station ab %MX<Station*10>.0
 //-------------------------------------------------------------------------------------------------
@@ -228,5 +228,4 @@ VAR_CONFIG
   Globale_Bausteine.aFaecherwagenstation[305].out_bResetSicherheitsrelais                       AT %MX3051.4 : BOOL; // OPTION - Reset Sicherheitsrelais 305, aus Schaltplan
 
 END_VAR
-
 END_NAMESPACE

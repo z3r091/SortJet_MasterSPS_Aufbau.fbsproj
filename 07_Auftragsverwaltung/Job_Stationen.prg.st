@@ -55,17 +55,17 @@ VAR
   rtlStartAutomatik  : ARRAY[cERSTER_AUTOMATIKKREIS..cLETZTER_AUTOMATIKKREIS] OF R_TRIG;
 
   // BAUSTEINE
-  Anlegen            : ARRAY[cERSTE_STATION..cLETZTE_STATION, cWAND_1..cANZAHL_WAENDE] OF Station_Anlegen;
-  Abnehmen           : ARRAY[cERSTE_STATION..cLETZTE_STATION, cWAND_1..cANZAHL_WAENDE] OF Station_Abnehmen;
-  Glashoehenmessung  : ARRAY[cERSTE_STATION..cLETZTE_STATION, cWAND_1..cANZAHL_WAENDE] OF Station_Glashoehenmessung;
-  Glaslaengenmessung : ARRAY[cERSTE_STATION..cLETZTE_STATION, cWAND_1..cANZAHL_WAENDE] OF Station_Glaslaengenmessung;
-  Eintransport       : ARRAY[cERSTE_STATION..cLETZTE_STATION, cWAND_1..cANZAHL_WAENDE] OF Station_Eintransport;
-  Austransport       : ARRAY[cERSTE_STATION..cLETZTE_STATION, cWAND_1..cANZAHL_WAENDE] OF Station_Austransport;
-  Durchtransport     : ARRAY[cERSTE_STATION..cLETZTE_STATION, cWAND_1..cANZAHL_WAENDE] OF Station_Durchtransport;
-  Transportkopplung  : ARRAY[cERSTE_STATION..cLETZTE_STATION, cWAND_1..cANZAHL_WAENDE] OF Station_Transportkopplung;
-  Messkopplung       : ARRAY[cERSTE_STATION..cLETZTE_STATION, cWAND_1..cANZAHL_WAENDE] OF Station_Messkopplung;
-  Vortransport       : ARRAY[cERSTE_STATION..cLETZTE_STATION, cWAND_1..cANZAHL_WAENDE] OF Station_Vortransport;
-  Querfahrt          : ARRAY[cERSTE_STATION..cLETZTE_STATION] OF Station_Querfahrt;
+  Anlegen            : ARRAY[cERSTE_STATION..cLETZTE_STATION, cWAND_1..cANZAHL_WAENDE] OF Station_Anlegen_V01_00_01;
+  Abnehmen           : ARRAY[cERSTE_STATION..cLETZTE_STATION, cWAND_1..cANZAHL_WAENDE] OF Station_Abnehmen_V01_00_00;
+  Glashoehenmessung  : ARRAY[cERSTE_STATION..cLETZTE_STATION, cWAND_1..cANZAHL_WAENDE] OF Station_Glashoehenmessung_V01_00_01;
+  Glaslaengenmessung : ARRAY[cERSTE_STATION..cLETZTE_STATION, cWAND_1..cANZAHL_WAENDE] OF Station_Glaslaengenmessung_V01_00_01;
+  Eintransport       : ARRAY[cERSTE_STATION..cLETZTE_STATION, cWAND_1..cANZAHL_WAENDE] OF Station_Eintransport_V01_00_00;
+  Austransport       : ARRAY[cERSTE_STATION..cLETZTE_STATION, cWAND_1..cANZAHL_WAENDE] OF Station_Austransport_V01_00_00;
+  Durchtransport     : ARRAY[cERSTE_STATION..cLETZTE_STATION, cWAND_1..cANZAHL_WAENDE] OF Station_Durchtransport_V01_00_00;
+  Transportkopplung  : ARRAY[cERSTE_STATION..cLETZTE_STATION, cWAND_1..cANZAHL_WAENDE] OF Station_Transportkopplung_V01_00_00;
+  Messkopplung       : ARRAY[cERSTE_STATION..cLETZTE_STATION, cWAND_1..cANZAHL_WAENDE] OF Station_Messkopplung_V01_00_00;
+  Vortransport       : ARRAY[cERSTE_STATION..cLETZTE_STATION, cWAND_1..cANZAHL_WAENDE] OF Station_Vortransport_V01_00_00;
+  Querfahrt          : ARRAY[cERSTE_STATION..cLETZTE_STATION] OF Station_Querfahrt_V01_00_00;
 
   // STRUCT
   stLokaleKopplungZielStation : REFERENCE TO StationBasisParameter_ST;
