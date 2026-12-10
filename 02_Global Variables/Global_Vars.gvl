@@ -15,7 +15,7 @@ VAR_GLOBAL
 //-------------------------------------------------------------------------------------------------
 
   // Pointer auf alle Antriebe
-  pgAntriebe   : ARRAY[0..65] OF Rexroth_ctrlX_Drive_Eckelmann_MC_V01_02_02;
+  pgAntriebe   : ARRAY[0..65] OF Rexroth_ctrlX_Drive_Eckelmann_MC_V01_02_03;
   bgEtherCatOK : BOOL;
 
   // Aktivieren \ Deaktivieren des SystemChecks
@@ -74,8 +74,6 @@ VAR_GLOBAL
   bgSicherheitstechnikBruecken             : BOOL := FALSE; // Inbetriebnahme de/aktivieren
   bgMMIBruecken                            : BOOL := FALSE;
   bgDeaktiviereWatchIOs                    : BOOL := FALSE;
-  rgSimScheibenlaenge                      : REAL := 1000.0; // Simulation (Compiler-Define SIMULATION): virtuelle Scheibenlaenge [mm] fuer Scheibenmessung und Restwegmessung der simulierten Antriebe
-  abgSimSensorenExtern                     : ARRAY[0..65] OF BOOL; // Simulation: TRUE = Umrichter-Eingaenge (Sensoren) der Achse kommen vom Maschinenmodell (SPS-Simulation), der Antriebsbaustein schreibt sie nicht
   bgTransfershuttleVortransportAktivieren  : BOOL := FALSE;  // Quittierung des Vortransportauftrags (Ohne Ablauf)
   bgNotHalt_SPS_OK                         : BOOL := TRUE;
 

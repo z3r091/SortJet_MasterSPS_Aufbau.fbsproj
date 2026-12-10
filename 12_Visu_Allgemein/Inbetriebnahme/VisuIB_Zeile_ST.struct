@@ -1,0 +1,14 @@
+(* METADATA
+{
+	"v3Meta": {
+		"objectGuid": "22ffd78c-a202-443d-8b05-f5359bfbd971"
+	}
+}
+*)
+TYPE VisuIB_Zeile_ST :
+STRUCT
+  bAusblenden : BOOL := TRUE;                 // Zeile nicht vorhanden (ausserhalb cERSTE..cLETZTE)
+  sNr         : STRING(10);                   // Stations- / Shuttlenummer
+  astSpalte   : ARRAY[0..3] OF VisuIB_Zelle_ST; // 0 = Station / Shuttle, 1..3 = Wand 1..3
+END_STRUCT
+END_TYPE

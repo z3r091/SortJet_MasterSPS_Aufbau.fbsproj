@@ -1,0 +1,13 @@
+(* METADATA
+{
+	"v3Meta": {
+		"objectGuid": "aeb32f43-5bb2-4eae-99f9-b315234a61f6"
+	}
+}
+*)
+TYPE VisuIB_Zelle_ST :
+STRUCT
+  sText     : STRING(40);
+  dwFarbe   : DWORD := 16#FFFFFFFF; // Hintergrund der Zelle (ARGB)
+END_STRUCT
+END_TYPE

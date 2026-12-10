@@ -71,8 +71,8 @@ VAR_INPUT
   ppAntriebsInformationenSlave : REFERENCE TO AntriebsInformationen; // Wird nur verwendet um die Box Nummer anzeigen zu lassen
 
   // Antrieb
-  Antrieb       : REFERENCE TO Rexroth_ctrlX_Drive_Eckelmann_MC_V01_02_02;
-  Antrieb_Slave : REFERENCE TO Rexroth_ctrlX_Drive_Eckelmann_MC_V01_02_02;
+  Antrieb       : REFERENCE TO Rexroth_ctrlX_Drive_Eckelmann_MC_V01_02_03;
+  Antrieb_Slave : REFERENCE TO Rexroth_ctrlX_Drive_Eckelmann_MC_V01_02_03;
 
 END_VAR
 

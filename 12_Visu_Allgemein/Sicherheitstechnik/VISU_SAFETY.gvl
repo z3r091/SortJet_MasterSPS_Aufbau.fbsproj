@@ -1,0 +1,51 @@
+(* METADATA
+{
+	"v3Meta": {
+		"objectGuid": "137e7f31-0a90-47af-a0e9-490b8a4cdf53"
+	}
+}
+*)
+{attribute 'qualified_only'}
+NAMESPACE VISU_SAFETY
+// *************************************************************************************************
+// Daten fuer die Visu "Safety" (Visualisierungen/Sicherheitstechnik)
+// - Die Visu verwendet ausschliesslich diese Variablen, berechnet in Interface_SLC.Visu
+// *************************************************************************************************
+VAR_GLOBAL
+  // Sammelstatus (Kopfleiste)
+  sStatus       : STRING(160);
+  dwStatusFarbe : DWORD := 16#FF9AA5B1;
+
+  // Kacheln
+  stNotHalt     : VisuSafety_Kachel_ST;
+  stEDM         : VisuSafety_Kachel_ST;
+  stOA          : VisuSafety_Kachel_ST;
+  stSPS         : VisuSafety_Kachel_ST;
+
+  // Sicherheitskreise und Tueren
+  astSK         : ARRAY[1..cMAX_SK] OF VisuSafety_SK_ST;
+  astTuer       : ARRAY[1..cMAX_TUEREN] OF VisuSafety_Tuer_ST;
+
+  // Beschriftungen
+  sLblNotHalt   : STRING(30) := 'NOT-HALT';
+  sLblEDM       : STRING(30) := 'EDM';
+  sLblOA        : STRING(30) := 'FSOE / OPERATOR ACK.';
+  sLblSPS       : STRING(30) := 'NOT-HALT-FREIGABE SPS';
+  sLblSK        : STRING(30) := 'SICHERHEITSKREISE';
+  sLblTueren    : STRING(30) := 'TÜREN';
+END_VAR
+
+VAR_GLOBAL CONSTANT
+  cMAX_SK          : WORD := 4;     // Anzahl SK-Kacheln in der Visu
+  cMAX_TUEREN      : WORD := 4;     // Anzahl Tuerzeilen in der Visu
+
+  cFARBE_GRUEN     : DWORD := 16#FF2EAD5B;
+  cFARBE_GRUEN_HELL: DWORD := 16#FFE3F6EA;
+  cFARBE_ROT       : DWORD := 16#FFD64545;
+  cFARBE_ROT_DUNKEL: DWORD := 16#FFA83232;
+  cFARBE_ROT_HELL  : DWORD := 16#FFFBE5E5;
+  cFARBE_ORANGE    : DWORD := 16#FFF0B429;
+  cFARBE_GRAU      : DWORD := 16#FFCBD2D9;
+  cFARBE_BUTTON    : DWORD := 16#FFE4E7EB;
+END_VAR
+END_NAMESPACE

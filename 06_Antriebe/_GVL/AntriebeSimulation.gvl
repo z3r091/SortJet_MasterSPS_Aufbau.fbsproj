@@ -1,0 +1,16 @@
+(* METADATA
+{
+	"v3Meta": {
+		"objectGuid": "f829fc02-3dd5-43d8-9721-539973debfdd"
+	}
+}
+*)
+{attribute 'allow_unqualified_access'}
+NAMESPACE AntriebeSimulation
+VAR_GLOBAL
+  // Nur wirksam mit Compiler-Define SIMULATION (Aktion Simulation im Rexroth-Antriebsbaustein)
+  rgSimScheibenlaenge                      : REAL := 1000.0; // Simulation (Compiler-Define SIMULATION): virtuelle Scheibenlaenge [mm] fuer Scheibenmessung und Restwegmessung der simulierten Antriebe
+  abgSimSensorenExtern                     : ARRAY[0..65] OF BOOL; // Simulation: TRUE = Umrichter-Eingaenge (Sensoren) der Achse kommen vom Maschinenmodell (SPS-Simulation), der Antriebsbaustein schreibt sie nicht
+END_VAR
+
+END_NAMESPACE

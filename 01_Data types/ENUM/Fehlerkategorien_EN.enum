@@ -5,6 +5,7 @@
 	}
 }
 *)
+{attribute 'to_string'}
 TYPE Fehlerkategorien_EN :
 (
   // KATEGORIE BETRIEBSARTEN

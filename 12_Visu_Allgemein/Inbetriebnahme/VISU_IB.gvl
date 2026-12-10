@@ -1,0 +1,102 @@
+(* METADATA
+{
+	"v3Meta": {
+		"objectGuid": "6acf5816-5132-4924-9a54-fe0bf14cc9a6"
+	}
+}
+*)
+{attribute 'qualified_only'}
+NAMESPACE VISU_IB
+// *************************************************************************************************
+// Daten fuer die Inbetriebnahme-Visus (Status, Auftraege, Schrittketten_Logger, Scheiben_Quittierung,
+// WatchIO, Ablauftests). Berechnet in VisuInbetriebnahme_PRG.
+// *************************************************************************************************
+VAR_GLOBAL
+  // Status / Systemcheck (Zeile 1 = cERSTE_STATION bzw. cERSTES_SHUTTLE)
+  astSysCheckStation   : ARRAY[1..cMAX_STATIONEN] OF VisuIB_Zeile_ST;
+  astSysCheckShuttle   : ARRAY[1..cMAX_SHUTTLES] OF VisuIB_Zeile_ST;
+  sSysCheckStatus      : STRING(80);
+
+  // Auftraege (Zeile 1 = cERSTE_STATION / cERSTES_SHUTTLE / cERSTES_TRANSFERSHUTTLE)
+  astAuftragStation    : ARRAY[1..cMAX_STATIONEN] OF VisuIB_Zeile_ST;
+  astAuftragShuttle    : ARRAY[1..cMAX_SHUTTLES] OF VisuIB_Zeile_ST;
+  astAuftragTS         : ARRAY[1..cMAX_TS] OF VisuIB_Zeile_ST;
+  abWandAusblenden     : ARRAY[1..3] OF BOOL := [FALSE, TRUE, TRUE];   // Wand-Spalten ueber cANZAHL_WAENDE
+
+  // Schrittketten_Logger (Zeile 0 = neuester Schritt)
+  astLogZeile          : ARRAY[0..31] OF VisuIB_LogZeile_ST;
+  asLogKopf            : ARRAY[0..7] OF STRING(60);
+
+  // Scheiben_Quittierung
+  bQuittSenden         : BOOL;            // Tap
+  bQuittGesperrt       : BOOL := TRUE;
+  sQuittTyp            : STRING(40);
+  sQuittMeldung        : STRING(120);
+  dwQuittMeldungFarbe  : DWORD := 16#FF9AA5B1;
+  sQuittLetzte         : STRING(120) := 'Zuletzt gesendet: -';
+  sAblaufStatus        : STRING(60);
+  dwAblaufStatusFarbe  : DWORD := 16#FF9AA5B1;
+
+  // Ablauftests: Automatikkreise
+  astAK                : ARRAY[1..cMAX_AK] OF VisuIB_Zelle_ST;
+  abAKAusblenden       : ARRAY[1..cMAX_AK] OF BOOL := [cMAX_AK(TRUE)];
+  wAKAuswahl           : WORD := 1;
+  sAKAuswahl           : STRING(40);
+  bAKSystemcheck       : BOOL;            // Tap
+  bAKAutomatik         : BOOL;            // Tap
+  bAKStop              : BOOL;            // Tap
+  bStopAlle            : BOOL;            // Tap
+  sInitStatus          : STRING(40);
+
+  // Ablauftests: Stationsauftrag
+  bStAnlegen           : BOOL;            // Tap
+  bStStation           : BOOL;            // Tap
+  bStBelegt            : BOOL;            // Tap
+  bStAnlegenGesperrt   : BOOL := TRUE;
+  bStStationGesperrt   : BOOL := TRUE;
+  sStAnlegenMeldung    : STRING(120);
+  dwStAnlegenFarbe     : DWORD := 16#FF9AA5B1;
+  sStStationMeldung    : STRING(120);
+  dwStStationFarbe     : DWORD := 16#FF9AA5B1;
+
+  // Ablauftests: Shuttleauftrag
+  bShPositionieren     : BOOL;            // Tap
+  bShEintransport      : BOOL;            // Tap
+  bShAustransport      : BOOL;            // Tap
+  bShPosGesperrt       : BOOL := TRUE;
+  bShTransportGesperrt : BOOL := TRUE;
+  sShPosMeldung        : STRING(120);
+  dwShPosFarbe         : DWORD := 16#FF9AA5B1;
+  sShTransportMeldung  : STRING(120);
+  dwShTransportFarbe   : DWORD := 16#FF9AA5B1;
+  sPosAktuell          : STRING(60);      // aktuelle Position des gewaehlten Shuttles
+  sLetzterAuftrag      : STRING(120) := 'Zuletzt gesendet: -';
+
+  // Beschriftungen
+  sLblStationen        : STRING(40) := 'STATIONEN';
+  sLblShuttles         : STRING(40) := 'SHUTTLES';
+  sLblTS               : STRING(40) := 'TRANSFERSHUTTLES';
+  sLblSysCheck         : STRING(40) := 'SYSTEMCHECK';
+  sLblAuftraege        : STRING(40) := 'AUFTRÄGE';
+  sLblLogger           : STRING(60) := 'SCHRITTKETTEN-LOGGER   (Zeile 0 = neuester Schritt)';
+  sLblQuitt            : STRING(40) := 'SCHEIBEN-QUITTIERUNG';
+  sLblWatchIO          : STRING(40) := 'WATCHIO & FEHLER';
+END_VAR
+
+VAR_GLOBAL CONSTANT
+  cMAX_AK             : WORD := 8;     // Anzahl AK-Kacheln in der Visu Ablauftests
+  cMAX_STATIONEN      : WORD := 30;    // Zeilen fuer Stationen in den Visus Status / Auftraege
+  cMAX_SHUTTLES       : WORD := 10;    // Zeilen fuer Shuttles
+  cMAX_TS             : WORD := 10;    // Zeilen fuer Transfershuttles
+  cFARBE_WEISS        : DWORD := 16#FFFFFFFF;
+  cFARBE_GRUEN        : DWORD := 16#FF2EAD5B;
+  cFARBE_GRUEN_HELL   : DWORD := 16#FFE3F6EA;
+  cFARBE_ROT          : DWORD := 16#FFD64545;
+  cFARBE_ORANGE       : DWORD := 16#FFF0B429;
+  cFARBE_GELB_HELL    : DWORD := 16#FFFDF3D7;
+  cFARBE_BLAU_HELL    : DWORD := 16#FFE6F0FD;
+  cFARBE_GRAU         : DWORD := 16#FF9AA5B1;
+  cFARBE_GRAU_HELL    : DWORD := 16#FFE4E7EB;
+  cFARBE_HINTERGRUND  : DWORD := 16#FFF5F7FA;
+END_VAR
+END_NAMESPACE

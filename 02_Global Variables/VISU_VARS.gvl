@@ -167,7 +167,16 @@ VAR_GLOBAL
   bgVisuStart                                : BOOL := FALSE;
 
 
-  bgVISUFehlerAusloesen                      : BOOL;
+  bgVISUFehlerAusloesen                      : BOOL;     // Visu WatchIO: Fehler senden (Tap)
+  bgVISUWatchIOSetzen                        : BOOL;     // Visu WatchIO: WatchIO setzen (Tap)
+  bgVISUWatchIOZuruecksetzen                 : BOOL;     // Visu WatchIO: WatchIO zuruecksetzen (Tap)
+  wgVISUFehlerGruppe                         : WORD;     // Fehler ausloesen: Fehlergruppe (Fehlerkategorien_EN)
+  wgVISUFehlerNr                             : WORD;     // Fehler ausloesen: Fehlernummer
+  wgVISUFehlerStation                        : WORD;     // Fehler ausloesen: Stationsnummer
+  wgVISUFehlerAK                             : WORD;     // Fehler ausloesen: Automatikkreis
+  awgFehlerDaten                             : ARRAY[0..25] OF WORD;  // Fehler ausloesen: Zusatzdaten (awpDaten von SpsError)
+  sgVISUFehlerGruppe                         : STRING(40);  // Klartext der Fehlergruppe
+  sgVISUFehlerLetzter                        : STRING(120); // zuletzt gesendeter Fehler
 
   bgVisu2StationenVor                 : BOOL := FALSE;
   bgVisu2StationenZurueck             : BOOL := FALSE;
@@ -177,10 +186,23 @@ VAR_GLOBAL
   bgStation1W2                        : BOOL := FALSE;
   bgStation2W1                        : BOOL := FALSE;
   bgStation2W2                        : BOOL := FALSE;
-  bgVISU_EINLAUFSENSOR_STATION_1      : BOOL;
-  bgVISU_AUSLAUFSENSOR_STATION_1      : BOOL;
-  bgVISU_EINLAUFSENSOR_STATION_2      : BOOL;
-  bgVISU_AUSLAUFSENSOR_STATION_2      : BOOL;
+  bgStation1Y                         : BOOL := FALSE;  // Anlagen_Funktionen: Glastransport Y der Station 1 mitfahren
+  bgStation2Y                         : BOOL := FALSE;  // Anlagen_Funktionen: Glastransport Y der Station 2 mitfahren
+  bgVisuStation1OhneY                 : BOOL := TRUE;   // Station 1 hat keinen Glastransport Y (Y-Button ausblenden)
+  bgVisuStation2OhneY                 : BOOL := TRUE;   // Station 2 hat keinen Glastransport Y (Y-Button ausblenden)
+  sgVisuLblY                          : STRING(20) := 'Y-Riemen';
+  // Anlagen_Funktionen: Sensoren der gewaehlten Stationen [Seite 1..2, Wand 1..2] (Farbe ARGB, berechnet in VisuAnlagenFunktionen)
+  adwgVisuAFSensorEinlauf             : ARRAY[1..2, 1..2] OF DWORD := [4(16#FFCBD2D9)];
+  adwgVisuAFSensorAuslauf             : ARRAY[1..2, 1..2] OF DWORD := [4(16#FFCBD2D9)];
+  // Anlagen_Funktionen: Beschriftungen
+  sgVisuAFTitel                       : STRING(60) := 'ZWEI STATIONEN GLEICHZEITIG FAHREN';
+  sgVisuAFFahren                      : STRING(30) := 'FAHREN (solange gedrückt)';
+  sgVisuAFStation1                    : STRING(20) := 'STATION 1';
+  sgVisuAFStation2                    : STRING(20) := 'STATION 2';
+  sgVisuAFSensorenW1                  : STRING(30) := 'Sensoren Wand 1';
+  sgVisuAFSensorenW2                  : STRING(30) := 'Sensoren Wand 2';
+  sgVisuAFEinlauf                     : STRING(20) := 'Einlauf';
+  sgVisuAFAuslauf                     : STRING(20) := 'Auslauf';
 
   // Antriebsraddurchmesser berechenen
 

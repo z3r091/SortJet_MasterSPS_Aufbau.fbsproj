@@ -181,5 +181,15 @@ ACTION A_Changelog
   - Simulation wird nicht mehr ueber die globale Variable bgSPS_SIMULATION, sondern ueber das Compiler-Define SIMULATION aktiviert ({IF defined(SIMULATION)} im Hauptprogramm des Bausteins). In der echten Applikation ist die Aktion Simulation damit nie aktiv.
   - Simulation: Referenz (REFERENZ) bei Riemenantrieben (stTyp Belt / BeltSl, Glastransport) setzt wie MC_Home mit Position 0 nur die Istposition zurueck. Vorher fuhr die Simulation auf rpMinPosition, bei grosser Istposition dauerte das Minuten und der Systemcheck wartete auf bpDone.
 
+- 2026-12-09 - V01_02_03: Tobias Brekerbohm
+  - BETRIEBSART_Messung: Flankenauswertung der Messtaster (bFalling Sensor 1, bRising Sensor 2) aus STEP_350_E an den Anfang der Aktion verlegt
+    und in STEP_325_E und STEP_350_E aktiv. Vorher ging eine Flanke verloren, wenn sie beim Anfahren oder nach einer Parameteraenderung
+    (Ruecksprung 350 -> 325) im Schritt 325 kam.
+  - BETRIEBSART_Messung STEP_350_E: Absicherung, wenn der Einlaufsensor (Messung_1) frei ist, ohne dass Messtaster 1 erkannt wurde
+    (nur ohne Drehrichtungsumkehr). Die Messung kann dann nicht mehr abgeschlossen werden, vorher fuhr der Antrieb endlos weiter.
+    Jetzt Fehler cSensorZustandFehlerhaftBeiMessung (106) und STEP_900_E.
+  - Uebernahme des Nachtrags V01_02_02 vom 2026-11-30 aus dem Master V1.0.0.1 (Simulation ueber Compiler-Define SIMULATION,
+    abgSimSensorenExtern, Referenz Riemenantriebe in der Simulation). bgSPS_SIMULATION entfaellt in Global_Vars.
+
 *)
 END_ACTION

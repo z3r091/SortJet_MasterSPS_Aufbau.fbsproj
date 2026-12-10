@@ -14,6 +14,7 @@ VAR_INPUT
   bpWeitereTuerenGeoeffnet        : BOOL;
   bpTuerGeschlossen               : BOOL;
   in_bTasterNothaltNichtBetaetigt : BOOL := TRUE; // Oeffner - kommt von SLC (EV_ToPLC_Tueren_Nothalt_aktiv)
+  bpVisuZuhaltungUmschalten       : BOOL;         // Button aus der Visu Safety: steigende Flanke schaltet die Zuhaltung um
 
   // WORD
   wSicherheitskreis           : WORD;
@@ -33,9 +34,15 @@ VAR
   // TRIGGER
   rtlTuerGeschlossen : R_TRIG;
   ftlTuerGeoeffnet   : F_TRIG;
+  rtlVisuZuhaltung   : R_TRIG;
 
   // TIMER
   tonlNotEinlass     : TON;
+  tonlEtherCatStabil : TON;  // EtherCAT laeuft stabil -> Tuer-Signale gueltig
+  tonlTuerOffen      : TON;  // Tuer ohne Anforderung geoeffnet (entprellt)
+
+  // BOOL
+  blTuerOffenErkannt : BOOL;
 
 END_VAR
 VAR
@@ -64,6 +71,13 @@ tonlNotEinlass(IN := in_bTasterAnforderungTuerOeffnen, PT := T#7S);
 //-------------------------------------------------------------------------------------------------
 // BAUSTEIN: VERWALTUNG DER TÜREN
 //-------------------------------------------------------------------------------------------------
+// Button aus der Visu Safety: Zuhaltung loesen / aktivieren (vorher per ST-Code direkt in der Visu)
+rtlVisuZuhaltung( CLK := bpVisuZuhaltungUmschalten );
+IF rtlVisuZuhaltung.Q THEN
+  bpAnforderungZumTuerOffnenGestellt := NOT out_bTuerZuhaltungDeaktivieren;
+  out_bTuerZuhaltungDeaktivieren     := NOT out_bTuerZuhaltungDeaktivieren;
+END_IF
+
 //Anforderung zum betreten des Sicherheitskreises durch die entsprechende Tür
 IF( in_bTasterAnforderungTuerOeffnen ) THEN
   bpAnforderungZumTuerOffnenGestellt := TRUE;
@@ -79,12 +93,25 @@ IF ( in_bTasterQuittierungTuerGeschlossen ) THEN
 END_IF
 
 // Tür freigeben wenn sie geoeffnet wurde, obwohl sie nicht angefordert wurde
+// - Nur auswerten, wenn EtherCAT seit 3 s stabil laeuft: nach Download / Reset / EtherCAT-Neustart
+//   faellt bpTuerGeschlossen kurz weg, das darf die Zuhaltung nicht loesen.
+// - Die Tuer muss 1 s offen bleiben, da bgEtherCatOK in der SlowTask gebildet wird und verzoegert kommt.
+tonlEtherCatStabil( IN := bgEtherCatOK, PT := T#3S );
+ftlTuerGeoeffnet( CLK := bpTuerGeschlossen );
 
-ftlTuerGeoeffnet( CLK := bgEtherCatOK AND bpTuerGeschlossen );
+IF ( ftlTuerGeoeffnet.Q AND tonlEtherCatStabil.Q ) THEN
+  blTuerOffenErkannt := TRUE;
+END_IF
+IF ( bpTuerGeschlossen OR NOT tonlEtherCatStabil.Q ) THEN
+  blTuerOffenErkannt := FALSE;
+END_IF
 
-IF ( ftlTuerGeoeffnet.Q AND NOT in_bTasterQuittierungTuerGeschlossen ) THEN
-  out_bTuerZuhaltungDeaktivieren := TRUE;
+tonlTuerOffen( IN := blTuerOffenErkannt, PT := T#1S );
+
+IF ( tonlTuerOffen.Q AND NOT in_bTasterQuittierungTuerGeschlossen ) THEN
+  out_bTuerZuhaltungDeaktivieren     := TRUE;
   bpAnforderungZumTuerOffnenGestellt := TRUE;
+  blTuerOffenErkannt                 := FALSE;
 END_IF
 
 // Ansteuerung der Taster-Leuchte

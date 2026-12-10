@@ -121,7 +121,7 @@ VAR_GLOBAL
                                               rlMaxGlasHoehe  := 1800,                                                                                  // maximale zulässige GlasHöhe
                                               rlMinGlasDicke  := 3,                                                                                   // minimal zulässige GlasDicke
                                               rlMaxGlasDicke  := 12.76,                                                                                    // maximal zulaessige Glasdicke [mm]
-                                              rlLaengeMaxGlas := 0.0                                                                                    // maximal zulaessige Glaslaenge [mm]
+                                              rlLaengeMaxGlas := 2800.0                                                                                 // maximal zulaessige Glaslaenge [mm]
                                             )],
       // Generische Verfahrfreigabe-Ueberwachung für Shuttle 101:
       astShuttleAnhaltenQuellen             := [

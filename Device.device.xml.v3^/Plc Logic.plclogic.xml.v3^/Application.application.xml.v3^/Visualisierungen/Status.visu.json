@@ -2,228 +2,6372 @@
 	"v3Meta": {
 		"objectGuid": "4a5cd988-9ff5-4727-9825-fe2428451980"
 	},
-	"visualizationProperties": {
-		"useParentSizeProperties": true
-	},
 	"visuVersion": "4.11.0.0",
 	"visuProfileVersion": "4.10.0.0",
 	"elementList": [
 		{
-			"element": {"name":"GenElemInst_2","type":"table","elementId":2},
+			"element": {
+				"name": "GenElemInst_1",
+				"type": "rectangle",
+				"elementId": 1
+			},
 			"properties": {
-				"columns": {
-					"column": [
-						{
-							"title": {"text":"Systemcheck aktiv","id":"2814"},
-							"textAlignment": "centeredHorizontal",
-							"useTemplate": true,
-							"useTextAlignmentInTitle": false,
-							"columnVariable": "SystemCheck.ablStationCheckAktiv[INDEX]",
-							"width": 120,
-							"useImageColumn": false,
-							"selected": true,
-							"template": {
-								"type": "rectangle",
-								"position": {"x":0,"y":0,"width":150,"height":30,"angle":0},
-								"colors": {
-									"normalColors": {
-										"frameColor": {"color":"RGBA(0,0,0,255)"},
-										"fillColor": {"color":"RGBA(255,255,255,255)"}
-									},
-									"alarmColors": {
-										"frameColor": {"color":"RGBA(255,0,0,255)"},
-										"fillColor": {"color":"RGBA(0,255,0,255)"}
-									}
-								},
-								"useGradientColor": false,
-								"appearance": {
-									"lineWidth": 1
-								},
-								"texts": {
-									"text": "%s"
-								},
-								"textProperties": {
-									"horizontalAlignment": "centeredHorizontal",
-									"verticalAlignment": "centered",
-									"textFormat": "default",
-									"font": {"name":"Font-Standard","family":"Arial","size":9,"style":"Regular","fontColor":{"color":"RGBA(0,0,0,255)"}},
-									"fontAlarmColor": {"color":"RGBA(0,0,0,255)"}
-								},
-								"textVariables": {
-									"text": "SystemCheck.ablStationCheckAktiv[INDEX]"
-								},
-								"colorVariables": {
-									"toggleColor": "SystemCheck.ablStationCheckAktiv[INDEX] = true"
-								}
-							},
-							"rowCount": 8,
-							"arrayIndex": 0
-						}
-					]
+				"position": {
+					"x": 0,
+					"y": 0,
+					"width": 560,
+					"height": 740,
+					"angle": 0
 				},
-				"showRowHeader": true,
-				"showColumnHeader": true,
-				"rowHeaderWidth": 40,
+				"center": {
+					"x": 280,
+					"y": 370
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(238,241,245,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(238,241,245,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 0,
+					"fillAttributes": "filled",
+					"lineStyle": "hollow"
+				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
-					"font": {"name":"Font-Standard","family":"Arial","size":9,"style":"Regular","fontColor":{"color":"RGBA(0,0,0,255)"}}
-				},
-				"selectionConfiguration": {
-					"selectionColor": {"color":"RGBA(0,243,255,255)"},
-					"selectionFontColor": {"color":"RGBA(0,0,0,255)"}
-				},
-				"dataArray": "SystemCheck.ablStationCheckAktiv",
-				"rowHeight": 20,
-				"scrollbarSize": 20,
-				"position": {"x":10,"y":14,"width":164,"height":291,"angle":0},
-				"firstRowIndex": 201,
-				"additionalTableInformation": {
-					"dataArrayInfo": {
-						"dataArrayType": "ARRAY [cERSTE_STATION..cLETZTE_STATION] OF BOOL",
-						"columnCount": 1,
-						"rowCount": 8,
-						"firstColumnIndex": 0,
-						"firstRowIndex": 201,
-						"columnTypes": [
-							0
-						],
-						"columnNames": [
-							"SystemCheck.ablStationCheckAktiv[INDEX]"
-						],
-						"baseType": true,
-						"arrayType": 1,
-						"bounds": [
-							{
-								"identifier": "Stations_Konfig.cERSTE_STATION",
-								"boundValue": 201,
-								"isVariableBound": true
-							},
-							{
-								"identifier": "Stations_Konfig.cLETZTE_STATION",
-								"boundValue": 208,
-								"isVariableBound": true
-							}
-						]
-					},
-					"firstRowIndexExpression": "Stations_Konfig.cERSTE_STATION",
-					"rowCountExpression": "Stations_Konfig.cLETZTE_STATION - Stations_Konfig.cERSTE_STATION + INT#1",
-					"firstRowIndexValue": 201
+					"font": {
+						"family": "Tahoma",
+						"size": 9,
+						"style": "Regular",
+						"fontColor": {
+							"color": "RGBA(31,41,51,255)"
+						}
+					}
 				}
 			}
 		},
 		{
-			"element": {"name":"GenElemInst_3","type":"table","elementId":5},
+			"element": {
+				"name": "GenElemInst_2",
+				"type": "rectangle",
+				"elementId": 2
+			},
 			"properties": {
-				"columns": {
-					"column": [
-						{
-							"title": {"text":"Systemcheck aktiv","id":"2814"},
-							"textAlignment": "centeredHorizontal",
-							"useTemplate": true,
-							"useTextAlignmentInTitle": false,
-							"columnVariable": "SystemCheck.ablShuttleCheckAktiv[INDEX]",
-							"width": 120,
-							"useImageColumn": false,
-							"selected": true,
-							"template": {
-								"type": "rectangle",
-								"position": {"x":0,"y":0,"width":150,"height":30,"angle":0},
-								"colors": {
-									"normalColors": {
-										"frameColor": {"color":"RGBA(0,0,0,255)"},
-										"fillColor": {"color":"RGBA(255,255,255,255)"}
-									},
-									"alarmColors": {
-										"frameColor": {"color":"RGBA(255,0,0,255)"},
-										"fillColor": {"color":"RGBA(0,255,0,255)"}
-									}
-								},
-								"useGradientColor": false,
-								"appearance": {
-									"lineWidth": 1
-								},
-								"texts": {
-									"text": "%s"
-								},
-								"textProperties": {
-									"horizontalAlignment": "centeredHorizontal",
-									"verticalAlignment": "centered",
-									"textFormat": "default",
-									"font": {"name":"Font-Standard","family":"Arial","size":9,"style":"Regular","fontColor":{"color":"RGBA(0,0,0,255)"}},
-									"fontAlarmColor": {"color":"RGBA(0,0,0,255)"}
-								},
-								"textVariables": {
-									"text": "SystemCheck.ablShuttleCheckAktiv[INDEX]"
-								},
-								"colorVariables": {
-									"toggleColor": "SystemCheck.ablShuttleCheckAktiv[INDEX] = true"
-								}
-							},
-							"rowCount": 1,
-							"arrayIndex": 0
-						}
-					]
+				"position": {
+					"x": 0,
+					"y": 0,
+					"width": 560,
+					"height": 44,
+					"angle": 0
 				},
-				"showRowHeader": true,
-				"showColumnHeader": true,
-				"rowHeaderWidth": 40,
+				"center": {
+					"x": 280,
+					"y": 22
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(31,41,51,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(31,41,51,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 0,
+					"fillAttributes": "filled",
+					"lineStyle": "hollow"
+				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
-					"font": {"name":"Font-Standard","family":"Arial","size":9,"style":"Regular","fontColor":{"color":"RGBA(0,0,0,255)"}}
+					"font": {
+						"family": "Tahoma",
+						"size": 9,
+						"style": "Regular",
+						"fontColor": {
+							"color": "RGBA(31,41,51,255)"
+						}
+					}
+				}
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_3",
+				"type": "rectangle",
+				"elementId": 3
+			},
+			"properties": {
+				"position": {
+					"x": 14,
+					"y": 0,
+					"width": 280,
+					"height": 44,
+					"angle": 0
 				},
-				"selectionConfiguration": {
-					"selectionColor": {"color":"RGBA(0,243,255,255)"},
-					"selectionFontColor": {"color":"RGBA(0,0,0,255)"}
+				"center": {
+					"x": 154,
+					"y": 22
 				},
-				"dataArray": "SystemCheck.ablShuttleCheckAktiv",
-				"rowHeight": 20,
-				"scrollbarSize": 20,
-				"position": {"x":184,"y":14,"width":163,"height":291,"angle":0},
-				"firstRowIndex": 101,
-				"additionalTableInformation": {
-					"dataArrayInfo": {
-						"dataArrayType": "ARRAY [cERSTES_SHUTTLE..cLETZTES_SHUTTLE] OF BOOL",
-						"columnCount": 1,
-						"rowCount": 1,
-						"firstColumnIndex": 0,
-						"firstRowIndex": 101,
-						"columnTypes": [
-							0
-						],
-						"columnNames": [
-							"SystemCheck.ablShuttleCheckAktiv[INDEX]"
-						],
-						"baseType": true,
-						"arrayType": 1,
-						"bounds": [
-							{
-								"identifier": "Stations_Konfig.cERSTES_SHUTTLE",
-								"boundValue": 101,
-								"isVariableBound": true
-							},
-							{
-								"identifier": "Stations_Konfig.cLETZTES_SHUTTLE",
-								"boundValue": 101,
-								"isVariableBound": true
-							}
-						]
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
 					},
-					"firstRowIndexExpression": "Stations_Konfig.cERSTES_SHUTTLE",
-					"rowCountExpression": "Stations_Konfig.cLETZTES_SHUTTLE - Stations_Konfig.cERSTES_SHUTTLE + INT#1",
-					"firstRowIndexValue": 101
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 0,
+					"fillAttributes": "invisible",
+					"lineStyle": "hollow"
+				},
+				"texts": {
+					"text": {
+						"text": "SYSTEMCHECK",
+						"id": "5307"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "left",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 13,
+						"style": "Bold",
+						"fontColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					}
+				}
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_4",
+				"type": "rectangle",
+				"elementId": 4
+			},
+			"properties": {
+				"position": {
+					"x": 280,
+					"y": 0,
+					"width": 266,
+					"height": 44,
+					"angle": 0
+				},
+				"center": {
+					"x": 413,
+					"y": 22
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 0,
+					"fillAttributes": "invisible",
+					"lineStyle": "hollow"
+				},
+				"texts": {
+					"text": {
+						"text": "%s",
+						"id": "2456"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "right",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 9,
+						"style": "Regular",
+						"fontColor": {
+							"color": "RGBA(203,210,217,255)"
+						}
+					}
+				},
+				"textVariables": {
+					"text": "VISU_IB.sSysCheckStatus"
+				}
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_5",
+				"type": "rectangle",
+				"elementId": 5
+			},
+			"properties": {
+				"position": {
+					"x": 10,
+					"y": 56,
+					"width": 265,
+					"height": 674,
+					"angle": 0
+				},
+				"center": {
+					"x": 142,
+					"y": 393
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 9,
+						"style": "Regular",
+						"fontColor": {
+							"color": "RGBA(31,41,51,255)"
+						}
+					}
+				}
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_6",
+				"type": "rectangle",
+				"elementId": 6
+			},
+			"properties": {
+				"position": {
+					"x": 20,
+					"y": 60,
+					"width": 245,
+					"height": 18,
+					"angle": 0
+				},
+				"center": {
+					"x": 142,
+					"y": 69
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 0,
+					"fillAttributes": "invisible",
+					"lineStyle": "hollow"
+				},
+				"texts": {
+					"text": {
+						"text": "STATIONEN",
+						"id": "5308"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "left",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 8,
+						"style": "Bold",
+						"fontColor": {
+							"color": "RGBA(97,110,124,255)"
+						}
+					}
+				}
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_7",
+				"type": "rectangle",
+				"elementId": 7
+			},
+			"properties": {
+				"position": {
+					"x": 20,
+					"y": 80,
+					"width": 50,
+					"height": 20,
+					"angle": 0
+				},
+				"center": {
+					"x": 45,
+					"y": 90
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(245,247,250,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(245,247,250,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {
+						"text": "Nr.",
+						"id": "5387"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 7,
+						"style": "Bold",
+						"fontColor": {
+							"color": "RGBA(97,110,124,255)"
+						}
+					}
+				}
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_8",
+				"type": "rectangle",
+				"elementId": 8
+			},
+			"properties": {
+				"position": {
+					"x": 70,
+					"y": 80,
+					"width": 185,
+					"height": 20,
+					"angle": 0
+				},
+				"center": {
+					"x": 162,
+					"y": 90
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(245,247,250,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(245,247,250,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {
+						"text": "Systemcheck",
+						"id": "5356"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 7,
+						"style": "Bold",
+						"fontColor": {
+							"color": "RGBA(97,110,124,255)"
+						}
+					}
+				}
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_9",
+				"type": "rectangle",
+				"elementId": 9
+			},
+			"properties": {
+				"position": {
+					"x": 20,
+					"y": 100,
+					"width": 50,
+					"height": 20,
+					"angle": 0
+				},
+				"center": {
+					"x": 45,
+					"y": 110
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(245,247,250,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(245,247,250,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {
+						"text": "%s",
+						"id": "2456"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 8,
+						"style": "Bold",
+						"fontColor": {
+							"color": "RGBA(97,110,124,255)"
+						}
+					}
+				},
+				"textVariables": {
+					"text": "VISU_IB.astSysCheckStation[1].sNr"
+				},
+				"stateVariables": {
+					"invisible": "VISU_IB.astSysCheckStation[1].bAusblenden",
+					"inputDeactivated": "VISU_IB.astSysCheckStation[1].bAusblenden"
+				}
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_10",
+				"type": "rectangle",
+				"elementId": 10
+			},
+			"properties": {
+				"position": {
+					"x": 70,
+					"y": 100,
+					"width": 185,
+					"height": 20,
+					"angle": 0
+				},
+				"center": {
+					"x": 162,
+					"y": 110
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {
+						"text": "%s",
+						"id": "2456"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 8,
+						"style": "Regular",
+						"fontColor": {
+							"color": "RGBA(31,41,51,255)"
+						}
+					}
+				},
+				"colorVariables": {
+					"normalColors": {
+						"fillColor": "VISU_IB.astSysCheckStation[1].astSpalte[0].dwFarbe"
+					}
+				},
+				"textVariables": {
+					"text": "VISU_IB.astSysCheckStation[1].astSpalte[0].sText"
+				},
+				"stateVariables": {
+					"invisible": "VISU_IB.astSysCheckStation[1].bAusblenden",
+					"inputDeactivated": "VISU_IB.astSysCheckStation[1].bAusblenden"
+				}
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_11",
+				"type": "rectangle",
+				"elementId": 11
+			},
+			"properties": {
+				"position": {
+					"x": 20,
+					"y": 120,
+					"width": 50,
+					"height": 20,
+					"angle": 0
+				},
+				"center": {
+					"x": 45,
+					"y": 130
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(245,247,250,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(245,247,250,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {
+						"text": "%s",
+						"id": "2456"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 8,
+						"style": "Bold",
+						"fontColor": {
+							"color": "RGBA(97,110,124,255)"
+						}
+					}
+				},
+				"textVariables": {
+					"text": "VISU_IB.astSysCheckStation[2].sNr"
+				},
+				"stateVariables": {
+					"invisible": "VISU_IB.astSysCheckStation[2].bAusblenden",
+					"inputDeactivated": "VISU_IB.astSysCheckStation[2].bAusblenden"
+				}
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_12",
+				"type": "rectangle",
+				"elementId": 12
+			},
+			"properties": {
+				"position": {
+					"x": 70,
+					"y": 120,
+					"width": 185,
+					"height": 20,
+					"angle": 0
+				},
+				"center": {
+					"x": 162,
+					"y": 130
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {
+						"text": "%s",
+						"id": "2456"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 8,
+						"style": "Regular",
+						"fontColor": {
+							"color": "RGBA(31,41,51,255)"
+						}
+					}
+				},
+				"colorVariables": {
+					"normalColors": {
+						"fillColor": "VISU_IB.astSysCheckStation[2].astSpalte[0].dwFarbe"
+					}
+				},
+				"textVariables": {
+					"text": "VISU_IB.astSysCheckStation[2].astSpalte[0].sText"
+				},
+				"stateVariables": {
+					"invisible": "VISU_IB.astSysCheckStation[2].bAusblenden",
+					"inputDeactivated": "VISU_IB.astSysCheckStation[2].bAusblenden"
+				}
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_13",
+				"type": "rectangle",
+				"elementId": 13
+			},
+			"properties": {
+				"position": {
+					"x": 20,
+					"y": 140,
+					"width": 50,
+					"height": 20,
+					"angle": 0
+				},
+				"center": {
+					"x": 45,
+					"y": 150
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(245,247,250,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(245,247,250,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {
+						"text": "%s",
+						"id": "2456"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 8,
+						"style": "Bold",
+						"fontColor": {
+							"color": "RGBA(97,110,124,255)"
+						}
+					}
+				},
+				"textVariables": {
+					"text": "VISU_IB.astSysCheckStation[3].sNr"
+				},
+				"stateVariables": {
+					"invisible": "VISU_IB.astSysCheckStation[3].bAusblenden",
+					"inputDeactivated": "VISU_IB.astSysCheckStation[3].bAusblenden"
+				}
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_14",
+				"type": "rectangle",
+				"elementId": 14
+			},
+			"properties": {
+				"position": {
+					"x": 70,
+					"y": 140,
+					"width": 185,
+					"height": 20,
+					"angle": 0
+				},
+				"center": {
+					"x": 162,
+					"y": 150
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {
+						"text": "%s",
+						"id": "2456"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 8,
+						"style": "Regular",
+						"fontColor": {
+							"color": "RGBA(31,41,51,255)"
+						}
+					}
+				},
+				"colorVariables": {
+					"normalColors": {
+						"fillColor": "VISU_IB.astSysCheckStation[3].astSpalte[0].dwFarbe"
+					}
+				},
+				"textVariables": {
+					"text": "VISU_IB.astSysCheckStation[3].astSpalte[0].sText"
+				},
+				"stateVariables": {
+					"invisible": "VISU_IB.astSysCheckStation[3].bAusblenden",
+					"inputDeactivated": "VISU_IB.astSysCheckStation[3].bAusblenden"
+				}
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_15",
+				"type": "rectangle",
+				"elementId": 15
+			},
+			"properties": {
+				"position": {
+					"x": 20,
+					"y": 160,
+					"width": 50,
+					"height": 20,
+					"angle": 0
+				},
+				"center": {
+					"x": 45,
+					"y": 170
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(245,247,250,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(245,247,250,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {
+						"text": "%s",
+						"id": "2456"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 8,
+						"style": "Bold",
+						"fontColor": {
+							"color": "RGBA(97,110,124,255)"
+						}
+					}
+				},
+				"textVariables": {
+					"text": "VISU_IB.astSysCheckStation[4].sNr"
+				},
+				"stateVariables": {
+					"invisible": "VISU_IB.astSysCheckStation[4].bAusblenden",
+					"inputDeactivated": "VISU_IB.astSysCheckStation[4].bAusblenden"
+				}
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_16",
+				"type": "rectangle",
+				"elementId": 16
+			},
+			"properties": {
+				"position": {
+					"x": 70,
+					"y": 160,
+					"width": 185,
+					"height": 20,
+					"angle": 0
+				},
+				"center": {
+					"x": 162,
+					"y": 170
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {
+						"text": "%s",
+						"id": "2456"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 8,
+						"style": "Regular",
+						"fontColor": {
+							"color": "RGBA(31,41,51,255)"
+						}
+					}
+				},
+				"colorVariables": {
+					"normalColors": {
+						"fillColor": "VISU_IB.astSysCheckStation[4].astSpalte[0].dwFarbe"
+					}
+				},
+				"textVariables": {
+					"text": "VISU_IB.astSysCheckStation[4].astSpalte[0].sText"
+				},
+				"stateVariables": {
+					"invisible": "VISU_IB.astSysCheckStation[4].bAusblenden",
+					"inputDeactivated": "VISU_IB.astSysCheckStation[4].bAusblenden"
+				}
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_17",
+				"type": "rectangle",
+				"elementId": 17
+			},
+			"properties": {
+				"position": {
+					"x": 20,
+					"y": 180,
+					"width": 50,
+					"height": 20,
+					"angle": 0
+				},
+				"center": {
+					"x": 45,
+					"y": 190
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(245,247,250,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(245,247,250,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {
+						"text": "%s",
+						"id": "2456"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 8,
+						"style": "Bold",
+						"fontColor": {
+							"color": "RGBA(97,110,124,255)"
+						}
+					}
+				},
+				"textVariables": {
+					"text": "VISU_IB.astSysCheckStation[5].sNr"
+				},
+				"stateVariables": {
+					"invisible": "VISU_IB.astSysCheckStation[5].bAusblenden",
+					"inputDeactivated": "VISU_IB.astSysCheckStation[5].bAusblenden"
+				}
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_18",
+				"type": "rectangle",
+				"elementId": 18
+			},
+			"properties": {
+				"position": {
+					"x": 70,
+					"y": 180,
+					"width": 185,
+					"height": 20,
+					"angle": 0
+				},
+				"center": {
+					"x": 162,
+					"y": 190
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {
+						"text": "%s",
+						"id": "2456"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 8,
+						"style": "Regular",
+						"fontColor": {
+							"color": "RGBA(31,41,51,255)"
+						}
+					}
+				},
+				"colorVariables": {
+					"normalColors": {
+						"fillColor": "VISU_IB.astSysCheckStation[5].astSpalte[0].dwFarbe"
+					}
+				},
+				"textVariables": {
+					"text": "VISU_IB.astSysCheckStation[5].astSpalte[0].sText"
+				},
+				"stateVariables": {
+					"invisible": "VISU_IB.astSysCheckStation[5].bAusblenden",
+					"inputDeactivated": "VISU_IB.astSysCheckStation[5].bAusblenden"
+				}
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_19",
+				"type": "rectangle",
+				"elementId": 19
+			},
+			"properties": {
+				"position": {
+					"x": 20,
+					"y": 200,
+					"width": 50,
+					"height": 20,
+					"angle": 0
+				},
+				"center": {
+					"x": 45,
+					"y": 210
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(245,247,250,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(245,247,250,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {
+						"text": "%s",
+						"id": "2456"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 8,
+						"style": "Bold",
+						"fontColor": {
+							"color": "RGBA(97,110,124,255)"
+						}
+					}
+				},
+				"textVariables": {
+					"text": "VISU_IB.astSysCheckStation[6].sNr"
+				},
+				"stateVariables": {
+					"invisible": "VISU_IB.astSysCheckStation[6].bAusblenden",
+					"inputDeactivated": "VISU_IB.astSysCheckStation[6].bAusblenden"
+				}
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_20",
+				"type": "rectangle",
+				"elementId": 20
+			},
+			"properties": {
+				"position": {
+					"x": 70,
+					"y": 200,
+					"width": 185,
+					"height": 20,
+					"angle": 0
+				},
+				"center": {
+					"x": 162,
+					"y": 210
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {
+						"text": "%s",
+						"id": "2456"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 8,
+						"style": "Regular",
+						"fontColor": {
+							"color": "RGBA(31,41,51,255)"
+						}
+					}
+				},
+				"colorVariables": {
+					"normalColors": {
+						"fillColor": "VISU_IB.astSysCheckStation[6].astSpalte[0].dwFarbe"
+					}
+				},
+				"textVariables": {
+					"text": "VISU_IB.astSysCheckStation[6].astSpalte[0].sText"
+				},
+				"stateVariables": {
+					"invisible": "VISU_IB.astSysCheckStation[6].bAusblenden",
+					"inputDeactivated": "VISU_IB.astSysCheckStation[6].bAusblenden"
+				}
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_21",
+				"type": "rectangle",
+				"elementId": 21
+			},
+			"properties": {
+				"position": {
+					"x": 20,
+					"y": 220,
+					"width": 50,
+					"height": 20,
+					"angle": 0
+				},
+				"center": {
+					"x": 45,
+					"y": 230
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(245,247,250,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(245,247,250,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {
+						"text": "%s",
+						"id": "2456"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 8,
+						"style": "Bold",
+						"fontColor": {
+							"color": "RGBA(97,110,124,255)"
+						}
+					}
+				},
+				"textVariables": {
+					"text": "VISU_IB.astSysCheckStation[7].sNr"
+				},
+				"stateVariables": {
+					"invisible": "VISU_IB.astSysCheckStation[7].bAusblenden",
+					"inputDeactivated": "VISU_IB.astSysCheckStation[7].bAusblenden"
+				}
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_22",
+				"type": "rectangle",
+				"elementId": 22
+			},
+			"properties": {
+				"position": {
+					"x": 70,
+					"y": 220,
+					"width": 185,
+					"height": 20,
+					"angle": 0
+				},
+				"center": {
+					"x": 162,
+					"y": 230
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {
+						"text": "%s",
+						"id": "2456"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 8,
+						"style": "Regular",
+						"fontColor": {
+							"color": "RGBA(31,41,51,255)"
+						}
+					}
+				},
+				"colorVariables": {
+					"normalColors": {
+						"fillColor": "VISU_IB.astSysCheckStation[7].astSpalte[0].dwFarbe"
+					}
+				},
+				"textVariables": {
+					"text": "VISU_IB.astSysCheckStation[7].astSpalte[0].sText"
+				},
+				"stateVariables": {
+					"invisible": "VISU_IB.astSysCheckStation[7].bAusblenden",
+					"inputDeactivated": "VISU_IB.astSysCheckStation[7].bAusblenden"
+				}
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_23",
+				"type": "rectangle",
+				"elementId": 23
+			},
+			"properties": {
+				"position": {
+					"x": 20,
+					"y": 240,
+					"width": 50,
+					"height": 20,
+					"angle": 0
+				},
+				"center": {
+					"x": 45,
+					"y": 250
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(245,247,250,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(245,247,250,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {
+						"text": "%s",
+						"id": "2456"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 8,
+						"style": "Bold",
+						"fontColor": {
+							"color": "RGBA(97,110,124,255)"
+						}
+					}
+				},
+				"textVariables": {
+					"text": "VISU_IB.astSysCheckStation[8].sNr"
+				},
+				"stateVariables": {
+					"invisible": "VISU_IB.astSysCheckStation[8].bAusblenden",
+					"inputDeactivated": "VISU_IB.astSysCheckStation[8].bAusblenden"
+				}
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_24",
+				"type": "rectangle",
+				"elementId": 24
+			},
+			"properties": {
+				"position": {
+					"x": 70,
+					"y": 240,
+					"width": 185,
+					"height": 20,
+					"angle": 0
+				},
+				"center": {
+					"x": 162,
+					"y": 250
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {
+						"text": "%s",
+						"id": "2456"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 8,
+						"style": "Regular",
+						"fontColor": {
+							"color": "RGBA(31,41,51,255)"
+						}
+					}
+				},
+				"colorVariables": {
+					"normalColors": {
+						"fillColor": "VISU_IB.astSysCheckStation[8].astSpalte[0].dwFarbe"
+					}
+				},
+				"textVariables": {
+					"text": "VISU_IB.astSysCheckStation[8].astSpalte[0].sText"
+				},
+				"stateVariables": {
+					"invisible": "VISU_IB.astSysCheckStation[8].bAusblenden",
+					"inputDeactivated": "VISU_IB.astSysCheckStation[8].bAusblenden"
+				}
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_25",
+				"type": "rectangle",
+				"elementId": 25
+			},
+			"properties": {
+				"position": {
+					"x": 20,
+					"y": 260,
+					"width": 50,
+					"height": 20,
+					"angle": 0
+				},
+				"center": {
+					"x": 45,
+					"y": 270
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(245,247,250,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(245,247,250,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {
+						"text": "%s",
+						"id": "2456"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 8,
+						"style": "Bold",
+						"fontColor": {
+							"color": "RGBA(97,110,124,255)"
+						}
+					}
+				},
+				"textVariables": {
+					"text": "VISU_IB.astSysCheckStation[9].sNr"
+				},
+				"stateVariables": {
+					"invisible": "VISU_IB.astSysCheckStation[9].bAusblenden",
+					"inputDeactivated": "VISU_IB.astSysCheckStation[9].bAusblenden"
+				}
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_26",
+				"type": "rectangle",
+				"elementId": 26
+			},
+			"properties": {
+				"position": {
+					"x": 70,
+					"y": 260,
+					"width": 185,
+					"height": 20,
+					"angle": 0
+				},
+				"center": {
+					"x": 162,
+					"y": 270
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {
+						"text": "%s",
+						"id": "2456"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 8,
+						"style": "Regular",
+						"fontColor": {
+							"color": "RGBA(31,41,51,255)"
+						}
+					}
+				},
+				"colorVariables": {
+					"normalColors": {
+						"fillColor": "VISU_IB.astSysCheckStation[9].astSpalte[0].dwFarbe"
+					}
+				},
+				"textVariables": {
+					"text": "VISU_IB.astSysCheckStation[9].astSpalte[0].sText"
+				},
+				"stateVariables": {
+					"invisible": "VISU_IB.astSysCheckStation[9].bAusblenden",
+					"inputDeactivated": "VISU_IB.astSysCheckStation[9].bAusblenden"
+				}
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_27",
+				"type": "rectangle",
+				"elementId": 27
+			},
+			"properties": {
+				"position": {
+					"x": 20,
+					"y": 280,
+					"width": 50,
+					"height": 20,
+					"angle": 0
+				},
+				"center": {
+					"x": 45,
+					"y": 290
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(245,247,250,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(245,247,250,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {
+						"text": "%s",
+						"id": "2456"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 8,
+						"style": "Bold",
+						"fontColor": {
+							"color": "RGBA(97,110,124,255)"
+						}
+					}
+				},
+				"textVariables": {
+					"text": "VISU_IB.astSysCheckStation[10].sNr"
+				},
+				"stateVariables": {
+					"invisible": "VISU_IB.astSysCheckStation[10].bAusblenden",
+					"inputDeactivated": "VISU_IB.astSysCheckStation[10].bAusblenden"
+				}
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_28",
+				"type": "rectangle",
+				"elementId": 28
+			},
+			"properties": {
+				"position": {
+					"x": 70,
+					"y": 280,
+					"width": 185,
+					"height": 20,
+					"angle": 0
+				},
+				"center": {
+					"x": 162,
+					"y": 290
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {
+						"text": "%s",
+						"id": "2456"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 8,
+						"style": "Regular",
+						"fontColor": {
+							"color": "RGBA(31,41,51,255)"
+						}
+					}
+				},
+				"colorVariables": {
+					"normalColors": {
+						"fillColor": "VISU_IB.astSysCheckStation[10].astSpalte[0].dwFarbe"
+					}
+				},
+				"textVariables": {
+					"text": "VISU_IB.astSysCheckStation[10].astSpalte[0].sText"
+				},
+				"stateVariables": {
+					"invisible": "VISU_IB.astSysCheckStation[10].bAusblenden",
+					"inputDeactivated": "VISU_IB.astSysCheckStation[10].bAusblenden"
+				}
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_29",
+				"type": "rectangle",
+				"elementId": 29
+			},
+			"properties": {
+				"position": {
+					"x": 20,
+					"y": 300,
+					"width": 50,
+					"height": 20,
+					"angle": 0
+				},
+				"center": {
+					"x": 45,
+					"y": 310
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(245,247,250,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(245,247,250,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {
+						"text": "%s",
+						"id": "2456"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 8,
+						"style": "Bold",
+						"fontColor": {
+							"color": "RGBA(97,110,124,255)"
+						}
+					}
+				},
+				"textVariables": {
+					"text": "VISU_IB.astSysCheckStation[11].sNr"
+				},
+				"stateVariables": {
+					"invisible": "VISU_IB.astSysCheckStation[11].bAusblenden",
+					"inputDeactivated": "VISU_IB.astSysCheckStation[11].bAusblenden"
+				}
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_30",
+				"type": "rectangle",
+				"elementId": 30
+			},
+			"properties": {
+				"position": {
+					"x": 70,
+					"y": 300,
+					"width": 185,
+					"height": 20,
+					"angle": 0
+				},
+				"center": {
+					"x": 162,
+					"y": 310
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {
+						"text": "%s",
+						"id": "2456"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 8,
+						"style": "Regular",
+						"fontColor": {
+							"color": "RGBA(31,41,51,255)"
+						}
+					}
+				},
+				"colorVariables": {
+					"normalColors": {
+						"fillColor": "VISU_IB.astSysCheckStation[11].astSpalte[0].dwFarbe"
+					}
+				},
+				"textVariables": {
+					"text": "VISU_IB.astSysCheckStation[11].astSpalte[0].sText"
+				},
+				"stateVariables": {
+					"invisible": "VISU_IB.astSysCheckStation[11].bAusblenden",
+					"inputDeactivated": "VISU_IB.astSysCheckStation[11].bAusblenden"
+				}
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_31",
+				"type": "rectangle",
+				"elementId": 31
+			},
+			"properties": {
+				"position": {
+					"x": 20,
+					"y": 320,
+					"width": 50,
+					"height": 20,
+					"angle": 0
+				},
+				"center": {
+					"x": 45,
+					"y": 330
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(245,247,250,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(245,247,250,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {
+						"text": "%s",
+						"id": "2456"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 8,
+						"style": "Bold",
+						"fontColor": {
+							"color": "RGBA(97,110,124,255)"
+						}
+					}
+				},
+				"textVariables": {
+					"text": "VISU_IB.astSysCheckStation[12].sNr"
+				},
+				"stateVariables": {
+					"invisible": "VISU_IB.astSysCheckStation[12].bAusblenden",
+					"inputDeactivated": "VISU_IB.astSysCheckStation[12].bAusblenden"
+				}
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_32",
+				"type": "rectangle",
+				"elementId": 32
+			},
+			"properties": {
+				"position": {
+					"x": 70,
+					"y": 320,
+					"width": 185,
+					"height": 20,
+					"angle": 0
+				},
+				"center": {
+					"x": 162,
+					"y": 330
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {
+						"text": "%s",
+						"id": "2456"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 8,
+						"style": "Regular",
+						"fontColor": {
+							"color": "RGBA(31,41,51,255)"
+						}
+					}
+				},
+				"colorVariables": {
+					"normalColors": {
+						"fillColor": "VISU_IB.astSysCheckStation[12].astSpalte[0].dwFarbe"
+					}
+				},
+				"textVariables": {
+					"text": "VISU_IB.astSysCheckStation[12].astSpalte[0].sText"
+				},
+				"stateVariables": {
+					"invisible": "VISU_IB.astSysCheckStation[12].bAusblenden",
+					"inputDeactivated": "VISU_IB.astSysCheckStation[12].bAusblenden"
+				}
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_33",
+				"type": "rectangle",
+				"elementId": 33
+			},
+			"properties": {
+				"position": {
+					"x": 20,
+					"y": 340,
+					"width": 50,
+					"height": 20,
+					"angle": 0
+				},
+				"center": {
+					"x": 45,
+					"y": 350
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(245,247,250,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(245,247,250,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {
+						"text": "%s",
+						"id": "2456"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 8,
+						"style": "Bold",
+						"fontColor": {
+							"color": "RGBA(97,110,124,255)"
+						}
+					}
+				},
+				"textVariables": {
+					"text": "VISU_IB.astSysCheckStation[13].sNr"
+				},
+				"stateVariables": {
+					"invisible": "VISU_IB.astSysCheckStation[13].bAusblenden",
+					"inputDeactivated": "VISU_IB.astSysCheckStation[13].bAusblenden"
+				}
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_34",
+				"type": "rectangle",
+				"elementId": 34
+			},
+			"properties": {
+				"position": {
+					"x": 70,
+					"y": 340,
+					"width": 185,
+					"height": 20,
+					"angle": 0
+				},
+				"center": {
+					"x": 162,
+					"y": 350
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {
+						"text": "%s",
+						"id": "2456"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 8,
+						"style": "Regular",
+						"fontColor": {
+							"color": "RGBA(31,41,51,255)"
+						}
+					}
+				},
+				"colorVariables": {
+					"normalColors": {
+						"fillColor": "VISU_IB.astSysCheckStation[13].astSpalte[0].dwFarbe"
+					}
+				},
+				"textVariables": {
+					"text": "VISU_IB.astSysCheckStation[13].astSpalte[0].sText"
+				},
+				"stateVariables": {
+					"invisible": "VISU_IB.astSysCheckStation[13].bAusblenden",
+					"inputDeactivated": "VISU_IB.astSysCheckStation[13].bAusblenden"
+				}
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_35",
+				"type": "rectangle",
+				"elementId": 35
+			},
+			"properties": {
+				"position": {
+					"x": 20,
+					"y": 360,
+					"width": 50,
+					"height": 20,
+					"angle": 0
+				},
+				"center": {
+					"x": 45,
+					"y": 370
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(245,247,250,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(245,247,250,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {
+						"text": "%s",
+						"id": "2456"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 8,
+						"style": "Bold",
+						"fontColor": {
+							"color": "RGBA(97,110,124,255)"
+						}
+					}
+				},
+				"textVariables": {
+					"text": "VISU_IB.astSysCheckStation[14].sNr"
+				},
+				"stateVariables": {
+					"invisible": "VISU_IB.astSysCheckStation[14].bAusblenden",
+					"inputDeactivated": "VISU_IB.astSysCheckStation[14].bAusblenden"
+				}
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_36",
+				"type": "rectangle",
+				"elementId": 36
+			},
+			"properties": {
+				"position": {
+					"x": 70,
+					"y": 360,
+					"width": 185,
+					"height": 20,
+					"angle": 0
+				},
+				"center": {
+					"x": 162,
+					"y": 370
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {
+						"text": "%s",
+						"id": "2456"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 8,
+						"style": "Regular",
+						"fontColor": {
+							"color": "RGBA(31,41,51,255)"
+						}
+					}
+				},
+				"colorVariables": {
+					"normalColors": {
+						"fillColor": "VISU_IB.astSysCheckStation[14].astSpalte[0].dwFarbe"
+					}
+				},
+				"textVariables": {
+					"text": "VISU_IB.astSysCheckStation[14].astSpalte[0].sText"
+				},
+				"stateVariables": {
+					"invisible": "VISU_IB.astSysCheckStation[14].bAusblenden",
+					"inputDeactivated": "VISU_IB.astSysCheckStation[14].bAusblenden"
+				}
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_37",
+				"type": "rectangle",
+				"elementId": 37
+			},
+			"properties": {
+				"position": {
+					"x": 20,
+					"y": 380,
+					"width": 50,
+					"height": 20,
+					"angle": 0
+				},
+				"center": {
+					"x": 45,
+					"y": 390
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(245,247,250,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(245,247,250,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {
+						"text": "%s",
+						"id": "2456"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 8,
+						"style": "Bold",
+						"fontColor": {
+							"color": "RGBA(97,110,124,255)"
+						}
+					}
+				},
+				"textVariables": {
+					"text": "VISU_IB.astSysCheckStation[15].sNr"
+				},
+				"stateVariables": {
+					"invisible": "VISU_IB.astSysCheckStation[15].bAusblenden",
+					"inputDeactivated": "VISU_IB.astSysCheckStation[15].bAusblenden"
+				}
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_38",
+				"type": "rectangle",
+				"elementId": 38
+			},
+			"properties": {
+				"position": {
+					"x": 70,
+					"y": 380,
+					"width": 185,
+					"height": 20,
+					"angle": 0
+				},
+				"center": {
+					"x": 162,
+					"y": 390
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {
+						"text": "%s",
+						"id": "2456"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 8,
+						"style": "Regular",
+						"fontColor": {
+							"color": "RGBA(31,41,51,255)"
+						}
+					}
+				},
+				"colorVariables": {
+					"normalColors": {
+						"fillColor": "VISU_IB.astSysCheckStation[15].astSpalte[0].dwFarbe"
+					}
+				},
+				"textVariables": {
+					"text": "VISU_IB.astSysCheckStation[15].astSpalte[0].sText"
+				},
+				"stateVariables": {
+					"invisible": "VISU_IB.astSysCheckStation[15].bAusblenden",
+					"inputDeactivated": "VISU_IB.astSysCheckStation[15].bAusblenden"
+				}
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_39",
+				"type": "rectangle",
+				"elementId": 39
+			},
+			"properties": {
+				"position": {
+					"x": 20,
+					"y": 400,
+					"width": 50,
+					"height": 20,
+					"angle": 0
+				},
+				"center": {
+					"x": 45,
+					"y": 410
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(245,247,250,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(245,247,250,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {
+						"text": "%s",
+						"id": "2456"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 8,
+						"style": "Bold",
+						"fontColor": {
+							"color": "RGBA(97,110,124,255)"
+						}
+					}
+				},
+				"textVariables": {
+					"text": "VISU_IB.astSysCheckStation[16].sNr"
+				},
+				"stateVariables": {
+					"invisible": "VISU_IB.astSysCheckStation[16].bAusblenden",
+					"inputDeactivated": "VISU_IB.astSysCheckStation[16].bAusblenden"
+				}
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_40",
+				"type": "rectangle",
+				"elementId": 40
+			},
+			"properties": {
+				"position": {
+					"x": 70,
+					"y": 400,
+					"width": 185,
+					"height": 20,
+					"angle": 0
+				},
+				"center": {
+					"x": 162,
+					"y": 410
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {
+						"text": "%s",
+						"id": "2456"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 8,
+						"style": "Regular",
+						"fontColor": {
+							"color": "RGBA(31,41,51,255)"
+						}
+					}
+				},
+				"colorVariables": {
+					"normalColors": {
+						"fillColor": "VISU_IB.astSysCheckStation[16].astSpalte[0].dwFarbe"
+					}
+				},
+				"textVariables": {
+					"text": "VISU_IB.astSysCheckStation[16].astSpalte[0].sText"
+				},
+				"stateVariables": {
+					"invisible": "VISU_IB.astSysCheckStation[16].bAusblenden",
+					"inputDeactivated": "VISU_IB.astSysCheckStation[16].bAusblenden"
+				}
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_41",
+				"type": "rectangle",
+				"elementId": 41
+			},
+			"properties": {
+				"position": {
+					"x": 20,
+					"y": 420,
+					"width": 50,
+					"height": 20,
+					"angle": 0
+				},
+				"center": {
+					"x": 45,
+					"y": 430
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(245,247,250,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(245,247,250,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {
+						"text": "%s",
+						"id": "2456"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 8,
+						"style": "Bold",
+						"fontColor": {
+							"color": "RGBA(97,110,124,255)"
+						}
+					}
+				},
+				"textVariables": {
+					"text": "VISU_IB.astSysCheckStation[17].sNr"
+				},
+				"stateVariables": {
+					"invisible": "VISU_IB.astSysCheckStation[17].bAusblenden",
+					"inputDeactivated": "VISU_IB.astSysCheckStation[17].bAusblenden"
+				}
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_42",
+				"type": "rectangle",
+				"elementId": 42
+			},
+			"properties": {
+				"position": {
+					"x": 70,
+					"y": 420,
+					"width": 185,
+					"height": 20,
+					"angle": 0
+				},
+				"center": {
+					"x": 162,
+					"y": 430
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {
+						"text": "%s",
+						"id": "2456"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 8,
+						"style": "Regular",
+						"fontColor": {
+							"color": "RGBA(31,41,51,255)"
+						}
+					}
+				},
+				"colorVariables": {
+					"normalColors": {
+						"fillColor": "VISU_IB.astSysCheckStation[17].astSpalte[0].dwFarbe"
+					}
+				},
+				"textVariables": {
+					"text": "VISU_IB.astSysCheckStation[17].astSpalte[0].sText"
+				},
+				"stateVariables": {
+					"invisible": "VISU_IB.astSysCheckStation[17].bAusblenden",
+					"inputDeactivated": "VISU_IB.astSysCheckStation[17].bAusblenden"
+				}
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_43",
+				"type": "rectangle",
+				"elementId": 43
+			},
+			"properties": {
+				"position": {
+					"x": 20,
+					"y": 440,
+					"width": 50,
+					"height": 20,
+					"angle": 0
+				},
+				"center": {
+					"x": 45,
+					"y": 450
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(245,247,250,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(245,247,250,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {
+						"text": "%s",
+						"id": "2456"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 8,
+						"style": "Bold",
+						"fontColor": {
+							"color": "RGBA(97,110,124,255)"
+						}
+					}
+				},
+				"textVariables": {
+					"text": "VISU_IB.astSysCheckStation[18].sNr"
+				},
+				"stateVariables": {
+					"invisible": "VISU_IB.astSysCheckStation[18].bAusblenden",
+					"inputDeactivated": "VISU_IB.astSysCheckStation[18].bAusblenden"
+				}
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_44",
+				"type": "rectangle",
+				"elementId": 44
+			},
+			"properties": {
+				"position": {
+					"x": 70,
+					"y": 440,
+					"width": 185,
+					"height": 20,
+					"angle": 0
+				},
+				"center": {
+					"x": 162,
+					"y": 450
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {
+						"text": "%s",
+						"id": "2456"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 8,
+						"style": "Regular",
+						"fontColor": {
+							"color": "RGBA(31,41,51,255)"
+						}
+					}
+				},
+				"colorVariables": {
+					"normalColors": {
+						"fillColor": "VISU_IB.astSysCheckStation[18].astSpalte[0].dwFarbe"
+					}
+				},
+				"textVariables": {
+					"text": "VISU_IB.astSysCheckStation[18].astSpalte[0].sText"
+				},
+				"stateVariables": {
+					"invisible": "VISU_IB.astSysCheckStation[18].bAusblenden",
+					"inputDeactivated": "VISU_IB.astSysCheckStation[18].bAusblenden"
+				}
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_45",
+				"type": "rectangle",
+				"elementId": 45
+			},
+			"properties": {
+				"position": {
+					"x": 20,
+					"y": 460,
+					"width": 50,
+					"height": 20,
+					"angle": 0
+				},
+				"center": {
+					"x": 45,
+					"y": 470
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(245,247,250,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(245,247,250,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {
+						"text": "%s",
+						"id": "2456"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 8,
+						"style": "Bold",
+						"fontColor": {
+							"color": "RGBA(97,110,124,255)"
+						}
+					}
+				},
+				"textVariables": {
+					"text": "VISU_IB.astSysCheckStation[19].sNr"
+				},
+				"stateVariables": {
+					"invisible": "VISU_IB.astSysCheckStation[19].bAusblenden",
+					"inputDeactivated": "VISU_IB.astSysCheckStation[19].bAusblenden"
+				}
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_46",
+				"type": "rectangle",
+				"elementId": 46
+			},
+			"properties": {
+				"position": {
+					"x": 70,
+					"y": 460,
+					"width": 185,
+					"height": 20,
+					"angle": 0
+				},
+				"center": {
+					"x": 162,
+					"y": 470
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {
+						"text": "%s",
+						"id": "2456"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 8,
+						"style": "Regular",
+						"fontColor": {
+							"color": "RGBA(31,41,51,255)"
+						}
+					}
+				},
+				"colorVariables": {
+					"normalColors": {
+						"fillColor": "VISU_IB.astSysCheckStation[19].astSpalte[0].dwFarbe"
+					}
+				},
+				"textVariables": {
+					"text": "VISU_IB.astSysCheckStation[19].astSpalte[0].sText"
+				},
+				"stateVariables": {
+					"invisible": "VISU_IB.astSysCheckStation[19].bAusblenden",
+					"inputDeactivated": "VISU_IB.astSysCheckStation[19].bAusblenden"
+				}
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_47",
+				"type": "rectangle",
+				"elementId": 47
+			},
+			"properties": {
+				"position": {
+					"x": 20,
+					"y": 480,
+					"width": 50,
+					"height": 20,
+					"angle": 0
+				},
+				"center": {
+					"x": 45,
+					"y": 490
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(245,247,250,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(245,247,250,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {
+						"text": "%s",
+						"id": "2456"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 8,
+						"style": "Bold",
+						"fontColor": {
+							"color": "RGBA(97,110,124,255)"
+						}
+					}
+				},
+				"textVariables": {
+					"text": "VISU_IB.astSysCheckStation[20].sNr"
+				},
+				"stateVariables": {
+					"invisible": "VISU_IB.astSysCheckStation[20].bAusblenden",
+					"inputDeactivated": "VISU_IB.astSysCheckStation[20].bAusblenden"
+				}
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_48",
+				"type": "rectangle",
+				"elementId": 48
+			},
+			"properties": {
+				"position": {
+					"x": 70,
+					"y": 480,
+					"width": 185,
+					"height": 20,
+					"angle": 0
+				},
+				"center": {
+					"x": 162,
+					"y": 490
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {
+						"text": "%s",
+						"id": "2456"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 8,
+						"style": "Regular",
+						"fontColor": {
+							"color": "RGBA(31,41,51,255)"
+						}
+					}
+				},
+				"colorVariables": {
+					"normalColors": {
+						"fillColor": "VISU_IB.astSysCheckStation[20].astSpalte[0].dwFarbe"
+					}
+				},
+				"textVariables": {
+					"text": "VISU_IB.astSysCheckStation[20].astSpalte[0].sText"
+				},
+				"stateVariables": {
+					"invisible": "VISU_IB.astSysCheckStation[20].bAusblenden",
+					"inputDeactivated": "VISU_IB.astSysCheckStation[20].bAusblenden"
+				}
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_49",
+				"type": "rectangle",
+				"elementId": 49
+			},
+			"properties": {
+				"position": {
+					"x": 20,
+					"y": 500,
+					"width": 50,
+					"height": 20,
+					"angle": 0
+				},
+				"center": {
+					"x": 45,
+					"y": 510
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(245,247,250,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(245,247,250,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {
+						"text": "%s",
+						"id": "2456"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 8,
+						"style": "Bold",
+						"fontColor": {
+							"color": "RGBA(97,110,124,255)"
+						}
+					}
+				},
+				"textVariables": {
+					"text": "VISU_IB.astSysCheckStation[21].sNr"
+				},
+				"stateVariables": {
+					"invisible": "VISU_IB.astSysCheckStation[21].bAusblenden",
+					"inputDeactivated": "VISU_IB.astSysCheckStation[21].bAusblenden"
+				}
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_50",
+				"type": "rectangle",
+				"elementId": 50
+			},
+			"properties": {
+				"position": {
+					"x": 70,
+					"y": 500,
+					"width": 185,
+					"height": 20,
+					"angle": 0
+				},
+				"center": {
+					"x": 162,
+					"y": 510
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {
+						"text": "%s",
+						"id": "2456"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 8,
+						"style": "Regular",
+						"fontColor": {
+							"color": "RGBA(31,41,51,255)"
+						}
+					}
+				},
+				"colorVariables": {
+					"normalColors": {
+						"fillColor": "VISU_IB.astSysCheckStation[21].astSpalte[0].dwFarbe"
+					}
+				},
+				"textVariables": {
+					"text": "VISU_IB.astSysCheckStation[21].astSpalte[0].sText"
+				},
+				"stateVariables": {
+					"invisible": "VISU_IB.astSysCheckStation[21].bAusblenden",
+					"inputDeactivated": "VISU_IB.astSysCheckStation[21].bAusblenden"
+				}
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_51",
+				"type": "rectangle",
+				"elementId": 51
+			},
+			"properties": {
+				"position": {
+					"x": 20,
+					"y": 520,
+					"width": 50,
+					"height": 20,
+					"angle": 0
+				},
+				"center": {
+					"x": 45,
+					"y": 530
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(245,247,250,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(245,247,250,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {
+						"text": "%s",
+						"id": "2456"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 8,
+						"style": "Bold",
+						"fontColor": {
+							"color": "RGBA(97,110,124,255)"
+						}
+					}
+				},
+				"textVariables": {
+					"text": "VISU_IB.astSysCheckStation[22].sNr"
+				},
+				"stateVariables": {
+					"invisible": "VISU_IB.astSysCheckStation[22].bAusblenden",
+					"inputDeactivated": "VISU_IB.astSysCheckStation[22].bAusblenden"
+				}
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_52",
+				"type": "rectangle",
+				"elementId": 52
+			},
+			"properties": {
+				"position": {
+					"x": 70,
+					"y": 520,
+					"width": 185,
+					"height": 20,
+					"angle": 0
+				},
+				"center": {
+					"x": 162,
+					"y": 530
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {
+						"text": "%s",
+						"id": "2456"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 8,
+						"style": "Regular",
+						"fontColor": {
+							"color": "RGBA(31,41,51,255)"
+						}
+					}
+				},
+				"colorVariables": {
+					"normalColors": {
+						"fillColor": "VISU_IB.astSysCheckStation[22].astSpalte[0].dwFarbe"
+					}
+				},
+				"textVariables": {
+					"text": "VISU_IB.astSysCheckStation[22].astSpalte[0].sText"
+				},
+				"stateVariables": {
+					"invisible": "VISU_IB.astSysCheckStation[22].bAusblenden",
+					"inputDeactivated": "VISU_IB.astSysCheckStation[22].bAusblenden"
+				}
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_53",
+				"type": "rectangle",
+				"elementId": 53
+			},
+			"properties": {
+				"position": {
+					"x": 20,
+					"y": 540,
+					"width": 50,
+					"height": 20,
+					"angle": 0
+				},
+				"center": {
+					"x": 45,
+					"y": 550
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(245,247,250,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(245,247,250,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {
+						"text": "%s",
+						"id": "2456"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 8,
+						"style": "Bold",
+						"fontColor": {
+							"color": "RGBA(97,110,124,255)"
+						}
+					}
+				},
+				"textVariables": {
+					"text": "VISU_IB.astSysCheckStation[23].sNr"
+				},
+				"stateVariables": {
+					"invisible": "VISU_IB.astSysCheckStation[23].bAusblenden",
+					"inputDeactivated": "VISU_IB.astSysCheckStation[23].bAusblenden"
+				}
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_54",
+				"type": "rectangle",
+				"elementId": 54
+			},
+			"properties": {
+				"position": {
+					"x": 70,
+					"y": 540,
+					"width": 185,
+					"height": 20,
+					"angle": 0
+				},
+				"center": {
+					"x": 162,
+					"y": 550
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {
+						"text": "%s",
+						"id": "2456"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 8,
+						"style": "Regular",
+						"fontColor": {
+							"color": "RGBA(31,41,51,255)"
+						}
+					}
+				},
+				"colorVariables": {
+					"normalColors": {
+						"fillColor": "VISU_IB.astSysCheckStation[23].astSpalte[0].dwFarbe"
+					}
+				},
+				"textVariables": {
+					"text": "VISU_IB.astSysCheckStation[23].astSpalte[0].sText"
+				},
+				"stateVariables": {
+					"invisible": "VISU_IB.astSysCheckStation[23].bAusblenden",
+					"inputDeactivated": "VISU_IB.astSysCheckStation[23].bAusblenden"
+				}
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_55",
+				"type": "rectangle",
+				"elementId": 55
+			},
+			"properties": {
+				"position": {
+					"x": 20,
+					"y": 560,
+					"width": 50,
+					"height": 20,
+					"angle": 0
+				},
+				"center": {
+					"x": 45,
+					"y": 570
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(245,247,250,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(245,247,250,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {
+						"text": "%s",
+						"id": "2456"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 8,
+						"style": "Bold",
+						"fontColor": {
+							"color": "RGBA(97,110,124,255)"
+						}
+					}
+				},
+				"textVariables": {
+					"text": "VISU_IB.astSysCheckStation[24].sNr"
+				},
+				"stateVariables": {
+					"invisible": "VISU_IB.astSysCheckStation[24].bAusblenden",
+					"inputDeactivated": "VISU_IB.astSysCheckStation[24].bAusblenden"
+				}
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_56",
+				"type": "rectangle",
+				"elementId": 56
+			},
+			"properties": {
+				"position": {
+					"x": 70,
+					"y": 560,
+					"width": 185,
+					"height": 20,
+					"angle": 0
+				},
+				"center": {
+					"x": 162,
+					"y": 570
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {
+						"text": "%s",
+						"id": "2456"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 8,
+						"style": "Regular",
+						"fontColor": {
+							"color": "RGBA(31,41,51,255)"
+						}
+					}
+				},
+				"colorVariables": {
+					"normalColors": {
+						"fillColor": "VISU_IB.astSysCheckStation[24].astSpalte[0].dwFarbe"
+					}
+				},
+				"textVariables": {
+					"text": "VISU_IB.astSysCheckStation[24].astSpalte[0].sText"
+				},
+				"stateVariables": {
+					"invisible": "VISU_IB.astSysCheckStation[24].bAusblenden",
+					"inputDeactivated": "VISU_IB.astSysCheckStation[24].bAusblenden"
+				}
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_57",
+				"type": "rectangle",
+				"elementId": 57
+			},
+			"properties": {
+				"position": {
+					"x": 20,
+					"y": 580,
+					"width": 50,
+					"height": 20,
+					"angle": 0
+				},
+				"center": {
+					"x": 45,
+					"y": 590
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(245,247,250,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(245,247,250,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {
+						"text": "%s",
+						"id": "2456"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 8,
+						"style": "Bold",
+						"fontColor": {
+							"color": "RGBA(97,110,124,255)"
+						}
+					}
+				},
+				"textVariables": {
+					"text": "VISU_IB.astSysCheckStation[25].sNr"
+				},
+				"stateVariables": {
+					"invisible": "VISU_IB.astSysCheckStation[25].bAusblenden",
+					"inputDeactivated": "VISU_IB.astSysCheckStation[25].bAusblenden"
+				}
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_58",
+				"type": "rectangle",
+				"elementId": 58
+			},
+			"properties": {
+				"position": {
+					"x": 70,
+					"y": 580,
+					"width": 185,
+					"height": 20,
+					"angle": 0
+				},
+				"center": {
+					"x": 162,
+					"y": 590
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {
+						"text": "%s",
+						"id": "2456"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 8,
+						"style": "Regular",
+						"fontColor": {
+							"color": "RGBA(31,41,51,255)"
+						}
+					}
+				},
+				"colorVariables": {
+					"normalColors": {
+						"fillColor": "VISU_IB.astSysCheckStation[25].astSpalte[0].dwFarbe"
+					}
+				},
+				"textVariables": {
+					"text": "VISU_IB.astSysCheckStation[25].astSpalte[0].sText"
+				},
+				"stateVariables": {
+					"invisible": "VISU_IB.astSysCheckStation[25].bAusblenden",
+					"inputDeactivated": "VISU_IB.astSysCheckStation[25].bAusblenden"
+				}
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_59",
+				"type": "rectangle",
+				"elementId": 59
+			},
+			"properties": {
+				"position": {
+					"x": 20,
+					"y": 600,
+					"width": 50,
+					"height": 20,
+					"angle": 0
+				},
+				"center": {
+					"x": 45,
+					"y": 610
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(245,247,250,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(245,247,250,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {
+						"text": "%s",
+						"id": "2456"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 8,
+						"style": "Bold",
+						"fontColor": {
+							"color": "RGBA(97,110,124,255)"
+						}
+					}
+				},
+				"textVariables": {
+					"text": "VISU_IB.astSysCheckStation[26].sNr"
+				},
+				"stateVariables": {
+					"invisible": "VISU_IB.astSysCheckStation[26].bAusblenden",
+					"inputDeactivated": "VISU_IB.astSysCheckStation[26].bAusblenden"
+				}
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_60",
+				"type": "rectangle",
+				"elementId": 60
+			},
+			"properties": {
+				"position": {
+					"x": 70,
+					"y": 600,
+					"width": 185,
+					"height": 20,
+					"angle": 0
+				},
+				"center": {
+					"x": 162,
+					"y": 610
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {
+						"text": "%s",
+						"id": "2456"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 8,
+						"style": "Regular",
+						"fontColor": {
+							"color": "RGBA(31,41,51,255)"
+						}
+					}
+				},
+				"colorVariables": {
+					"normalColors": {
+						"fillColor": "VISU_IB.astSysCheckStation[26].astSpalte[0].dwFarbe"
+					}
+				},
+				"textVariables": {
+					"text": "VISU_IB.astSysCheckStation[26].astSpalte[0].sText"
+				},
+				"stateVariables": {
+					"invisible": "VISU_IB.astSysCheckStation[26].bAusblenden",
+					"inputDeactivated": "VISU_IB.astSysCheckStation[26].bAusblenden"
+				}
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_61",
+				"type": "rectangle",
+				"elementId": 61
+			},
+			"properties": {
+				"position": {
+					"x": 20,
+					"y": 620,
+					"width": 50,
+					"height": 20,
+					"angle": 0
+				},
+				"center": {
+					"x": 45,
+					"y": 630
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(245,247,250,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(245,247,250,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {
+						"text": "%s",
+						"id": "2456"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 8,
+						"style": "Bold",
+						"fontColor": {
+							"color": "RGBA(97,110,124,255)"
+						}
+					}
+				},
+				"textVariables": {
+					"text": "VISU_IB.astSysCheckStation[27].sNr"
+				},
+				"stateVariables": {
+					"invisible": "VISU_IB.astSysCheckStation[27].bAusblenden",
+					"inputDeactivated": "VISU_IB.astSysCheckStation[27].bAusblenden"
+				}
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_62",
+				"type": "rectangle",
+				"elementId": 62
+			},
+			"properties": {
+				"position": {
+					"x": 70,
+					"y": 620,
+					"width": 185,
+					"height": 20,
+					"angle": 0
+				},
+				"center": {
+					"x": 162,
+					"y": 630
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {
+						"text": "%s",
+						"id": "2456"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 8,
+						"style": "Regular",
+						"fontColor": {
+							"color": "RGBA(31,41,51,255)"
+						}
+					}
+				},
+				"colorVariables": {
+					"normalColors": {
+						"fillColor": "VISU_IB.astSysCheckStation[27].astSpalte[0].dwFarbe"
+					}
+				},
+				"textVariables": {
+					"text": "VISU_IB.astSysCheckStation[27].astSpalte[0].sText"
+				},
+				"stateVariables": {
+					"invisible": "VISU_IB.astSysCheckStation[27].bAusblenden",
+					"inputDeactivated": "VISU_IB.astSysCheckStation[27].bAusblenden"
+				}
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_63",
+				"type": "rectangle",
+				"elementId": 63
+			},
+			"properties": {
+				"position": {
+					"x": 20,
+					"y": 640,
+					"width": 50,
+					"height": 20,
+					"angle": 0
+				},
+				"center": {
+					"x": 45,
+					"y": 650
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(245,247,250,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(245,247,250,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {
+						"text": "%s",
+						"id": "2456"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 8,
+						"style": "Bold",
+						"fontColor": {
+							"color": "RGBA(97,110,124,255)"
+						}
+					}
+				},
+				"textVariables": {
+					"text": "VISU_IB.astSysCheckStation[28].sNr"
+				},
+				"stateVariables": {
+					"invisible": "VISU_IB.astSysCheckStation[28].bAusblenden",
+					"inputDeactivated": "VISU_IB.astSysCheckStation[28].bAusblenden"
+				}
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_64",
+				"type": "rectangle",
+				"elementId": 64
+			},
+			"properties": {
+				"position": {
+					"x": 70,
+					"y": 640,
+					"width": 185,
+					"height": 20,
+					"angle": 0
+				},
+				"center": {
+					"x": 162,
+					"y": 650
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {
+						"text": "%s",
+						"id": "2456"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 8,
+						"style": "Regular",
+						"fontColor": {
+							"color": "RGBA(31,41,51,255)"
+						}
+					}
+				},
+				"colorVariables": {
+					"normalColors": {
+						"fillColor": "VISU_IB.astSysCheckStation[28].astSpalte[0].dwFarbe"
+					}
+				},
+				"textVariables": {
+					"text": "VISU_IB.astSysCheckStation[28].astSpalte[0].sText"
+				},
+				"stateVariables": {
+					"invisible": "VISU_IB.astSysCheckStation[28].bAusblenden",
+					"inputDeactivated": "VISU_IB.astSysCheckStation[28].bAusblenden"
+				}
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_65",
+				"type": "rectangle",
+				"elementId": 65
+			},
+			"properties": {
+				"position": {
+					"x": 20,
+					"y": 660,
+					"width": 50,
+					"height": 20,
+					"angle": 0
+				},
+				"center": {
+					"x": 45,
+					"y": 670
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(245,247,250,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(245,247,250,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {
+						"text": "%s",
+						"id": "2456"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 8,
+						"style": "Bold",
+						"fontColor": {
+							"color": "RGBA(97,110,124,255)"
+						}
+					}
+				},
+				"textVariables": {
+					"text": "VISU_IB.astSysCheckStation[29].sNr"
+				},
+				"stateVariables": {
+					"invisible": "VISU_IB.astSysCheckStation[29].bAusblenden",
+					"inputDeactivated": "VISU_IB.astSysCheckStation[29].bAusblenden"
+				}
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_66",
+				"type": "rectangle",
+				"elementId": 66
+			},
+			"properties": {
+				"position": {
+					"x": 70,
+					"y": 660,
+					"width": 185,
+					"height": 20,
+					"angle": 0
+				},
+				"center": {
+					"x": 162,
+					"y": 670
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {
+						"text": "%s",
+						"id": "2456"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 8,
+						"style": "Regular",
+						"fontColor": {
+							"color": "RGBA(31,41,51,255)"
+						}
+					}
+				},
+				"colorVariables": {
+					"normalColors": {
+						"fillColor": "VISU_IB.astSysCheckStation[29].astSpalte[0].dwFarbe"
+					}
+				},
+				"textVariables": {
+					"text": "VISU_IB.astSysCheckStation[29].astSpalte[0].sText"
+				},
+				"stateVariables": {
+					"invisible": "VISU_IB.astSysCheckStation[29].bAusblenden",
+					"inputDeactivated": "VISU_IB.astSysCheckStation[29].bAusblenden"
+				}
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_67",
+				"type": "rectangle",
+				"elementId": 67
+			},
+			"properties": {
+				"position": {
+					"x": 20,
+					"y": 680,
+					"width": 50,
+					"height": 20,
+					"angle": 0
+				},
+				"center": {
+					"x": 45,
+					"y": 690
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(245,247,250,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(245,247,250,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {
+						"text": "%s",
+						"id": "2456"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 8,
+						"style": "Bold",
+						"fontColor": {
+							"color": "RGBA(97,110,124,255)"
+						}
+					}
+				},
+				"textVariables": {
+					"text": "VISU_IB.astSysCheckStation[30].sNr"
+				},
+				"stateVariables": {
+					"invisible": "VISU_IB.astSysCheckStation[30].bAusblenden",
+					"inputDeactivated": "VISU_IB.astSysCheckStation[30].bAusblenden"
+				}
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_68",
+				"type": "rectangle",
+				"elementId": 68
+			},
+			"properties": {
+				"position": {
+					"x": 70,
+					"y": 680,
+					"width": 185,
+					"height": 20,
+					"angle": 0
+				},
+				"center": {
+					"x": 162,
+					"y": 690
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {
+						"text": "%s",
+						"id": "2456"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 8,
+						"style": "Regular",
+						"fontColor": {
+							"color": "RGBA(31,41,51,255)"
+						}
+					}
+				},
+				"colorVariables": {
+					"normalColors": {
+						"fillColor": "VISU_IB.astSysCheckStation[30].astSpalte[0].dwFarbe"
+					}
+				},
+				"textVariables": {
+					"text": "VISU_IB.astSysCheckStation[30].astSpalte[0].sText"
+				},
+				"stateVariables": {
+					"invisible": "VISU_IB.astSysCheckStation[30].bAusblenden",
+					"inputDeactivated": "VISU_IB.astSysCheckStation[30].bAusblenden"
+				}
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_69",
+				"type": "rectangle",
+				"elementId": 69
+			},
+			"properties": {
+				"position": {
+					"x": 285,
+					"y": 56,
+					"width": 265,
+					"height": 674,
+					"angle": 0
+				},
+				"center": {
+					"x": 417,
+					"y": 393
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 9,
+						"style": "Regular",
+						"fontColor": {
+							"color": "RGBA(31,41,51,255)"
+						}
+					}
+				}
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_70",
+				"type": "rectangle",
+				"elementId": 70
+			},
+			"properties": {
+				"position": {
+					"x": 295,
+					"y": 60,
+					"width": 245,
+					"height": 18,
+					"angle": 0
+				},
+				"center": {
+					"x": 417,
+					"y": 69
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 0,
+					"fillAttributes": "invisible",
+					"lineStyle": "hollow"
+				},
+				"texts": {
+					"text": {
+						"text": "SHUTTLES",
+						"id": "5309"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "left",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 8,
+						"style": "Bold",
+						"fontColor": {
+							"color": "RGBA(97,110,124,255)"
+						}
+					}
+				}
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_71",
+				"type": "rectangle",
+				"elementId": 71
+			},
+			"properties": {
+				"position": {
+					"x": 295,
+					"y": 80,
+					"width": 50,
+					"height": 20,
+					"angle": 0
+				},
+				"center": {
+					"x": 320,
+					"y": 90
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(245,247,250,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(245,247,250,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {
+						"text": "Nr.",
+						"id": "5387"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 7,
+						"style": "Bold",
+						"fontColor": {
+							"color": "RGBA(97,110,124,255)"
+						}
+					}
+				}
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_72",
+				"type": "rectangle",
+				"elementId": 72
+			},
+			"properties": {
+				"position": {
+					"x": 345,
+					"y": 80,
+					"width": 185,
+					"height": 20,
+					"angle": 0
+				},
+				"center": {
+					"x": 437,
+					"y": 90
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(245,247,250,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(245,247,250,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {
+						"text": "Systemcheck",
+						"id": "5356"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 7,
+						"style": "Bold",
+						"fontColor": {
+							"color": "RGBA(97,110,124,255)"
+						}
+					}
+				}
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_73",
+				"type": "rectangle",
+				"elementId": 73
+			},
+			"properties": {
+				"position": {
+					"x": 295,
+					"y": 100,
+					"width": 50,
+					"height": 20,
+					"angle": 0
+				},
+				"center": {
+					"x": 320,
+					"y": 110
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(245,247,250,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(245,247,250,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {
+						"text": "%s",
+						"id": "2456"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 8,
+						"style": "Bold",
+						"fontColor": {
+							"color": "RGBA(97,110,124,255)"
+						}
+					}
+				},
+				"textVariables": {
+					"text": "VISU_IB.astSysCheckShuttle[1].sNr"
+				},
+				"stateVariables": {
+					"invisible": "VISU_IB.astSysCheckShuttle[1].bAusblenden",
+					"inputDeactivated": "VISU_IB.astSysCheckShuttle[1].bAusblenden"
+				}
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_74",
+				"type": "rectangle",
+				"elementId": 74
+			},
+			"properties": {
+				"position": {
+					"x": 345,
+					"y": 100,
+					"width": 185,
+					"height": 20,
+					"angle": 0
+				},
+				"center": {
+					"x": 437,
+					"y": 110
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {
+						"text": "%s",
+						"id": "2456"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 8,
+						"style": "Regular",
+						"fontColor": {
+							"color": "RGBA(31,41,51,255)"
+						}
+					}
+				},
+				"colorVariables": {
+					"normalColors": {
+						"fillColor": "VISU_IB.astSysCheckShuttle[1].astSpalte[0].dwFarbe"
+					}
+				},
+				"textVariables": {
+					"text": "VISU_IB.astSysCheckShuttle[1].astSpalte[0].sText"
+				},
+				"stateVariables": {
+					"invisible": "VISU_IB.astSysCheckShuttle[1].bAusblenden",
+					"inputDeactivated": "VISU_IB.astSysCheckShuttle[1].bAusblenden"
+				}
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_75",
+				"type": "rectangle",
+				"elementId": 75
+			},
+			"properties": {
+				"position": {
+					"x": 295,
+					"y": 120,
+					"width": 50,
+					"height": 20,
+					"angle": 0
+				},
+				"center": {
+					"x": 320,
+					"y": 130
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(245,247,250,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(245,247,250,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {
+						"text": "%s",
+						"id": "2456"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 8,
+						"style": "Bold",
+						"fontColor": {
+							"color": "RGBA(97,110,124,255)"
+						}
+					}
+				},
+				"textVariables": {
+					"text": "VISU_IB.astSysCheckShuttle[2].sNr"
+				},
+				"stateVariables": {
+					"invisible": "VISU_IB.astSysCheckShuttle[2].bAusblenden",
+					"inputDeactivated": "VISU_IB.astSysCheckShuttle[2].bAusblenden"
+				}
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_76",
+				"type": "rectangle",
+				"elementId": 76
+			},
+			"properties": {
+				"position": {
+					"x": 345,
+					"y": 120,
+					"width": 185,
+					"height": 20,
+					"angle": 0
+				},
+				"center": {
+					"x": 437,
+					"y": 130
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {
+						"text": "%s",
+						"id": "2456"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 8,
+						"style": "Regular",
+						"fontColor": {
+							"color": "RGBA(31,41,51,255)"
+						}
+					}
+				},
+				"colorVariables": {
+					"normalColors": {
+						"fillColor": "VISU_IB.astSysCheckShuttle[2].astSpalte[0].dwFarbe"
+					}
+				},
+				"textVariables": {
+					"text": "VISU_IB.astSysCheckShuttle[2].astSpalte[0].sText"
+				},
+				"stateVariables": {
+					"invisible": "VISU_IB.astSysCheckShuttle[2].bAusblenden",
+					"inputDeactivated": "VISU_IB.astSysCheckShuttle[2].bAusblenden"
+				}
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_77",
+				"type": "rectangle",
+				"elementId": 77
+			},
+			"properties": {
+				"position": {
+					"x": 295,
+					"y": 140,
+					"width": 50,
+					"height": 20,
+					"angle": 0
+				},
+				"center": {
+					"x": 320,
+					"y": 150
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(245,247,250,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(245,247,250,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {
+						"text": "%s",
+						"id": "2456"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 8,
+						"style": "Bold",
+						"fontColor": {
+							"color": "RGBA(97,110,124,255)"
+						}
+					}
+				},
+				"textVariables": {
+					"text": "VISU_IB.astSysCheckShuttle[3].sNr"
+				},
+				"stateVariables": {
+					"invisible": "VISU_IB.astSysCheckShuttle[3].bAusblenden",
+					"inputDeactivated": "VISU_IB.astSysCheckShuttle[3].bAusblenden"
+				}
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_78",
+				"type": "rectangle",
+				"elementId": 78
+			},
+			"properties": {
+				"position": {
+					"x": 345,
+					"y": 140,
+					"width": 185,
+					"height": 20,
+					"angle": 0
+				},
+				"center": {
+					"x": 437,
+					"y": 150
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {
+						"text": "%s",
+						"id": "2456"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 8,
+						"style": "Regular",
+						"fontColor": {
+							"color": "RGBA(31,41,51,255)"
+						}
+					}
+				},
+				"colorVariables": {
+					"normalColors": {
+						"fillColor": "VISU_IB.astSysCheckShuttle[3].astSpalte[0].dwFarbe"
+					}
+				},
+				"textVariables": {
+					"text": "VISU_IB.astSysCheckShuttle[3].astSpalte[0].sText"
+				},
+				"stateVariables": {
+					"invisible": "VISU_IB.astSysCheckShuttle[3].bAusblenden",
+					"inputDeactivated": "VISU_IB.astSysCheckShuttle[3].bAusblenden"
+				}
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_79",
+				"type": "rectangle",
+				"elementId": 79
+			},
+			"properties": {
+				"position": {
+					"x": 295,
+					"y": 160,
+					"width": 50,
+					"height": 20,
+					"angle": 0
+				},
+				"center": {
+					"x": 320,
+					"y": 170
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(245,247,250,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(245,247,250,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {
+						"text": "%s",
+						"id": "2456"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 8,
+						"style": "Bold",
+						"fontColor": {
+							"color": "RGBA(97,110,124,255)"
+						}
+					}
+				},
+				"textVariables": {
+					"text": "VISU_IB.astSysCheckShuttle[4].sNr"
+				},
+				"stateVariables": {
+					"invisible": "VISU_IB.astSysCheckShuttle[4].bAusblenden",
+					"inputDeactivated": "VISU_IB.astSysCheckShuttle[4].bAusblenden"
+				}
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_80",
+				"type": "rectangle",
+				"elementId": 80
+			},
+			"properties": {
+				"position": {
+					"x": 345,
+					"y": 160,
+					"width": 185,
+					"height": 20,
+					"angle": 0
+				},
+				"center": {
+					"x": 437,
+					"y": 170
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {
+						"text": "%s",
+						"id": "2456"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 8,
+						"style": "Regular",
+						"fontColor": {
+							"color": "RGBA(31,41,51,255)"
+						}
+					}
+				},
+				"colorVariables": {
+					"normalColors": {
+						"fillColor": "VISU_IB.astSysCheckShuttle[4].astSpalte[0].dwFarbe"
+					}
+				},
+				"textVariables": {
+					"text": "VISU_IB.astSysCheckShuttle[4].astSpalte[0].sText"
+				},
+				"stateVariables": {
+					"invisible": "VISU_IB.astSysCheckShuttle[4].bAusblenden",
+					"inputDeactivated": "VISU_IB.astSysCheckShuttle[4].bAusblenden"
+				}
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_81",
+				"type": "rectangle",
+				"elementId": 81
+			},
+			"properties": {
+				"position": {
+					"x": 295,
+					"y": 180,
+					"width": 50,
+					"height": 20,
+					"angle": 0
+				},
+				"center": {
+					"x": 320,
+					"y": 190
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(245,247,250,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(245,247,250,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {
+						"text": "%s",
+						"id": "2456"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 8,
+						"style": "Bold",
+						"fontColor": {
+							"color": "RGBA(97,110,124,255)"
+						}
+					}
+				},
+				"textVariables": {
+					"text": "VISU_IB.astSysCheckShuttle[5].sNr"
+				},
+				"stateVariables": {
+					"invisible": "VISU_IB.astSysCheckShuttle[5].bAusblenden",
+					"inputDeactivated": "VISU_IB.astSysCheckShuttle[5].bAusblenden"
+				}
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_82",
+				"type": "rectangle",
+				"elementId": 82
+			},
+			"properties": {
+				"position": {
+					"x": 345,
+					"y": 180,
+					"width": 185,
+					"height": 20,
+					"angle": 0
+				},
+				"center": {
+					"x": 437,
+					"y": 190
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {
+						"text": "%s",
+						"id": "2456"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 8,
+						"style": "Regular",
+						"fontColor": {
+							"color": "RGBA(31,41,51,255)"
+						}
+					}
+				},
+				"colorVariables": {
+					"normalColors": {
+						"fillColor": "VISU_IB.astSysCheckShuttle[5].astSpalte[0].dwFarbe"
+					}
+				},
+				"textVariables": {
+					"text": "VISU_IB.astSysCheckShuttle[5].astSpalte[0].sText"
+				},
+				"stateVariables": {
+					"invisible": "VISU_IB.astSysCheckShuttle[5].bAusblenden",
+					"inputDeactivated": "VISU_IB.astSysCheckShuttle[5].bAusblenden"
+				}
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_83",
+				"type": "rectangle",
+				"elementId": 83
+			},
+			"properties": {
+				"position": {
+					"x": 295,
+					"y": 200,
+					"width": 50,
+					"height": 20,
+					"angle": 0
+				},
+				"center": {
+					"x": 320,
+					"y": 210
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(245,247,250,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(245,247,250,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {
+						"text": "%s",
+						"id": "2456"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 8,
+						"style": "Bold",
+						"fontColor": {
+							"color": "RGBA(97,110,124,255)"
+						}
+					}
+				},
+				"textVariables": {
+					"text": "VISU_IB.astSysCheckShuttle[6].sNr"
+				},
+				"stateVariables": {
+					"invisible": "VISU_IB.astSysCheckShuttle[6].bAusblenden",
+					"inputDeactivated": "VISU_IB.astSysCheckShuttle[6].bAusblenden"
+				}
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_84",
+				"type": "rectangle",
+				"elementId": 84
+			},
+			"properties": {
+				"position": {
+					"x": 345,
+					"y": 200,
+					"width": 185,
+					"height": 20,
+					"angle": 0
+				},
+				"center": {
+					"x": 437,
+					"y": 210
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {
+						"text": "%s",
+						"id": "2456"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 8,
+						"style": "Regular",
+						"fontColor": {
+							"color": "RGBA(31,41,51,255)"
+						}
+					}
+				},
+				"colorVariables": {
+					"normalColors": {
+						"fillColor": "VISU_IB.astSysCheckShuttle[6].astSpalte[0].dwFarbe"
+					}
+				},
+				"textVariables": {
+					"text": "VISU_IB.astSysCheckShuttle[6].astSpalte[0].sText"
+				},
+				"stateVariables": {
+					"invisible": "VISU_IB.astSysCheckShuttle[6].bAusblenden",
+					"inputDeactivated": "VISU_IB.astSysCheckShuttle[6].bAusblenden"
+				}
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_85",
+				"type": "rectangle",
+				"elementId": 85
+			},
+			"properties": {
+				"position": {
+					"x": 295,
+					"y": 220,
+					"width": 50,
+					"height": 20,
+					"angle": 0
+				},
+				"center": {
+					"x": 320,
+					"y": 230
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(245,247,250,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(245,247,250,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {
+						"text": "%s",
+						"id": "2456"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 8,
+						"style": "Bold",
+						"fontColor": {
+							"color": "RGBA(97,110,124,255)"
+						}
+					}
+				},
+				"textVariables": {
+					"text": "VISU_IB.astSysCheckShuttle[7].sNr"
+				},
+				"stateVariables": {
+					"invisible": "VISU_IB.astSysCheckShuttle[7].bAusblenden",
+					"inputDeactivated": "VISU_IB.astSysCheckShuttle[7].bAusblenden"
+				}
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_86",
+				"type": "rectangle",
+				"elementId": 86
+			},
+			"properties": {
+				"position": {
+					"x": 345,
+					"y": 220,
+					"width": 185,
+					"height": 20,
+					"angle": 0
+				},
+				"center": {
+					"x": 437,
+					"y": 230
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {
+						"text": "%s",
+						"id": "2456"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 8,
+						"style": "Regular",
+						"fontColor": {
+							"color": "RGBA(31,41,51,255)"
+						}
+					}
+				},
+				"colorVariables": {
+					"normalColors": {
+						"fillColor": "VISU_IB.astSysCheckShuttle[7].astSpalte[0].dwFarbe"
+					}
+				},
+				"textVariables": {
+					"text": "VISU_IB.astSysCheckShuttle[7].astSpalte[0].sText"
+				},
+				"stateVariables": {
+					"invisible": "VISU_IB.astSysCheckShuttle[7].bAusblenden",
+					"inputDeactivated": "VISU_IB.astSysCheckShuttle[7].bAusblenden"
+				}
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_87",
+				"type": "rectangle",
+				"elementId": 87
+			},
+			"properties": {
+				"position": {
+					"x": 295,
+					"y": 240,
+					"width": 50,
+					"height": 20,
+					"angle": 0
+				},
+				"center": {
+					"x": 320,
+					"y": 250
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(245,247,250,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(245,247,250,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {
+						"text": "%s",
+						"id": "2456"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 8,
+						"style": "Bold",
+						"fontColor": {
+							"color": "RGBA(97,110,124,255)"
+						}
+					}
+				},
+				"textVariables": {
+					"text": "VISU_IB.astSysCheckShuttle[8].sNr"
+				},
+				"stateVariables": {
+					"invisible": "VISU_IB.astSysCheckShuttle[8].bAusblenden",
+					"inputDeactivated": "VISU_IB.astSysCheckShuttle[8].bAusblenden"
+				}
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_88",
+				"type": "rectangle",
+				"elementId": 88
+			},
+			"properties": {
+				"position": {
+					"x": 345,
+					"y": 240,
+					"width": 185,
+					"height": 20,
+					"angle": 0
+				},
+				"center": {
+					"x": 437,
+					"y": 250
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {
+						"text": "%s",
+						"id": "2456"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 8,
+						"style": "Regular",
+						"fontColor": {
+							"color": "RGBA(31,41,51,255)"
+						}
+					}
+				},
+				"colorVariables": {
+					"normalColors": {
+						"fillColor": "VISU_IB.astSysCheckShuttle[8].astSpalte[0].dwFarbe"
+					}
+				},
+				"textVariables": {
+					"text": "VISU_IB.astSysCheckShuttle[8].astSpalte[0].sText"
+				},
+				"stateVariables": {
+					"invisible": "VISU_IB.astSysCheckShuttle[8].bAusblenden",
+					"inputDeactivated": "VISU_IB.astSysCheckShuttle[8].bAusblenden"
+				}
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_89",
+				"type": "rectangle",
+				"elementId": 89
+			},
+			"properties": {
+				"position": {
+					"x": 295,
+					"y": 260,
+					"width": 50,
+					"height": 20,
+					"angle": 0
+				},
+				"center": {
+					"x": 320,
+					"y": 270
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(245,247,250,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(245,247,250,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {
+						"text": "%s",
+						"id": "2456"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 8,
+						"style": "Bold",
+						"fontColor": {
+							"color": "RGBA(97,110,124,255)"
+						}
+					}
+				},
+				"textVariables": {
+					"text": "VISU_IB.astSysCheckShuttle[9].sNr"
+				},
+				"stateVariables": {
+					"invisible": "VISU_IB.astSysCheckShuttle[9].bAusblenden",
+					"inputDeactivated": "VISU_IB.astSysCheckShuttle[9].bAusblenden"
+				}
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_90",
+				"type": "rectangle",
+				"elementId": 90
+			},
+			"properties": {
+				"position": {
+					"x": 345,
+					"y": 260,
+					"width": 185,
+					"height": 20,
+					"angle": 0
+				},
+				"center": {
+					"x": 437,
+					"y": 270
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {
+						"text": "%s",
+						"id": "2456"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 8,
+						"style": "Regular",
+						"fontColor": {
+							"color": "RGBA(31,41,51,255)"
+						}
+					}
+				},
+				"colorVariables": {
+					"normalColors": {
+						"fillColor": "VISU_IB.astSysCheckShuttle[9].astSpalte[0].dwFarbe"
+					}
+				},
+				"textVariables": {
+					"text": "VISU_IB.astSysCheckShuttle[9].astSpalte[0].sText"
+				},
+				"stateVariables": {
+					"invisible": "VISU_IB.astSysCheckShuttle[9].bAusblenden",
+					"inputDeactivated": "VISU_IB.astSysCheckShuttle[9].bAusblenden"
+				}
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_91",
+				"type": "rectangle",
+				"elementId": 91
+			},
+			"properties": {
+				"position": {
+					"x": 295,
+					"y": 280,
+					"width": 50,
+					"height": 20,
+					"angle": 0
+				},
+				"center": {
+					"x": 320,
+					"y": 290
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(245,247,250,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(245,247,250,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {
+						"text": "%s",
+						"id": "2456"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 8,
+						"style": "Bold",
+						"fontColor": {
+							"color": "RGBA(97,110,124,255)"
+						}
+					}
+				},
+				"textVariables": {
+					"text": "VISU_IB.astSysCheckShuttle[10].sNr"
+				},
+				"stateVariables": {
+					"invisible": "VISU_IB.astSysCheckShuttle[10].bAusblenden",
+					"inputDeactivated": "VISU_IB.astSysCheckShuttle[10].bAusblenden"
+				}
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_92",
+				"type": "rectangle",
+				"elementId": 92
+			},
+			"properties": {
+				"position": {
+					"x": 345,
+					"y": 280,
+					"width": 185,
+					"height": 20,
+					"angle": 0
+				},
+				"center": {
+					"x": 437,
+					"y": 290
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(228,231,235,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {
+						"text": "%s",
+						"id": "2456"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 8,
+						"style": "Regular",
+						"fontColor": {
+							"color": "RGBA(31,41,51,255)"
+						}
+					}
+				},
+				"colorVariables": {
+					"normalColors": {
+						"fillColor": "VISU_IB.astSysCheckShuttle[10].astSpalte[0].dwFarbe"
+					}
+				},
+				"textVariables": {
+					"text": "VISU_IB.astSysCheckShuttle[10].astSpalte[0].sText"
+				},
+				"stateVariables": {
+					"invisible": "VISU_IB.astSysCheckShuttle[10].bAusblenden",
+					"inputDeactivated": "VISU_IB.astSysCheckShuttle[10].bAusblenden"
 				}
 			}
 		}
 	],
+	"frameInterfaceConfiguration": [],
 	"visuSizeManager": {
 		"sizes": [
 			{
 				"version": 2,
-				"width": 348,
-				"height": 306
+				"width": 560,
+				"height": 740
 			}
 		]
+	},
+	"visualizationProperties": {
+		"useParentSizeProperties": true
 	}
 }

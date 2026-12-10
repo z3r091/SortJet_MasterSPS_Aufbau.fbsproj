@@ -5,6 +5,7 @@
 	}
 }
 *)
+{attribute 'to_string'}
   TYPE Auftraege_Station_Visu_EN :
 (
   Kein_Auftrag                           := 0,

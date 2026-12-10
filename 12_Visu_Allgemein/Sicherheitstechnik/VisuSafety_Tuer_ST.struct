@@ -1,0 +1,19 @@
+(* METADATA
+{
+	"v3Meta": {
+		"objectGuid": "1944926e-7384-4769-8e9f-8b8c60711442"
+	}
+}
+*)
+TYPE VisuSafety_Tuer_ST :
+STRUCT
+  bAusblenden   : BOOL := TRUE;              // Tuer nicht vorhanden (ausserhalb cERSTE_TUER..cLETZTE_TUER)
+  bButton       : BOOL;                      // Tap-Variable aus der Visu (Zuhaltung loesen / aktivieren)
+  sName         : STRING(10);
+  sZustand      : STRING(20);
+  sZuhaltung    : STRING(30);
+  sButton       : STRING(30);
+  dwFarbe       : DWORD := 16#FF9AA5B1;      // Lampe
+  dwButtonFarbe : DWORD := 16#FFE4E7EB;
+END_STRUCT
+END_TYPE

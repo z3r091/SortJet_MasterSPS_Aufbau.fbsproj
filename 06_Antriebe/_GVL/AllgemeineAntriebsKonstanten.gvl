@@ -76,6 +76,35 @@ VAR_GLOBAL CONSTANT
   cMotionMaximumSoftwareEndschalterAusgeloest   : WORD := 111;
   cKeineFreigabeZumBremseLoesen                 : WORD := 112; // Keine Freigabe zum Loesen der Bremse
 
+//-------------------------------------------------------------------------------------------------
+// IO am Umrichter
+//-------------------------------------------------------------------------------------------------
+
+  // DI an XG31
+  cXG31_1_I_1     : WORD  := 16;
+  cXG31_2_I_2     : WORD  := 17;
+  cXG31_3_I_3     : WORD  := 18;
+  cXG31_6_I_4     : WORD  := 19;
+  cXG31_7_I_5     : WORD  := 20;
+  cXG31_8_I_6_O_1 : WORD  := 21;
+
+  // DI an XG37
+  cXG37_1_IO_1    : WORD  := 22;
+  cXG37_2_IO_2    : WORD  := 23;
+
+  cXG37_3_I_5     : WORD  := 26;
+  cXG37_4_I_6     : WORD  := 27;
+  cXG37_5_I_7     : WORD  := 28;
+  cXG37_6_I_8     : WORD  := 29;
+
+  // DO an XG37              Die Bits aus dem SignalSteuerwort!
+  cXG37_IO_3      : WORD  := 3;
+  cXG37_IO_4      : WORD  := 4;
+  cXG37_O_5       : WORD  := 5;
+  cXG37_O_6       : WORD  := 6;
+  cXG37_O_7       : WORD  := 7;
+  cXG37_O_8       : WORD  := 8;
+
 END_VAR
 
 END_NAMESPACE

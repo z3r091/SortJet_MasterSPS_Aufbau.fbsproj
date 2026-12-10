@@ -6,18 +6,387 @@
 	"visuProfileVersion": "4.10.0.0",
 	"elementList": [
 		{
-			"element": {"name":"GenElemInst_0","type":"rectangle","elementId":0},
+			"element": {
+				"name": "GenElemInst_1",
+				"type": "rectangle",
+				"elementId": 1
+			},
 			"properties": {
-				"position": {"x":10,"y":10,"width":250,"height":100,"angle":0},
-				"center": {"x":135,"y":60},
+				"position": {
+					"x": 0,
+					"y": 0,
+					"width": 760,
+					"height": 470,
+					"angle": 0
+				},
+				"center": {
+					"x": 380,
+					"y": 235
+				},
 				"colors": {
 					"normalColors": {
-						"frameColor": {"color":"RGBA(0,0,0,255)"},
-						"fillColor": {"color":"RGBA(255,0,0,255)"}
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(238,241,245,255)"
+						}
 					},
 					"alarmColors": {
-						"frameColor": {"color":"RGBA(0,0,0,255)"},
-						"fillColor": {"color":"RGBA(0,255,0,255)"}
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(238,241,245,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 0,
+					"fillAttributes": "filled",
+					"lineStyle": "hollow"
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 9,
+						"style": "Regular",
+						"fontColor": {
+							"color": "RGBA(31,41,51,255)"
+						}
+					}
+				}
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_2",
+				"type": "rectangle",
+				"elementId": 2
+			},
+			"properties": {
+				"position": {
+					"x": 0,
+					"y": 0,
+					"width": 760,
+					"height": 44,
+					"angle": 0
+				},
+				"center": {
+					"x": 380,
+					"y": 22
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(31,41,51,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(31,41,51,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 0,
+					"fillAttributes": "filled",
+					"lineStyle": "hollow"
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 9,
+						"style": "Regular",
+						"fontColor": {
+							"color": "RGBA(31,41,51,255)"
+						}
+					}
+				}
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_3",
+				"type": "rectangle",
+				"elementId": 3
+			},
+			"properties": {
+				"position": {
+					"x": 14,
+					"y": 0,
+					"width": 380,
+					"height": 44,
+					"angle": 0
+				},
+				"center": {
+					"x": 204,
+					"y": 22
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 0,
+					"fillAttributes": "invisible",
+					"lineStyle": "hollow"
+				},
+				"texts": {
+					"text": {
+						"text": "WATCHIO & FEHLER",
+						"id": "5313"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "left",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 13,
+						"style": "Bold",
+						"fontColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					}
+				}
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_4",
+				"type": "rectangle",
+				"elementId": 4
+			},
+			"properties": {
+				"position": {
+					"x": 10,
+					"y": 56,
+					"width": 300,
+					"height": 404,
+					"angle": 0
+				},
+				"center": {
+					"x": 160,
+					"y": 258
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 9,
+						"style": "Regular",
+						"fontColor": {
+							"color": "RGBA(31,41,51,255)"
+						}
+					}
+				}
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_5",
+				"type": "rectangle",
+				"elementId": 5
+			},
+			"properties": {
+				"position": {
+					"x": 20,
+					"y": 60,
+					"width": 280,
+					"height": 18,
+					"angle": 0
+				},
+				"center": {
+					"x": 160,
+					"y": 69
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 0,
+					"fillAttributes": "invisible",
+					"lineStyle": "hollow"
+				},
+				"texts": {
+					"text": {
+						"text": "WATCHIO",
+						"id": "5314"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "left",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 8,
+						"style": "Bold",
+						"fontColor": {
+							"color": "RGBA(97,110,124,255)"
+						}
+					}
+				}
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_6",
+				"type": "rectangle",
+				"elementId": 6
+			},
+			"properties": {
+				"position": {
+					"x": 20,
+					"y": 82,
+					"width": 182,
+					"height": 26,
+					"angle": 0
+				},
+				"center": {
+					"x": 111,
+					"y": 95
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 0,
+					"fillAttributes": "invisible",
+					"lineStyle": "hollow"
+				},
+				"texts": {
+					"text": {
+						"text": "WatchIO-Nummer (0 ... 2500)",
+						"id": "5315"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "left",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 9,
+						"style": "Regular",
+						"fontColor": {
+							"color": "RGBA(97,110,124,255)"
+						}
+					}
+				}
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_7",
+				"type": "rectangle",
+				"elementId": 7
+			},
+			"properties": {
+				"position": {
+					"x": 210,
+					"y": 83,
+					"width": 90,
+					"height": 24,
+					"angle": 0
+				},
+				"center": {
+					"x": 255,
+					"y": 95
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
 					}
 				},
 				"appearance": {
@@ -26,18 +395,25 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"WatchIO Nummer:\n\n%d","id":"1923"}
+					"text": {
+						"text": "%3d",
+						"id": "1445"
+					}
 				},
 				"textProperties": {
-					"horizontalAlignment": "centeredHorizontal",
+					"horizontalAlignment": "right",
 					"verticalAlignment": "centered",
-					"font": {"family":"Arial","size":9,"style":"Regular","fontColor":{"color":"RGBA(0,0,0,255)"}}
+					"font": {
+						"family": "Tahoma",
+						"size": 9,
+						"style": "Bold",
+						"fontColor": {
+							"color": "RGBA(31,41,51,255)"
+						}
+					}
 				},
 				"textVariables": {
 					"text": "VISU_VARS.wgVISUWatchIONr"
-				},
-				"colorVariables": {
-					"toggleColor": "VISU_VARS.bgVISUWatchIOAktiv"
 				}
 			},
 			"inputConfiguration": {
@@ -62,18 +438,39 @@
 			}
 		},
 		{
-			"element": {"name":"GenElemInst_1","type":"rectangle","elementId":1},
+			"element": {
+				"name": "GenElemInst_8",
+				"type": "ellipse",
+				"elementId": 8
+			},
 			"properties": {
-				"position": {"x":10,"y":120,"width":250,"height":40,"angle":0},
-				"center": {"x":135,"y":140},
+				"position": {
+					"x": 22,
+					"y": 128,
+					"width": 16,
+					"height": 16,
+					"angle": 0
+				},
+				"center": {
+					"x": 30,
+					"y": 136
+				},
 				"colors": {
 					"normalColors": {
-						"frameColor": {"color":"RGBA(0,0,0,255)"},
-						"fillColor": {"color":"RGBA(255,255,255,255)"}
+						"frameColor": {
+							"color": "RGBA(31,41,51,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(228,231,235,255)"
+						}
 					},
 					"alarmColors": {
-						"frameColor": {"color":"RGBA(0,0,0,255)"},
-						"fillColor": {"color":"RGBA(255,255,255,255)"}
+						"frameColor": {
+							"color": "RGBA(31,41,51,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(240,180,41,255)"
+						}
 					}
 				},
 				"appearance": {
@@ -81,34 +478,187 @@
 					"fillAttributes": "filled",
 					"lineStyle": "solid"
 				},
-				"texts": {
-					"text": {"text":"Set WatchIO","id":"1927"}
-				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
-					"font": {"family":"Arial","size":9,"style":"Regular","fontColor":{"color":"RGBA(0,0,0,255)"}}
-				}
-			},
-			"inputConfiguration": {
-				"tap": {
-					"variable": "VISU_VARS.bgVISUSetWatchIO"
+					"font": {
+						"family": "Tahoma",
+						"size": 9,
+						"style": "Regular",
+						"fontColor": {
+							"color": "RGBA(31,41,51,255)"
+						}
+					}
+				},
+				"colorVariables": {
+					"toggleColor": "VISU_VARS.bgVISUWatchIOAktiv"
 				}
 			}
 		},
 		{
-			"element": {"name":"GenElemInst_2","type":"rectangle","elementId":2},
+			"element": {
+				"name": "GenElemInst_9",
+				"type": "rectangle",
+				"elementId": 9
+			},
 			"properties": {
-				"position": {"x":270,"y":10,"width":185,"height":35,"angle":0},
-				"center": {"x":363,"y":28},
+				"position": {
+					"x": 46,
+					"y": 122,
+					"width": 200,
+					"height": 28,
+					"angle": 0
+				},
+				"center": {
+					"x": 146,
+					"y": 136
+				},
 				"colors": {
 					"normalColors": {
-						"frameColor": {"color":"RGBA(0,0,0,255)"},
-						"fillColor": {"color":"RGBA(0,0,0,255)"}
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
 					},
 					"alarmColors": {
-						"frameColor": {"color":"RGBA(0,0,0,255)"},
-						"fillColor": {"color":"RGBA(0,0,0,255)"}
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 0,
+					"fillAttributes": "invisible",
+					"lineStyle": "hollow"
+				},
+				"texts": {
+					"text": {
+						"text": "GESETZT",
+						"id": "5316"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "left",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 9,
+						"style": "Bold",
+						"fontColor": {
+							"color": "RGBA(31,41,51,255)"
+						}
+					}
+				},
+				"stateVariables": {
+					"invisible": "NOT VISU_VARS.bgVISUWatchIOAktiv",
+					"inputDeactivated": "NOT VISU_VARS.bgVISUWatchIOAktiv"
+				}
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_10",
+				"type": "rectangle",
+				"elementId": 10
+			},
+			"properties": {
+				"position": {
+					"x": 46,
+					"y": 122,
+					"width": 200,
+					"height": 28,
+					"angle": 0
+				},
+				"center": {
+					"x": 146,
+					"y": 136
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 0,
+					"fillAttributes": "invisible",
+					"lineStyle": "hollow"
+				},
+				"texts": {
+					"text": {
+						"text": "NICHT GESETZT",
+						"id": "5317"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "left",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 9,
+						"style": "Regular",
+						"fontColor": {
+							"color": "RGBA(97,110,124,255)"
+						}
+					}
+				},
+				"stateVariables": {
+					"invisible": "VISU_VARS.bgVISUWatchIOAktiv",
+					"inputDeactivated": "VISU_VARS.bgVISUWatchIOAktiv"
+				}
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_11",
+				"type": "roundedRectangle",
+				"elementId": 11
+			},
+			"properties": {
+				"position": {
+					"x": 20,
+					"y": 166,
+					"width": 135,
+					"height": 34,
+					"angle": 0
+				},
+				"center": {
+					"x": 87,
+					"y": 183
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(31,41,51,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(228,231,235,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(31,41,51,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(46,173,91,255)"
+						}
 					}
 				},
 				"appearance": {
@@ -117,27 +667,4777 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"Fehler auslösen","id":"1931"}
+					"text": {
+						"text": "Setzen",
+						"id": "5318"
+					}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
-					"font": {"family":"Arial","size":8.25,"style":"Regular","fontColor":{"color":"RGBA(255,255,255,255)"}}
+					"font": {
+						"family": "Tahoma",
+						"size": 9,
+						"style": "Bold",
+						"fontColor": {
+							"color": "RGBA(31,41,51,255)"
+						}
+					}
+				},
+				"colorVariables": {
+					"toggleColor": "VISU_VARS.bgVISUWatchIOSetzen"
 				}
 			},
 			"inputConfiguration": {
 				"tap": {
-					"variable": "VISU_VARS.bgVISUFehlerAusloesen"
+					"variable": "VISU_VARS.bgVISUWatchIOSetzen",
+					"tapFalse": false
+				}
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_12",
+				"type": "roundedRectangle",
+				"elementId": 12
+			},
+			"properties": {
+				"position": {
+					"x": 165,
+					"y": 166,
+					"width": 135,
+					"height": 34,
+					"angle": 0
+				},
+				"center": {
+					"x": 232,
+					"y": 183
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(31,41,51,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(228,231,235,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(31,41,51,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(46,173,91,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {
+						"text": "Zurücksetzen",
+						"id": "5319"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 9,
+						"style": "Bold",
+						"fontColor": {
+							"color": "RGBA(31,41,51,255)"
+						}
+					}
+				},
+				"colorVariables": {
+					"toggleColor": "VISU_VARS.bgVISUWatchIOZuruecksetzen"
+				}
+			},
+			"inputConfiguration": {
+				"tap": {
+					"variable": "VISU_VARS.bgVISUWatchIOZuruecksetzen",
+					"tapFalse": false
+				}
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_13",
+				"type": "rectangle",
+				"elementId": 13
+			},
+			"properties": {
+				"position": {
+					"x": 320,
+					"y": 56,
+					"width": 430,
+					"height": 404,
+					"angle": 0
+				},
+				"center": {
+					"x": 535,
+					"y": 258
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 9,
+						"style": "Regular",
+						"fontColor": {
+							"color": "RGBA(31,41,51,255)"
+						}
+					}
+				}
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_14",
+				"type": "rectangle",
+				"elementId": 14
+			},
+			"properties": {
+				"position": {
+					"x": 330,
+					"y": 60,
+					"width": 410,
+					"height": 18,
+					"angle": 0
+				},
+				"center": {
+					"x": 535,
+					"y": 69
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 0,
+					"fillAttributes": "invisible",
+					"lineStyle": "hollow"
+				},
+				"texts": {
+					"text": {
+						"text": "FEHLER AUSLÖSEN (SpsError)",
+						"id": "5320"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "left",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 8,
+						"style": "Bold",
+						"fontColor": {
+							"color": "RGBA(97,110,124,255)"
+						}
+					}
+				}
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_15",
+				"type": "rectangle",
+				"elementId": 15
+			},
+			"properties": {
+				"position": {
+					"x": 330,
+					"y": 82,
+					"width": 150,
+					"height": 26,
+					"angle": 0
+				},
+				"center": {
+					"x": 405,
+					"y": 95
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 0,
+					"fillAttributes": "invisible",
+					"lineStyle": "hollow"
+				},
+				"texts": {
+					"text": {
+						"text": "Fehlergruppe",
+						"id": "5321"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "left",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 9,
+						"style": "Regular",
+						"fontColor": {
+							"color": "RGBA(97,110,124,255)"
+						}
+					}
+				}
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_16",
+				"type": "rectangle",
+				"elementId": 16
+			},
+			"properties": {
+				"position": {
+					"x": 480,
+					"y": 82,
+					"width": 170,
+					"height": 26,
+					"angle": 0
+				},
+				"center": {
+					"x": 565,
+					"y": 95
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 0,
+					"fillAttributes": "invisible",
+					"lineStyle": "hollow"
+				},
+				"texts": {
+					"text": {
+						"text": "%s",
+						"id": "2456"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "right",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 9,
+						"style": "Regular",
+						"fontColor": {
+							"color": "RGBA(97,110,124,255)"
+						}
+					}
+				},
+				"textVariables": {
+					"text": "VISU_VARS.sgVISUFehlerGruppe"
+				}
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_17",
+				"type": "rectangle",
+				"elementId": 17
+			},
+			"properties": {
+				"position": {
+					"x": 650,
+					"y": 83,
+					"width": 90,
+					"height": 24,
+					"angle": 0
+				},
+				"center": {
+					"x": 695,
+					"y": 95
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {
+						"text": "%3d",
+						"id": "1445"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "right",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 9,
+						"style": "Bold",
+						"fontColor": {
+							"color": "RGBA(31,41,51,255)"
+						}
+					}
+				},
+				"textVariables": {
+					"text": "VISU_VARS.wgVISUFehlerGruppe"
+				}
+			},
+			"inputConfiguration": {
+				"inputEvents": [
+					{
+						"event": "onMouseDown",
+						"actions": [
+							{
+								"action": "writeVariable",
+								"params": {
+									"inputType": "Edit",
+									"useTextOutputVariable": true,
+									"passwordField": false,
+									"positionToOpenInputDialog": "useGlobalSetting"
+								}
+							}
+						]
+					}
+				]
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_18",
+				"type": "rectangle",
+				"elementId": 18
+			},
+			"properties": {
+				"position": {
+					"x": 330,
+					"y": 112,
+					"width": 312,
+					"height": 26,
+					"angle": 0
+				},
+				"center": {
+					"x": 486,
+					"y": 125
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 0,
+					"fillAttributes": "invisible",
+					"lineStyle": "hollow"
+				},
+				"texts": {
+					"text": {
+						"text": "Fehlernummer",
+						"id": "5322"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "left",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 9,
+						"style": "Regular",
+						"fontColor": {
+							"color": "RGBA(97,110,124,255)"
+						}
+					}
+				}
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_19",
+				"type": "rectangle",
+				"elementId": 19
+			},
+			"properties": {
+				"position": {
+					"x": 650,
+					"y": 113,
+					"width": 90,
+					"height": 24,
+					"angle": 0
+				},
+				"center": {
+					"x": 695,
+					"y": 125
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {
+						"text": "%3d",
+						"id": "1445"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "right",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 9,
+						"style": "Bold",
+						"fontColor": {
+							"color": "RGBA(31,41,51,255)"
+						}
+					}
+				},
+				"textVariables": {
+					"text": "VISU_VARS.wgVISUFehlerNr"
+				}
+			},
+			"inputConfiguration": {
+				"inputEvents": [
+					{
+						"event": "onMouseDown",
+						"actions": [
+							{
+								"action": "writeVariable",
+								"params": {
+									"inputType": "Edit",
+									"useTextOutputVariable": true,
+									"passwordField": false,
+									"positionToOpenInputDialog": "useGlobalSetting"
+								}
+							}
+						]
+					}
+				]
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_20",
+				"type": "rectangle",
+				"elementId": 20
+			},
+			"properties": {
+				"position": {
+					"x": 330,
+					"y": 142,
+					"width": 312,
+					"height": 26,
+					"angle": 0
+				},
+				"center": {
+					"x": 486,
+					"y": 155
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 0,
+					"fillAttributes": "invisible",
+					"lineStyle": "hollow"
+				},
+				"texts": {
+					"text": {
+						"text": "Stationsnummer",
+						"id": "5323"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "left",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 9,
+						"style": "Regular",
+						"fontColor": {
+							"color": "RGBA(97,110,124,255)"
+						}
+					}
+				}
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_21",
+				"type": "rectangle",
+				"elementId": 21
+			},
+			"properties": {
+				"position": {
+					"x": 650,
+					"y": 143,
+					"width": 90,
+					"height": 24,
+					"angle": 0
+				},
+				"center": {
+					"x": 695,
+					"y": 155
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {
+						"text": "%3d",
+						"id": "1445"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "right",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 9,
+						"style": "Bold",
+						"fontColor": {
+							"color": "RGBA(31,41,51,255)"
+						}
+					}
+				},
+				"textVariables": {
+					"text": "VISU_VARS.wgVISUFehlerStation"
+				}
+			},
+			"inputConfiguration": {
+				"inputEvents": [
+					{
+						"event": "onMouseDown",
+						"actions": [
+							{
+								"action": "writeVariable",
+								"params": {
+									"inputType": "Edit",
+									"useTextOutputVariable": true,
+									"passwordField": false,
+									"positionToOpenInputDialog": "useGlobalSetting"
+								}
+							}
+						]
+					}
+				]
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_22",
+				"type": "rectangle",
+				"elementId": 22
+			},
+			"properties": {
+				"position": {
+					"x": 330,
+					"y": 172,
+					"width": 312,
+					"height": 26,
+					"angle": 0
+				},
+				"center": {
+					"x": 486,
+					"y": 185
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 0,
+					"fillAttributes": "invisible",
+					"lineStyle": "hollow"
+				},
+				"texts": {
+					"text": {
+						"text": "Automatikkreis",
+						"id": "5324"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "left",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 9,
+						"style": "Regular",
+						"fontColor": {
+							"color": "RGBA(97,110,124,255)"
+						}
+					}
+				}
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_23",
+				"type": "rectangle",
+				"elementId": 23
+			},
+			"properties": {
+				"position": {
+					"x": 650,
+					"y": 173,
+					"width": 90,
+					"height": 24,
+					"angle": 0
+				},
+				"center": {
+					"x": 695,
+					"y": 185
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {
+						"text": "%3d",
+						"id": "1445"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "right",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 9,
+						"style": "Bold",
+						"fontColor": {
+							"color": "RGBA(31,41,51,255)"
+						}
+					}
+				},
+				"textVariables": {
+					"text": "VISU_VARS.wgVISUFehlerAK"
+				}
+			},
+			"inputConfiguration": {
+				"inputEvents": [
+					{
+						"event": "onMouseDown",
+						"actions": [
+							{
+								"action": "writeVariable",
+								"params": {
+									"inputType": "Edit",
+									"useTextOutputVariable": true,
+									"passwordField": false,
+									"positionToOpenInputDialog": "useGlobalSetting"
+								}
+							}
+						]
+					}
+				]
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_24",
+				"type": "rectangle",
+				"elementId": 24
+			},
+			"properties": {
+				"position": {
+					"x": 330,
+					"y": 206,
+					"width": 410,
+					"height": 18,
+					"angle": 0
+				},
+				"center": {
+					"x": 535,
+					"y": 215
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 0,
+					"fillAttributes": "invisible",
+					"lineStyle": "hollow"
+				},
+				"texts": {
+					"text": {
+						"text": "Zusatzdaten awgFehlerDaten[0..25]",
+						"id": "5325"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "left",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 8,
+						"style": "Bold",
+						"fontColor": {
+							"color": "RGBA(97,110,124,255)"
+						}
+					}
+				}
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_25",
+				"type": "rectangle",
+				"elementId": 25
+			},
+			"properties": {
+				"position": {
+					"x": 330,
+					"y": 226,
+					"width": 18,
+					"height": 26,
+					"angle": 0
+				},
+				"center": {
+					"x": 339,
+					"y": 239
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 0,
+					"fillAttributes": "invisible",
+					"lineStyle": "hollow"
+				},
+				"texts": {
+					"text": {
+						"text": "0",
+						"id": "773"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "right",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 7,
+						"style": "Regular",
+						"fontColor": {
+							"color": "RGBA(97,110,124,255)"
+						}
+					}
+				}
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_26",
+				"type": "rectangle",
+				"elementId": 26
+			},
+			"properties": {
+				"position": {
+					"x": 350,
+					"y": 227,
+					"width": 37,
+					"height": 24,
+					"angle": 0
+				},
+				"center": {
+					"x": 368,
+					"y": 239
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {
+						"text": "%3d",
+						"id": "1445"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "right",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 9,
+						"style": "Bold",
+						"fontColor": {
+							"color": "RGBA(31,41,51,255)"
+						}
+					}
+				},
+				"textVariables": {
+					"text": "VISU_VARS.awgFehlerDaten[0]"
+				}
+			},
+			"inputConfiguration": {
+				"inputEvents": [
+					{
+						"event": "onMouseDown",
+						"actions": [
+							{
+								"action": "writeVariable",
+								"params": {
+									"inputType": "Edit",
+									"useTextOutputVariable": true,
+									"passwordField": false,
+									"positionToOpenInputDialog": "useGlobalSetting"
+								}
+							}
+						]
+					}
+				]
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_27",
+				"type": "rectangle",
+				"elementId": 27
+			},
+			"properties": {
+				"position": {
+					"x": 389,
+					"y": 226,
+					"width": 18,
+					"height": 26,
+					"angle": 0
+				},
+				"center": {
+					"x": 398,
+					"y": 239
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 0,
+					"fillAttributes": "invisible",
+					"lineStyle": "hollow"
+				},
+				"texts": {
+					"text": {
+						"text": "1",
+						"id": "1981"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "right",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 7,
+						"style": "Regular",
+						"fontColor": {
+							"color": "RGBA(97,110,124,255)"
+						}
+					}
+				}
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_28",
+				"type": "rectangle",
+				"elementId": 28
+			},
+			"properties": {
+				"position": {
+					"x": 409,
+					"y": 227,
+					"width": 37,
+					"height": 24,
+					"angle": 0
+				},
+				"center": {
+					"x": 427,
+					"y": 239
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {
+						"text": "%3d",
+						"id": "1445"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "right",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 9,
+						"style": "Bold",
+						"fontColor": {
+							"color": "RGBA(31,41,51,255)"
+						}
+					}
+				},
+				"textVariables": {
+					"text": "VISU_VARS.awgFehlerDaten[1]"
+				}
+			},
+			"inputConfiguration": {
+				"inputEvents": [
+					{
+						"event": "onMouseDown",
+						"actions": [
+							{
+								"action": "writeVariable",
+								"params": {
+									"inputType": "Edit",
+									"useTextOutputVariable": true,
+									"passwordField": false,
+									"positionToOpenInputDialog": "useGlobalSetting"
+								}
+							}
+						]
+					}
+				]
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_29",
+				"type": "rectangle",
+				"elementId": 29
+			},
+			"properties": {
+				"position": {
+					"x": 448,
+					"y": 226,
+					"width": 18,
+					"height": 26,
+					"angle": 0
+				},
+				"center": {
+					"x": 457,
+					"y": 239
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 0,
+					"fillAttributes": "invisible",
+					"lineStyle": "hollow"
+				},
+				"texts": {
+					"text": {
+						"text": "2",
+						"id": "304"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "right",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 7,
+						"style": "Regular",
+						"fontColor": {
+							"color": "RGBA(97,110,124,255)"
+						}
+					}
+				}
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_30",
+				"type": "rectangle",
+				"elementId": 30
+			},
+			"properties": {
+				"position": {
+					"x": 468,
+					"y": 227,
+					"width": 37,
+					"height": 24,
+					"angle": 0
+				},
+				"center": {
+					"x": 486,
+					"y": 239
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {
+						"text": "%3d",
+						"id": "1445"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "right",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 9,
+						"style": "Bold",
+						"fontColor": {
+							"color": "RGBA(31,41,51,255)"
+						}
+					}
+				},
+				"textVariables": {
+					"text": "VISU_VARS.awgFehlerDaten[2]"
+				}
+			},
+			"inputConfiguration": {
+				"inputEvents": [
+					{
+						"event": "onMouseDown",
+						"actions": [
+							{
+								"action": "writeVariable",
+								"params": {
+									"inputType": "Edit",
+									"useTextOutputVariable": true,
+									"passwordField": false,
+									"positionToOpenInputDialog": "useGlobalSetting"
+								}
+							}
+						]
+					}
+				]
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_31",
+				"type": "rectangle",
+				"elementId": 31
+			},
+			"properties": {
+				"position": {
+					"x": 507,
+					"y": 226,
+					"width": 18,
+					"height": 26,
+					"angle": 0
+				},
+				"center": {
+					"x": 516,
+					"y": 239
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 0,
+					"fillAttributes": "invisible",
+					"lineStyle": "hollow"
+				},
+				"texts": {
+					"text": {
+						"text": "3",
+						"id": "5326"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "right",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 7,
+						"style": "Regular",
+						"fontColor": {
+							"color": "RGBA(97,110,124,255)"
+						}
+					}
+				}
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_32",
+				"type": "rectangle",
+				"elementId": 32
+			},
+			"properties": {
+				"position": {
+					"x": 527,
+					"y": 227,
+					"width": 37,
+					"height": 24,
+					"angle": 0
+				},
+				"center": {
+					"x": 545,
+					"y": 239
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {
+						"text": "%3d",
+						"id": "1445"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "right",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 9,
+						"style": "Bold",
+						"fontColor": {
+							"color": "RGBA(31,41,51,255)"
+						}
+					}
+				},
+				"textVariables": {
+					"text": "VISU_VARS.awgFehlerDaten[3]"
+				}
+			},
+			"inputConfiguration": {
+				"inputEvents": [
+					{
+						"event": "onMouseDown",
+						"actions": [
+							{
+								"action": "writeVariable",
+								"params": {
+									"inputType": "Edit",
+									"useTextOutputVariable": true,
+									"passwordField": false,
+									"positionToOpenInputDialog": "useGlobalSetting"
+								}
+							}
+						]
+					}
+				]
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_33",
+				"type": "rectangle",
+				"elementId": 33
+			},
+			"properties": {
+				"position": {
+					"x": 566,
+					"y": 226,
+					"width": 18,
+					"height": 26,
+					"angle": 0
+				},
+				"center": {
+					"x": 575,
+					"y": 239
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 0,
+					"fillAttributes": "invisible",
+					"lineStyle": "hollow"
+				},
+				"texts": {
+					"text": {
+						"text": "4",
+						"id": "5327"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "right",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 7,
+						"style": "Regular",
+						"fontColor": {
+							"color": "RGBA(97,110,124,255)"
+						}
+					}
+				}
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_34",
+				"type": "rectangle",
+				"elementId": 34
+			},
+			"properties": {
+				"position": {
+					"x": 586,
+					"y": 227,
+					"width": 37,
+					"height": 24,
+					"angle": 0
+				},
+				"center": {
+					"x": 604,
+					"y": 239
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {
+						"text": "%3d",
+						"id": "1445"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "right",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 9,
+						"style": "Bold",
+						"fontColor": {
+							"color": "RGBA(31,41,51,255)"
+						}
+					}
+				},
+				"textVariables": {
+					"text": "VISU_VARS.awgFehlerDaten[4]"
+				}
+			},
+			"inputConfiguration": {
+				"inputEvents": [
+					{
+						"event": "onMouseDown",
+						"actions": [
+							{
+								"action": "writeVariable",
+								"params": {
+									"inputType": "Edit",
+									"useTextOutputVariable": true,
+									"passwordField": false,
+									"positionToOpenInputDialog": "useGlobalSetting"
+								}
+							}
+						]
+					}
+				]
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_35",
+				"type": "rectangle",
+				"elementId": 35
+			},
+			"properties": {
+				"position": {
+					"x": 625,
+					"y": 226,
+					"width": 18,
+					"height": 26,
+					"angle": 0
+				},
+				"center": {
+					"x": 634,
+					"y": 239
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 0,
+					"fillAttributes": "invisible",
+					"lineStyle": "hollow"
+				},
+				"texts": {
+					"text": {
+						"text": "5",
+						"id": "5328"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "right",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 7,
+						"style": "Regular",
+						"fontColor": {
+							"color": "RGBA(97,110,124,255)"
+						}
+					}
+				}
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_36",
+				"type": "rectangle",
+				"elementId": 36
+			},
+			"properties": {
+				"position": {
+					"x": 645,
+					"y": 227,
+					"width": 37,
+					"height": 24,
+					"angle": 0
+				},
+				"center": {
+					"x": 663,
+					"y": 239
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {
+						"text": "%3d",
+						"id": "1445"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "right",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 9,
+						"style": "Bold",
+						"fontColor": {
+							"color": "RGBA(31,41,51,255)"
+						}
+					}
+				},
+				"textVariables": {
+					"text": "VISU_VARS.awgFehlerDaten[5]"
+				}
+			},
+			"inputConfiguration": {
+				"inputEvents": [
+					{
+						"event": "onMouseDown",
+						"actions": [
+							{
+								"action": "writeVariable",
+								"params": {
+									"inputType": "Edit",
+									"useTextOutputVariable": true,
+									"passwordField": false,
+									"positionToOpenInputDialog": "useGlobalSetting"
+								}
+							}
+						]
+					}
+				]
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_37",
+				"type": "rectangle",
+				"elementId": 37
+			},
+			"properties": {
+				"position": {
+					"x": 684,
+					"y": 226,
+					"width": 18,
+					"height": 26,
+					"angle": 0
+				},
+				"center": {
+					"x": 693,
+					"y": 239
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 0,
+					"fillAttributes": "invisible",
+					"lineStyle": "hollow"
+				},
+				"texts": {
+					"text": {
+						"text": "6",
+						"id": "5329"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "right",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 7,
+						"style": "Regular",
+						"fontColor": {
+							"color": "RGBA(97,110,124,255)"
+						}
+					}
+				}
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_38",
+				"type": "rectangle",
+				"elementId": 38
+			},
+			"properties": {
+				"position": {
+					"x": 704,
+					"y": 227,
+					"width": 37,
+					"height": 24,
+					"angle": 0
+				},
+				"center": {
+					"x": 722,
+					"y": 239
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {
+						"text": "%3d",
+						"id": "1445"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "right",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 9,
+						"style": "Bold",
+						"fontColor": {
+							"color": "RGBA(31,41,51,255)"
+						}
+					}
+				},
+				"textVariables": {
+					"text": "VISU_VARS.awgFehlerDaten[6]"
+				}
+			},
+			"inputConfiguration": {
+				"inputEvents": [
+					{
+						"event": "onMouseDown",
+						"actions": [
+							{
+								"action": "writeVariable",
+								"params": {
+									"inputType": "Edit",
+									"useTextOutputVariable": true,
+									"passwordField": false,
+									"positionToOpenInputDialog": "useGlobalSetting"
+								}
+							}
+						]
+					}
+				]
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_39",
+				"type": "rectangle",
+				"elementId": 39
+			},
+			"properties": {
+				"position": {
+					"x": 330,
+					"y": 256,
+					"width": 18,
+					"height": 26,
+					"angle": 0
+				},
+				"center": {
+					"x": 339,
+					"y": 269
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 0,
+					"fillAttributes": "invisible",
+					"lineStyle": "hollow"
+				},
+				"texts": {
+					"text": {
+						"text": "7",
+						"id": "5330"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "right",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 7,
+						"style": "Regular",
+						"fontColor": {
+							"color": "RGBA(97,110,124,255)"
+						}
+					}
+				}
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_40",
+				"type": "rectangle",
+				"elementId": 40
+			},
+			"properties": {
+				"position": {
+					"x": 350,
+					"y": 257,
+					"width": 37,
+					"height": 24,
+					"angle": 0
+				},
+				"center": {
+					"x": 368,
+					"y": 269
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {
+						"text": "%3d",
+						"id": "1445"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "right",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 9,
+						"style": "Bold",
+						"fontColor": {
+							"color": "RGBA(31,41,51,255)"
+						}
+					}
+				},
+				"textVariables": {
+					"text": "VISU_VARS.awgFehlerDaten[7]"
+				}
+			},
+			"inputConfiguration": {
+				"inputEvents": [
+					{
+						"event": "onMouseDown",
+						"actions": [
+							{
+								"action": "writeVariable",
+								"params": {
+									"inputType": "Edit",
+									"useTextOutputVariable": true,
+									"passwordField": false,
+									"positionToOpenInputDialog": "useGlobalSetting"
+								}
+							}
+						]
+					}
+				]
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_41",
+				"type": "rectangle",
+				"elementId": 41
+			},
+			"properties": {
+				"position": {
+					"x": 389,
+					"y": 256,
+					"width": 18,
+					"height": 26,
+					"angle": 0
+				},
+				"center": {
+					"x": 398,
+					"y": 269
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 0,
+					"fillAttributes": "invisible",
+					"lineStyle": "hollow"
+				},
+				"texts": {
+					"text": {
+						"text": "8",
+						"id": "5331"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "right",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 7,
+						"style": "Regular",
+						"fontColor": {
+							"color": "RGBA(97,110,124,255)"
+						}
+					}
+				}
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_42",
+				"type": "rectangle",
+				"elementId": 42
+			},
+			"properties": {
+				"position": {
+					"x": 409,
+					"y": 257,
+					"width": 37,
+					"height": 24,
+					"angle": 0
+				},
+				"center": {
+					"x": 427,
+					"y": 269
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {
+						"text": "%3d",
+						"id": "1445"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "right",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 9,
+						"style": "Bold",
+						"fontColor": {
+							"color": "RGBA(31,41,51,255)"
+						}
+					}
+				},
+				"textVariables": {
+					"text": "VISU_VARS.awgFehlerDaten[8]"
+				}
+			},
+			"inputConfiguration": {
+				"inputEvents": [
+					{
+						"event": "onMouseDown",
+						"actions": [
+							{
+								"action": "writeVariable",
+								"params": {
+									"inputType": "Edit",
+									"useTextOutputVariable": true,
+									"passwordField": false,
+									"positionToOpenInputDialog": "useGlobalSetting"
+								}
+							}
+						]
+					}
+				]
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_43",
+				"type": "rectangle",
+				"elementId": 43
+			},
+			"properties": {
+				"position": {
+					"x": 448,
+					"y": 256,
+					"width": 18,
+					"height": 26,
+					"angle": 0
+				},
+				"center": {
+					"x": 457,
+					"y": 269
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 0,
+					"fillAttributes": "invisible",
+					"lineStyle": "hollow"
+				},
+				"texts": {
+					"text": {
+						"text": "9",
+						"id": "5332"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "right",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 7,
+						"style": "Regular",
+						"fontColor": {
+							"color": "RGBA(97,110,124,255)"
+						}
+					}
+				}
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_44",
+				"type": "rectangle",
+				"elementId": 44
+			},
+			"properties": {
+				"position": {
+					"x": 468,
+					"y": 257,
+					"width": 37,
+					"height": 24,
+					"angle": 0
+				},
+				"center": {
+					"x": 486,
+					"y": 269
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {
+						"text": "%3d",
+						"id": "1445"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "right",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 9,
+						"style": "Bold",
+						"fontColor": {
+							"color": "RGBA(31,41,51,255)"
+						}
+					}
+				},
+				"textVariables": {
+					"text": "VISU_VARS.awgFehlerDaten[9]"
+				}
+			},
+			"inputConfiguration": {
+				"inputEvents": [
+					{
+						"event": "onMouseDown",
+						"actions": [
+							{
+								"action": "writeVariable",
+								"params": {
+									"inputType": "Edit",
+									"useTextOutputVariable": true,
+									"passwordField": false,
+									"positionToOpenInputDialog": "useGlobalSetting"
+								}
+							}
+						]
+					}
+				]
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_45",
+				"type": "rectangle",
+				"elementId": 45
+			},
+			"properties": {
+				"position": {
+					"x": 507,
+					"y": 256,
+					"width": 18,
+					"height": 26,
+					"angle": 0
+				},
+				"center": {
+					"x": 516,
+					"y": 269
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 0,
+					"fillAttributes": "invisible",
+					"lineStyle": "hollow"
+				},
+				"texts": {
+					"text": {
+						"text": "10",
+						"id": "5333"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "right",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 7,
+						"style": "Regular",
+						"fontColor": {
+							"color": "RGBA(97,110,124,255)"
+						}
+					}
+				}
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_46",
+				"type": "rectangle",
+				"elementId": 46
+			},
+			"properties": {
+				"position": {
+					"x": 527,
+					"y": 257,
+					"width": 37,
+					"height": 24,
+					"angle": 0
+				},
+				"center": {
+					"x": 545,
+					"y": 269
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {
+						"text": "%3d",
+						"id": "1445"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "right",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 9,
+						"style": "Bold",
+						"fontColor": {
+							"color": "RGBA(31,41,51,255)"
+						}
+					}
+				},
+				"textVariables": {
+					"text": "VISU_VARS.awgFehlerDaten[10]"
+				}
+			},
+			"inputConfiguration": {
+				"inputEvents": [
+					{
+						"event": "onMouseDown",
+						"actions": [
+							{
+								"action": "writeVariable",
+								"params": {
+									"inputType": "Edit",
+									"useTextOutputVariable": true,
+									"passwordField": false,
+									"positionToOpenInputDialog": "useGlobalSetting"
+								}
+							}
+						]
+					}
+				]
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_47",
+				"type": "rectangle",
+				"elementId": 47
+			},
+			"properties": {
+				"position": {
+					"x": 566,
+					"y": 256,
+					"width": 18,
+					"height": 26,
+					"angle": 0
+				},
+				"center": {
+					"x": 575,
+					"y": 269
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 0,
+					"fillAttributes": "invisible",
+					"lineStyle": "hollow"
+				},
+				"texts": {
+					"text": {
+						"text": "11",
+						"id": "5334"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "right",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 7,
+						"style": "Regular",
+						"fontColor": {
+							"color": "RGBA(97,110,124,255)"
+						}
+					}
+				}
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_48",
+				"type": "rectangle",
+				"elementId": 48
+			},
+			"properties": {
+				"position": {
+					"x": 586,
+					"y": 257,
+					"width": 37,
+					"height": 24,
+					"angle": 0
+				},
+				"center": {
+					"x": 604,
+					"y": 269
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {
+						"text": "%3d",
+						"id": "1445"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "right",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 9,
+						"style": "Bold",
+						"fontColor": {
+							"color": "RGBA(31,41,51,255)"
+						}
+					}
+				},
+				"textVariables": {
+					"text": "VISU_VARS.awgFehlerDaten[11]"
+				}
+			},
+			"inputConfiguration": {
+				"inputEvents": [
+					{
+						"event": "onMouseDown",
+						"actions": [
+							{
+								"action": "writeVariable",
+								"params": {
+									"inputType": "Edit",
+									"useTextOutputVariable": true,
+									"passwordField": false,
+									"positionToOpenInputDialog": "useGlobalSetting"
+								}
+							}
+						]
+					}
+				]
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_49",
+				"type": "rectangle",
+				"elementId": 49
+			},
+			"properties": {
+				"position": {
+					"x": 625,
+					"y": 256,
+					"width": 18,
+					"height": 26,
+					"angle": 0
+				},
+				"center": {
+					"x": 634,
+					"y": 269
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 0,
+					"fillAttributes": "invisible",
+					"lineStyle": "hollow"
+				},
+				"texts": {
+					"text": {
+						"text": "12",
+						"id": "5335"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "right",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 7,
+						"style": "Regular",
+						"fontColor": {
+							"color": "RGBA(97,110,124,255)"
+						}
+					}
+				}
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_50",
+				"type": "rectangle",
+				"elementId": 50
+			},
+			"properties": {
+				"position": {
+					"x": 645,
+					"y": 257,
+					"width": 37,
+					"height": 24,
+					"angle": 0
+				},
+				"center": {
+					"x": 663,
+					"y": 269
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {
+						"text": "%3d",
+						"id": "1445"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "right",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 9,
+						"style": "Bold",
+						"fontColor": {
+							"color": "RGBA(31,41,51,255)"
+						}
+					}
+				},
+				"textVariables": {
+					"text": "VISU_VARS.awgFehlerDaten[12]"
+				}
+			},
+			"inputConfiguration": {
+				"inputEvents": [
+					{
+						"event": "onMouseDown",
+						"actions": [
+							{
+								"action": "writeVariable",
+								"params": {
+									"inputType": "Edit",
+									"useTextOutputVariable": true,
+									"passwordField": false,
+									"positionToOpenInputDialog": "useGlobalSetting"
+								}
+							}
+						]
+					}
+				]
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_51",
+				"type": "rectangle",
+				"elementId": 51
+			},
+			"properties": {
+				"position": {
+					"x": 684,
+					"y": 256,
+					"width": 18,
+					"height": 26,
+					"angle": 0
+				},
+				"center": {
+					"x": 693,
+					"y": 269
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 0,
+					"fillAttributes": "invisible",
+					"lineStyle": "hollow"
+				},
+				"texts": {
+					"text": {
+						"text": "13",
+						"id": "5336"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "right",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 7,
+						"style": "Regular",
+						"fontColor": {
+							"color": "RGBA(97,110,124,255)"
+						}
+					}
+				}
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_52",
+				"type": "rectangle",
+				"elementId": 52
+			},
+			"properties": {
+				"position": {
+					"x": 704,
+					"y": 257,
+					"width": 37,
+					"height": 24,
+					"angle": 0
+				},
+				"center": {
+					"x": 722,
+					"y": 269
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {
+						"text": "%3d",
+						"id": "1445"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "right",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 9,
+						"style": "Bold",
+						"fontColor": {
+							"color": "RGBA(31,41,51,255)"
+						}
+					}
+				},
+				"textVariables": {
+					"text": "VISU_VARS.awgFehlerDaten[13]"
+				}
+			},
+			"inputConfiguration": {
+				"inputEvents": [
+					{
+						"event": "onMouseDown",
+						"actions": [
+							{
+								"action": "writeVariable",
+								"params": {
+									"inputType": "Edit",
+									"useTextOutputVariable": true,
+									"passwordField": false,
+									"positionToOpenInputDialog": "useGlobalSetting"
+								}
+							}
+						]
+					}
+				]
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_53",
+				"type": "rectangle",
+				"elementId": 53
+			},
+			"properties": {
+				"position": {
+					"x": 330,
+					"y": 286,
+					"width": 18,
+					"height": 26,
+					"angle": 0
+				},
+				"center": {
+					"x": 339,
+					"y": 299
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 0,
+					"fillAttributes": "invisible",
+					"lineStyle": "hollow"
+				},
+				"texts": {
+					"text": {
+						"text": "14",
+						"id": "5337"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "right",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 7,
+						"style": "Regular",
+						"fontColor": {
+							"color": "RGBA(97,110,124,255)"
+						}
+					}
+				}
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_54",
+				"type": "rectangle",
+				"elementId": 54
+			},
+			"properties": {
+				"position": {
+					"x": 350,
+					"y": 287,
+					"width": 37,
+					"height": 24,
+					"angle": 0
+				},
+				"center": {
+					"x": 368,
+					"y": 299
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {
+						"text": "%3d",
+						"id": "1445"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "right",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 9,
+						"style": "Bold",
+						"fontColor": {
+							"color": "RGBA(31,41,51,255)"
+						}
+					}
+				},
+				"textVariables": {
+					"text": "VISU_VARS.awgFehlerDaten[14]"
+				}
+			},
+			"inputConfiguration": {
+				"inputEvents": [
+					{
+						"event": "onMouseDown",
+						"actions": [
+							{
+								"action": "writeVariable",
+								"params": {
+									"inputType": "Edit",
+									"useTextOutputVariable": true,
+									"passwordField": false,
+									"positionToOpenInputDialog": "useGlobalSetting"
+								}
+							}
+						]
+					}
+				]
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_55",
+				"type": "rectangle",
+				"elementId": 55
+			},
+			"properties": {
+				"position": {
+					"x": 389,
+					"y": 286,
+					"width": 18,
+					"height": 26,
+					"angle": 0
+				},
+				"center": {
+					"x": 398,
+					"y": 299
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 0,
+					"fillAttributes": "invisible",
+					"lineStyle": "hollow"
+				},
+				"texts": {
+					"text": {
+						"text": "15",
+						"id": "5338"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "right",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 7,
+						"style": "Regular",
+						"fontColor": {
+							"color": "RGBA(97,110,124,255)"
+						}
+					}
+				}
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_56",
+				"type": "rectangle",
+				"elementId": 56
+			},
+			"properties": {
+				"position": {
+					"x": 409,
+					"y": 287,
+					"width": 37,
+					"height": 24,
+					"angle": 0
+				},
+				"center": {
+					"x": 427,
+					"y": 299
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {
+						"text": "%3d",
+						"id": "1445"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "right",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 9,
+						"style": "Bold",
+						"fontColor": {
+							"color": "RGBA(31,41,51,255)"
+						}
+					}
+				},
+				"textVariables": {
+					"text": "VISU_VARS.awgFehlerDaten[15]"
+				}
+			},
+			"inputConfiguration": {
+				"inputEvents": [
+					{
+						"event": "onMouseDown",
+						"actions": [
+							{
+								"action": "writeVariable",
+								"params": {
+									"inputType": "Edit",
+									"useTextOutputVariable": true,
+									"passwordField": false,
+									"positionToOpenInputDialog": "useGlobalSetting"
+								}
+							}
+						]
+					}
+				]
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_57",
+				"type": "rectangle",
+				"elementId": 57
+			},
+			"properties": {
+				"position": {
+					"x": 448,
+					"y": 286,
+					"width": 18,
+					"height": 26,
+					"angle": 0
+				},
+				"center": {
+					"x": 457,
+					"y": 299
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 0,
+					"fillAttributes": "invisible",
+					"lineStyle": "hollow"
+				},
+				"texts": {
+					"text": {
+						"text": "16",
+						"id": "5339"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "right",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 7,
+						"style": "Regular",
+						"fontColor": {
+							"color": "RGBA(97,110,124,255)"
+						}
+					}
+				}
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_58",
+				"type": "rectangle",
+				"elementId": 58
+			},
+			"properties": {
+				"position": {
+					"x": 468,
+					"y": 287,
+					"width": 37,
+					"height": 24,
+					"angle": 0
+				},
+				"center": {
+					"x": 486,
+					"y": 299
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {
+						"text": "%3d",
+						"id": "1445"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "right",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 9,
+						"style": "Bold",
+						"fontColor": {
+							"color": "RGBA(31,41,51,255)"
+						}
+					}
+				},
+				"textVariables": {
+					"text": "VISU_VARS.awgFehlerDaten[16]"
+				}
+			},
+			"inputConfiguration": {
+				"inputEvents": [
+					{
+						"event": "onMouseDown",
+						"actions": [
+							{
+								"action": "writeVariable",
+								"params": {
+									"inputType": "Edit",
+									"useTextOutputVariable": true,
+									"passwordField": false,
+									"positionToOpenInputDialog": "useGlobalSetting"
+								}
+							}
+						]
+					}
+				]
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_59",
+				"type": "rectangle",
+				"elementId": 59
+			},
+			"properties": {
+				"position": {
+					"x": 507,
+					"y": 286,
+					"width": 18,
+					"height": 26,
+					"angle": 0
+				},
+				"center": {
+					"x": 516,
+					"y": 299
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 0,
+					"fillAttributes": "invisible",
+					"lineStyle": "hollow"
+				},
+				"texts": {
+					"text": {
+						"text": "17",
+						"id": "5340"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "right",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 7,
+						"style": "Regular",
+						"fontColor": {
+							"color": "RGBA(97,110,124,255)"
+						}
+					}
+				}
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_60",
+				"type": "rectangle",
+				"elementId": 60
+			},
+			"properties": {
+				"position": {
+					"x": 527,
+					"y": 287,
+					"width": 37,
+					"height": 24,
+					"angle": 0
+				},
+				"center": {
+					"x": 545,
+					"y": 299
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {
+						"text": "%3d",
+						"id": "1445"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "right",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 9,
+						"style": "Bold",
+						"fontColor": {
+							"color": "RGBA(31,41,51,255)"
+						}
+					}
+				},
+				"textVariables": {
+					"text": "VISU_VARS.awgFehlerDaten[17]"
+				}
+			},
+			"inputConfiguration": {
+				"inputEvents": [
+					{
+						"event": "onMouseDown",
+						"actions": [
+							{
+								"action": "writeVariable",
+								"params": {
+									"inputType": "Edit",
+									"useTextOutputVariable": true,
+									"passwordField": false,
+									"positionToOpenInputDialog": "useGlobalSetting"
+								}
+							}
+						]
+					}
+				]
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_61",
+				"type": "rectangle",
+				"elementId": 61
+			},
+			"properties": {
+				"position": {
+					"x": 566,
+					"y": 286,
+					"width": 18,
+					"height": 26,
+					"angle": 0
+				},
+				"center": {
+					"x": 575,
+					"y": 299
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 0,
+					"fillAttributes": "invisible",
+					"lineStyle": "hollow"
+				},
+				"texts": {
+					"text": {
+						"text": "18",
+						"id": "5341"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "right",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 7,
+						"style": "Regular",
+						"fontColor": {
+							"color": "RGBA(97,110,124,255)"
+						}
+					}
+				}
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_62",
+				"type": "rectangle",
+				"elementId": 62
+			},
+			"properties": {
+				"position": {
+					"x": 586,
+					"y": 287,
+					"width": 37,
+					"height": 24,
+					"angle": 0
+				},
+				"center": {
+					"x": 604,
+					"y": 299
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {
+						"text": "%3d",
+						"id": "1445"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "right",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 9,
+						"style": "Bold",
+						"fontColor": {
+							"color": "RGBA(31,41,51,255)"
+						}
+					}
+				},
+				"textVariables": {
+					"text": "VISU_VARS.awgFehlerDaten[18]"
+				}
+			},
+			"inputConfiguration": {
+				"inputEvents": [
+					{
+						"event": "onMouseDown",
+						"actions": [
+							{
+								"action": "writeVariable",
+								"params": {
+									"inputType": "Edit",
+									"useTextOutputVariable": true,
+									"passwordField": false,
+									"positionToOpenInputDialog": "useGlobalSetting"
+								}
+							}
+						]
+					}
+				]
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_63",
+				"type": "rectangle",
+				"elementId": 63
+			},
+			"properties": {
+				"position": {
+					"x": 625,
+					"y": 286,
+					"width": 18,
+					"height": 26,
+					"angle": 0
+				},
+				"center": {
+					"x": 634,
+					"y": 299
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 0,
+					"fillAttributes": "invisible",
+					"lineStyle": "hollow"
+				},
+				"texts": {
+					"text": {
+						"text": "19",
+						"id": "5342"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "right",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 7,
+						"style": "Regular",
+						"fontColor": {
+							"color": "RGBA(97,110,124,255)"
+						}
+					}
+				}
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_64",
+				"type": "rectangle",
+				"elementId": 64
+			},
+			"properties": {
+				"position": {
+					"x": 645,
+					"y": 287,
+					"width": 37,
+					"height": 24,
+					"angle": 0
+				},
+				"center": {
+					"x": 663,
+					"y": 299
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {
+						"text": "%3d",
+						"id": "1445"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "right",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 9,
+						"style": "Bold",
+						"fontColor": {
+							"color": "RGBA(31,41,51,255)"
+						}
+					}
+				},
+				"textVariables": {
+					"text": "VISU_VARS.awgFehlerDaten[19]"
+				}
+			},
+			"inputConfiguration": {
+				"inputEvents": [
+					{
+						"event": "onMouseDown",
+						"actions": [
+							{
+								"action": "writeVariable",
+								"params": {
+									"inputType": "Edit",
+									"useTextOutputVariable": true,
+									"passwordField": false,
+									"positionToOpenInputDialog": "useGlobalSetting"
+								}
+							}
+						]
+					}
+				]
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_65",
+				"type": "rectangle",
+				"elementId": 65
+			},
+			"properties": {
+				"position": {
+					"x": 684,
+					"y": 286,
+					"width": 18,
+					"height": 26,
+					"angle": 0
+				},
+				"center": {
+					"x": 693,
+					"y": 299
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 0,
+					"fillAttributes": "invisible",
+					"lineStyle": "hollow"
+				},
+				"texts": {
+					"text": {
+						"text": "20",
+						"id": "5343"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "right",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 7,
+						"style": "Regular",
+						"fontColor": {
+							"color": "RGBA(97,110,124,255)"
+						}
+					}
+				}
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_66",
+				"type": "rectangle",
+				"elementId": 66
+			},
+			"properties": {
+				"position": {
+					"x": 704,
+					"y": 287,
+					"width": 37,
+					"height": 24,
+					"angle": 0
+				},
+				"center": {
+					"x": 722,
+					"y": 299
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {
+						"text": "%3d",
+						"id": "1445"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "right",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 9,
+						"style": "Bold",
+						"fontColor": {
+							"color": "RGBA(31,41,51,255)"
+						}
+					}
+				},
+				"textVariables": {
+					"text": "VISU_VARS.awgFehlerDaten[20]"
+				}
+			},
+			"inputConfiguration": {
+				"inputEvents": [
+					{
+						"event": "onMouseDown",
+						"actions": [
+							{
+								"action": "writeVariable",
+								"params": {
+									"inputType": "Edit",
+									"useTextOutputVariable": true,
+									"passwordField": false,
+									"positionToOpenInputDialog": "useGlobalSetting"
+								}
+							}
+						]
+					}
+				]
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_67",
+				"type": "rectangle",
+				"elementId": 67
+			},
+			"properties": {
+				"position": {
+					"x": 330,
+					"y": 316,
+					"width": 18,
+					"height": 26,
+					"angle": 0
+				},
+				"center": {
+					"x": 339,
+					"y": 329
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 0,
+					"fillAttributes": "invisible",
+					"lineStyle": "hollow"
+				},
+				"texts": {
+					"text": {
+						"text": "21",
+						"id": "5344"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "right",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 7,
+						"style": "Regular",
+						"fontColor": {
+							"color": "RGBA(97,110,124,255)"
+						}
+					}
+				}
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_68",
+				"type": "rectangle",
+				"elementId": 68
+			},
+			"properties": {
+				"position": {
+					"x": 350,
+					"y": 317,
+					"width": 37,
+					"height": 24,
+					"angle": 0
+				},
+				"center": {
+					"x": 368,
+					"y": 329
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {
+						"text": "%3d",
+						"id": "1445"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "right",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 9,
+						"style": "Bold",
+						"fontColor": {
+							"color": "RGBA(31,41,51,255)"
+						}
+					}
+				},
+				"textVariables": {
+					"text": "VISU_VARS.awgFehlerDaten[21]"
+				}
+			},
+			"inputConfiguration": {
+				"inputEvents": [
+					{
+						"event": "onMouseDown",
+						"actions": [
+							{
+								"action": "writeVariable",
+								"params": {
+									"inputType": "Edit",
+									"useTextOutputVariable": true,
+									"passwordField": false,
+									"positionToOpenInputDialog": "useGlobalSetting"
+								}
+							}
+						]
+					}
+				]
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_69",
+				"type": "rectangle",
+				"elementId": 69
+			},
+			"properties": {
+				"position": {
+					"x": 389,
+					"y": 316,
+					"width": 18,
+					"height": 26,
+					"angle": 0
+				},
+				"center": {
+					"x": 398,
+					"y": 329
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 0,
+					"fillAttributes": "invisible",
+					"lineStyle": "hollow"
+				},
+				"texts": {
+					"text": {
+						"text": "22",
+						"id": "5345"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "right",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 7,
+						"style": "Regular",
+						"fontColor": {
+							"color": "RGBA(97,110,124,255)"
+						}
+					}
+				}
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_70",
+				"type": "rectangle",
+				"elementId": 70
+			},
+			"properties": {
+				"position": {
+					"x": 409,
+					"y": 317,
+					"width": 37,
+					"height": 24,
+					"angle": 0
+				},
+				"center": {
+					"x": 427,
+					"y": 329
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {
+						"text": "%3d",
+						"id": "1445"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "right",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 9,
+						"style": "Bold",
+						"fontColor": {
+							"color": "RGBA(31,41,51,255)"
+						}
+					}
+				},
+				"textVariables": {
+					"text": "VISU_VARS.awgFehlerDaten[22]"
+				}
+			},
+			"inputConfiguration": {
+				"inputEvents": [
+					{
+						"event": "onMouseDown",
+						"actions": [
+							{
+								"action": "writeVariable",
+								"params": {
+									"inputType": "Edit",
+									"useTextOutputVariable": true,
+									"passwordField": false,
+									"positionToOpenInputDialog": "useGlobalSetting"
+								}
+							}
+						]
+					}
+				]
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_71",
+				"type": "rectangle",
+				"elementId": 71
+			},
+			"properties": {
+				"position": {
+					"x": 448,
+					"y": 316,
+					"width": 18,
+					"height": 26,
+					"angle": 0
+				},
+				"center": {
+					"x": 457,
+					"y": 329
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 0,
+					"fillAttributes": "invisible",
+					"lineStyle": "hollow"
+				},
+				"texts": {
+					"text": {
+						"text": "23",
+						"id": "5346"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "right",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 7,
+						"style": "Regular",
+						"fontColor": {
+							"color": "RGBA(97,110,124,255)"
+						}
+					}
+				}
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_72",
+				"type": "rectangle",
+				"elementId": 72
+			},
+			"properties": {
+				"position": {
+					"x": 468,
+					"y": 317,
+					"width": 37,
+					"height": 24,
+					"angle": 0
+				},
+				"center": {
+					"x": 486,
+					"y": 329
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {
+						"text": "%3d",
+						"id": "1445"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "right",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 9,
+						"style": "Bold",
+						"fontColor": {
+							"color": "RGBA(31,41,51,255)"
+						}
+					}
+				},
+				"textVariables": {
+					"text": "VISU_VARS.awgFehlerDaten[23]"
+				}
+			},
+			"inputConfiguration": {
+				"inputEvents": [
+					{
+						"event": "onMouseDown",
+						"actions": [
+							{
+								"action": "writeVariable",
+								"params": {
+									"inputType": "Edit",
+									"useTextOutputVariable": true,
+									"passwordField": false,
+									"positionToOpenInputDialog": "useGlobalSetting"
+								}
+							}
+						]
+					}
+				]
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_73",
+				"type": "rectangle",
+				"elementId": 73
+			},
+			"properties": {
+				"position": {
+					"x": 507,
+					"y": 316,
+					"width": 18,
+					"height": 26,
+					"angle": 0
+				},
+				"center": {
+					"x": 516,
+					"y": 329
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 0,
+					"fillAttributes": "invisible",
+					"lineStyle": "hollow"
+				},
+				"texts": {
+					"text": {
+						"text": "24",
+						"id": "5347"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "right",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 7,
+						"style": "Regular",
+						"fontColor": {
+							"color": "RGBA(97,110,124,255)"
+						}
+					}
+				}
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_74",
+				"type": "rectangle",
+				"elementId": 74
+			},
+			"properties": {
+				"position": {
+					"x": 527,
+					"y": 317,
+					"width": 37,
+					"height": 24,
+					"angle": 0
+				},
+				"center": {
+					"x": 545,
+					"y": 329
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {
+						"text": "%3d",
+						"id": "1445"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "right",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 9,
+						"style": "Bold",
+						"fontColor": {
+							"color": "RGBA(31,41,51,255)"
+						}
+					}
+				},
+				"textVariables": {
+					"text": "VISU_VARS.awgFehlerDaten[24]"
+				}
+			},
+			"inputConfiguration": {
+				"inputEvents": [
+					{
+						"event": "onMouseDown",
+						"actions": [
+							{
+								"action": "writeVariable",
+								"params": {
+									"inputType": "Edit",
+									"useTextOutputVariable": true,
+									"passwordField": false,
+									"positionToOpenInputDialog": "useGlobalSetting"
+								}
+							}
+						]
+					}
+				]
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_75",
+				"type": "rectangle",
+				"elementId": 75
+			},
+			"properties": {
+				"position": {
+					"x": 566,
+					"y": 316,
+					"width": 18,
+					"height": 26,
+					"angle": 0
+				},
+				"center": {
+					"x": 575,
+					"y": 329
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 0,
+					"fillAttributes": "invisible",
+					"lineStyle": "hollow"
+				},
+				"texts": {
+					"text": {
+						"text": "25",
+						"id": "5348"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "right",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 7,
+						"style": "Regular",
+						"fontColor": {
+							"color": "RGBA(97,110,124,255)"
+						}
+					}
+				}
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_76",
+				"type": "rectangle",
+				"elementId": 76
+			},
+			"properties": {
+				"position": {
+					"x": 586,
+					"y": 317,
+					"width": 37,
+					"height": 24,
+					"angle": 0
+				},
+				"center": {
+					"x": 604,
+					"y": 329
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {
+						"text": "%3d",
+						"id": "1445"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "right",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 9,
+						"style": "Bold",
+						"fontColor": {
+							"color": "RGBA(31,41,51,255)"
+						}
+					}
+				},
+				"textVariables": {
+					"text": "VISU_VARS.awgFehlerDaten[25]"
+				}
+			},
+			"inputConfiguration": {
+				"inputEvents": [
+					{
+						"event": "onMouseDown",
+						"actions": [
+							{
+								"action": "writeVariable",
+								"params": {
+									"inputType": "Edit",
+									"useTextOutputVariable": true,
+									"passwordField": false,
+									"positionToOpenInputDialog": "useGlobalSetting"
+								}
+							}
+						]
+					}
+				]
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_77",
+				"type": "roundedRectangle",
+				"elementId": 77
+			},
+			"properties": {
+				"position": {
+					"x": 330,
+					"y": 352,
+					"width": 410,
+					"height": 34,
+					"angle": 0
+				},
+				"center": {
+					"x": 535,
+					"y": 369
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(31,41,51,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(214,69,69,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(31,41,51,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(46,173,91,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {
+						"text": "Fehler senden",
+						"id": "5349"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 9,
+						"style": "Bold",
+						"fontColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					}
+				},
+				"colorVariables": {
+					"toggleColor": "VISU_VARS.bgVISUFehlerAusloesen"
+				}
+			},
+			"inputConfiguration": {
+				"tap": {
+					"variable": "VISU_VARS.bgVISUFehlerAusloesen",
+					"tapFalse": false
+				}
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_78",
+				"type": "rectangle",
+				"elementId": 78
+			},
+			"properties": {
+				"position": {
+					"x": 330,
+					"y": 392,
+					"width": 410,
+					"height": 18,
+					"angle": 0
+				},
+				"center": {
+					"x": 535,
+					"y": 401
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(154,165,177,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(255,255,255,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 0,
+					"fillAttributes": "invisible",
+					"lineStyle": "hollow"
+				},
+				"texts": {
+					"text": {
+						"text": "%s",
+						"id": "2456"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "left",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Tahoma",
+						"size": 8,
+						"style": "Regular",
+						"fontColor": {
+							"color": "RGBA(97,110,124,255)"
+						}
+					}
+				},
+				"textVariables": {
+					"text": "VISU_VARS.sgVISUFehlerLetzter"
 				}
 			}
 		}
 	],
+	"frameInterfaceConfiguration": [],
 	"visuSizeManager": {
 		"sizes": [
 			{
 				"version": 2,
-				"width": 456,
-				"height": 161
+				"width": 760,
+				"height": 470
 			}
 		]
 	}

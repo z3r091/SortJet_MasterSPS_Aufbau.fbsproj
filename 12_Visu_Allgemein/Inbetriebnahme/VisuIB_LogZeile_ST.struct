@@ -1,0 +1,12 @@
+(* METADATA
+{
+	"v3Meta": {
+		"objectGuid": "e9851960-3164-4bd2-bb86-4cdbee76dcab"
+	}
+}
+*)
+TYPE VisuIB_LogZeile_ST :
+STRUCT
+  astSpalte : ARRAY[0..7] OF VisuIB_Zelle_ST; // Schrittkette 0..7 (Schrittketten_Logger)
+END_STRUCT
+END_TYPE

@@ -12,37 +12,11 @@ IF rtlChangeWatchIOStatus.Q THEN
   WatchIo( NOT bgVISUWatchIOAktiv, wgVISUWatchIONr );
 END_IF
 
-// Wandauswahl aus der Visu (Anlagen_Funktionen: bgStation1W1/W2, bgStation2W1/W2)
-FOR wlIndex := cWAND_1 TO cANZAHL_WAENDE DO
-  aStation1Wand[wlIndex] := SEL( wlIndex = cWAND_1, bgStation1W2, bgStation1W1 );
-  aStation2Wand[wlIndex] := SEL( wlIndex = cWAND_1, bgStation2W2, bgStation2W1 );
-END_FOR
+// Visu Anlagen_Funktionen: zwei Stationen gleichzeitig fahren (X je Wand und Y)
+VisuAnlagenFunktionen();
 
-// Station 1
-FOR wlIndex := cWAND_1 TO cANZAHL_WAENDE DO
-  IF aStation1Wand[wlIndex] THEN
-    bgVISUGlastransportVor[iGewaehlteStation1, wlIndex]     := bgVisu2StationenVor;
-    bgVISUGlastransportZurueck[iGewaehlteStation1, wlIndex] := bgVisu2StationenZurueck;
-  END_IF
-END_FOR
-
-// Station 2 – je nach Drehrichtung
-FOR wlIndex := cWAND_1 TO cANZAHL_WAENDE DO
-  IF aStation2Wand[wlIndex] THEN
-
-    IF NOT bgVisu2StationenDrehrichtungWechsel THEN
-      // normale Richtung
-      bgVISUGlastransportVor[iGewaehlteStation2, wlIndex]     := bgVisu2StationenVor;
-      bgVISUGlastransportZurueck[iGewaehlteStation2, wlIndex] := bgVisu2StationenZurueck;
-
-    ELSE
-      // Richtung vertauscht
-      bgVISUGlastransportVor[iGewaehlteStation2, wlIndex]     := bgVisu2StationenZurueck;
-      bgVISUGlastransportZurueck[iGewaehlteStation2, wlIndex] := bgVisu2StationenVor;
-    END_IF
-
-  END_IF
-END_FOR
+// Inbetriebnahme-Visus: Status, Auftraege, Schrittketten-Logger, Scheiben-Quittierung, WatchIO / Fehler
+VisuInbetriebnahme_PRG();
 
 IF bgBerechnen THEN
   biDurchmesserSoll := ((biDurchmesserIst/biWegSoll )*biWegIst);

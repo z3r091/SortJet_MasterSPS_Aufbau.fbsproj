@@ -1,0 +1,16 @@
+(* METADATA
+{
+	"v3Meta": {
+		"objectGuid": "5baa8422-33b3-4fef-afdf-2764a2b80ab7"
+	}
+}
+*)
+TYPE VisuSafety_SK_ST :
+STRUCT
+  bAusblenden   : BOOL := TRUE;              // SK nicht vorhanden (> cLETZTER_SICHERHEITSKREIS)
+  sName         : STRING(10);
+  sText         : STRING(20);
+  dwFarbe       : DWORD := 16#FF9AA5B1;      // Lampe
+  dwKachelFarbe : DWORD := 16#FFFFFFFF;      // Hintergrund Kachel
+END_STRUCT
+END_TYPE

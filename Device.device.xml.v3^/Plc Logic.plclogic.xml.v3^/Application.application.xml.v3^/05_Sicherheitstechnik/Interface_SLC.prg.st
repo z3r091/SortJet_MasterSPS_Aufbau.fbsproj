@@ -45,6 +45,13 @@ VAR
   rtlResetOA                                     : R_TRIG;
   rtlSKQuittiert                                 : ARRAY[cERSTER_SICHERHEITSKREIS..cLETZTER_SICHERHEITSKREIS] OF R_TRIG;;
 
+  // VISU (Aktion Visu)
+  blVisuBlink                                    : BOOL;
+  blVisuOK                                       : BOOL;
+  wVisuIndex                                     : WORD;
+  sVisuStoerung                                  : STRING(160);
+  sVisuOffen                                     : STRING(80);
+
 END_VAR
 
 
@@ -57,4 +64,5 @@ SK_Hilfsvariablen();
 Meldungen();
 ToSLC();
 ToPLC();
+Visu();
 END_PROGRAM

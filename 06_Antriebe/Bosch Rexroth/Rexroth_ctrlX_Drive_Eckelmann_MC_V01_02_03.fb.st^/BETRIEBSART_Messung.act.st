@@ -6,6 +6,21 @@
 }
 *)
 ACTION BETRIEBSART_Messung
+// Sensorik belegt:
+//   - Auswertung in STEP_325 und STEP_350, damit keine Flanke beim Anfahren oder bei einer Parameteraenderung verloren geht
+IF ( asteplSchritt[SCHEIBENMESSUNG] = STEP_325_E )
+   OR ( asteplSchritt[SCHEIBENMESSUNG] = STEP_350_E )
+THEN
+  IF bFalling[eSensorAuswahl_Messung_1] THEN // TODO Mehr konfigurierbar machen
+    blMesstaster1Gefunden := TRUE;
+    lrlMessenPositionSensor1 := l_mc_ReadActualPosition.Position;
+  END_IF
+  IF bRising[eSensorAuswahl_Messung_2] THEN // TODO Mehr konfigurierbar machen
+    blMesstaster2Gefunden := TRUE;
+    lrlMessenPositionSensor2 := l_mc_ReadActualPosition.Position;
+  END_IF
+END_IF
+
 // Gemeinsame Auswahl; vorhandener Parameter-Re-Entry uebernimmt den Jerk.
 rlRuckzeit := RuckFuerBewegung(bStart := asteplSchritt[SCHEIBENMESSUNG] = STEP_325_E,
                                 bMitZiel := FALSE, lrZiel := 0);
@@ -98,28 +113,28 @@ CASE asteplSchritt[SCHEIBENMESSUNG] OF
         Axis := ppAntriebsInformationen.wAchsID,
       );
 
-    // Sensorik belegt
-    IF bFalling[eSensorAuswahl_Messung_1] THEN
-      blMesstaster1Gefunden := TRUE;
-      lrlMessenPositionSensor1 := l_mc_ReadActualPosition.Position;
-    END_IF
-    IF bRising[eSensorAuswahl_Messung_2] THEN
-      blMesstaster2Gefunden := TRUE;
-      lrlMessenPositionSensor2 := l_mc_ReadActualPosition.Position;
-    END_IF
-
     // Messung vollständig abgeschlossen
     IF blMesstaster1Gefunden AND blMesstaster2Gefunden THEN
       IF NOT bpDrehrichtungsumkehrMessung THEN
-        lrlMessErgebnis := (lrlMessenPositionSensor1 - lrlMessenPositionSensor2);
-        rpMessErgebnis := TO_REAL(lrlMessErgebnis);
+        lrlMessErgebnis := lrlMessenPositionSensor1 - lrlMessenPositionSensor2;
       ELSE
-        lrlMessErgebnis := (lrlMessenPositionSensor2 - lrlMessenPositionSensor1);
-        rpMessErgebnis := TO_REAL(lrlMessErgebnis);
+        lrlMessErgebnis := lrlMessenPositionSensor2 - lrlMessenPositionSensor1;
       END_IF
+      rpMessErgebnis := TO_REAL(lrlMessErgebnis);
       bpMessungOk := TRUE;
       blStopOhneReset := TRUE;
-      asteplSchritt[SCHEIBENMESSUNG] := STEP_1000_E;
+      asteplSchritt[SCHEIBENMESSUNG] := STEP_1000_E; // todo blStopOhneReset geht nicht ? - Step_500_E, hier würden wir warten bis wir anhalten, dabei aber bis zum manuellen Stoppen oder Überlauf weiterfahren
+
+    // Absicherung:
+    //   - Einlaufsensor ist frei, ohne dass Messtaster 1 erkannt wurde => Messung kann nicht mehr abgeschlossen werden
+    //   - Ohne Abbruch wuerde der Antrieb endlos weiterfahren
+    ELSIF ( NOT bpDrehrichtungsumkehrMessung
+            AND NOT blMesstaster1Gefunden
+            AND NOT blSensoren[eSensorAuswahl_Messung_1] )
+    THEN
+      blInternerFehler := TRUE;
+      Antriebsfehler.wlBausteinFehlerNr := cSensorZustandFehlerhaftBeiMessung;
+      asteplSchritt[SCHEIBENMESSUNG] := STEP_900_E;
     END_IF
 
     // Fehler auswertung

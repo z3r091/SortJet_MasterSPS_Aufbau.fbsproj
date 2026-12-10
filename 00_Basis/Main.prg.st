@@ -12,8 +12,6 @@ VAR
   blErsterZyklus : BOOL := TRUE;
   blZweiterZyklus : BOOL := FALSE;
 
-  aStation1Wand : ARRAY[cWAND_1..cANZAHL_WAENDE] OF BOOL;
-  aStation2Wand : ARRAY[cWAND_1..cANZAHL_WAENDE] OF BOOL;
 
   // BLINK
   Flasher02                  : BLINK;

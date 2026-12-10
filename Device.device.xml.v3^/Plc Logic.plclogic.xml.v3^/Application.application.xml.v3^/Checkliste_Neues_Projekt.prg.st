@@ -58,7 +58,7 @@ POU-Seite. Die POU-Seite wird fuer ein neues Projekt nicht angefasst.
      Anlagenuebersicht sowie Handbetrieb und Handbetrieb_Speicher (Stationen, Anordnung, Wege,
      Handfunktionen und Seiten je Station nach Layout); Anlagen_Funktionen, Status, WatchIO,
      Inbetriebnahme und Sicherheitstechnik auf vorhandene Stationen, Tueren und Kreise pruefen
-   - 12_Visu_Uebersicht: VisuUebersicht_PRG (Stationen, Achsen, Lampen, Sensoren je Station),
+   - 12_Visu_Allgemein: VisuUebersicht_PRG (Stationen, Achsen, Lampen, Sensoren je Station),
      VISU_UEBERSICHT, VISU_HAND, VisuHand_PRG; Titel in sTitel, sL_Titel, sL_Titel2
    - MMI-Textdateien (ControlSystem und ErrorDialog): Stationsnummern (NummerExtern) und Meldungsnummern
      (wMeldungsNummer + Offset) an die Maschine anpassen

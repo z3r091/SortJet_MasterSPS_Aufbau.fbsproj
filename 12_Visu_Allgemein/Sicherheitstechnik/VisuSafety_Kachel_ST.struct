@@ -1,0 +1,15 @@
+(* METADATA
+{
+	"v3Meta": {
+		"objectGuid": "6c4db989-46fc-43c2-b49c-b71b1fcf51ad"
+	}
+}
+*)
+TYPE VisuSafety_Kachel_ST :
+STRUCT
+  sText         : STRING(20);                // Zustand im Klartext
+  sButton       : STRING(30);                // Beschriftung Button
+  dwFarbe       : DWORD := 16#FF9AA5B1;      // Lampe / Farbstreifen (ARGB)
+  dwButtonFarbe : DWORD := 16#FFE4E7EB;      // Button, blinkt rot wenn Quittierung erforderlich
+END_STRUCT
+END_TYPE

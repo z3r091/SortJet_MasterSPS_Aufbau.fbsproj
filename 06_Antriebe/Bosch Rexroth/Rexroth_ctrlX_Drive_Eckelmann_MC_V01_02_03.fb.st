@@ -5,7 +5,7 @@
 	}
 }
 *)
-FUNCTION_BLOCK Rexroth_ctrlX_Drive_Eckelmann_MC_V01_02_02
+FUNCTION_BLOCK Rexroth_ctrlX_Drive_Eckelmann_MC_V01_02_03
 
 VAR_INPUT
   // BOOL
@@ -219,7 +219,7 @@ VAR
   wlSchrittkette                      : AntriebsBetriebsart_EN;
   eAchsStatus                         : eAchsStatus_EN;
   wlSimVorherigeBetriebsart           : AntriebsBetriebsart_EN;
-  wlFlankenerkennung                  : WORD;
+  elFlankenerkennung                  : eSensoren;
   udiEncoderProperties                : UDINT;
 
   // TIMER
