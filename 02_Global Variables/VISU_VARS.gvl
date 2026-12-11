@@ -160,7 +160,6 @@ VAR_GLOBAL
   // STATUS: FAECHERWAGEN (alle Varianten; die Visu liest den Status hier statt aus den IOs der Station)
   astgFaecherwagenstatusVisu                 : ARRAY[cERSTE_FAECHERWAGENSTATIONS_NR..cLETZTE_FAECHERWAGENSTATIONS_NR] OF Faecherwagenstatus_Visu_ST;
 
-  bgVISUSetWatchIO                           : BOOL;
   wgVISUWatchIONr                            : WORD;
   bgVISUWatchIOAktiv                         : BOOL;
 
@@ -190,29 +189,17 @@ VAR_GLOBAL
   bgStation2Y                         : BOOL := FALSE;  // Anlagen_Funktionen: Glastransport Y der Station 2 mitfahren
   bgVisuStation1OhneY                 : BOOL := TRUE;   // Station 1 hat keinen Glastransport Y (Y-Button ausblenden)
   bgVisuStation2OhneY                 : BOOL := TRUE;   // Station 2 hat keinen Glastransport Y (Y-Button ausblenden)
-  sgVisuLblY                          : STRING(20) := 'Y-Riemen';
   // Anlagen_Funktionen: Sensoren der gewaehlten Stationen [Seite 1..2, Wand 1..2] (Farbe ARGB, berechnet in VisuAnlagenFunktionen)
   adwgVisuAFSensorEinlauf             : ARRAY[1..2, 1..2] OF DWORD := [4(16#FFCBD2D9)];
   adwgVisuAFSensorAuslauf             : ARRAY[1..2, 1..2] OF DWORD := [4(16#FFCBD2D9)];
   // Anlagen_Funktionen: Beschriftungen
-  sgVisuAFTitel                       : STRING(60) := 'ZWEI STATIONEN GLEICHZEITIG FAHREN';
-  sgVisuAFFahren                      : STRING(30) := 'FAHREN (solange gedrückt)';
-  sgVisuAFStation1                    : STRING(20) := 'STATION 1';
-  sgVisuAFStation2                    : STRING(20) := 'STATION 2';
-  sgVisuAFSensorenW1                  : STRING(30) := 'Sensoren Wand 1';
-  sgVisuAFSensorenW2                  : STRING(30) := 'Sensoren Wand 2';
-  sgVisuAFEinlauf                     : STRING(20) := 'Einlauf';
-  sgVisuAFAuslauf                     : STRING(20) := 'Auslauf';
-
-  // Antriebsraddurchmesser berechenen
-
-  biDurchmesserIst                    : REAL := 0;
-  biDurchmesserSoll                   : REAL := 0;
-  biWegIst                            : REAL := 0;
-  biWegSoll                           : REAL := 0;
-  bgBerechnen                         : BOOL;
 
   abgStationsstatusVisu               : ARRAY[101..cLETZTE_STATION] OF Stationsstatus_Visu_ST;
+
+// Visu-Aufbereitung ein/aus (s. SlowTask): im Normalbetrieb ist niemand eingeloggt => keine Rechenzeit fuer Visus
+  bgVisuAktiv                         : BOOL; // Ergebnis: Client erkannt ODER Schalter
+  bgVisuClientVerbunden               : BOOL; // automatisch: mind. ein Visu-Client aktiv (integrierte Visu in CODESYS)
+  bgVisuSchalter                      : BOOL; // Schalter 'Visu-Daten aktiv' in den Visus, schaltet nach 60 min automatisch ab
 
 // Antriebe verfahren
   bgVisuAntriebeVerfahrenAktiv        : BOOL;

@@ -121,15 +121,12 @@
 					"lineStyle": "hollow"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Antriebe verfahren","id":"5534"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "left",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":15,"style":"Bold","fontColor":{"color":"RGBA(255,255,255,255)"}}
-				},
-				"textVariables": {
-					"text": "AntriebeVerfahren.sL_Titel"
 				}
 			}
 		},
@@ -154,15 +151,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Bedienung aktiv","id":"5533"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(28,79,153,255)"}}
-				},
-				"textVariables": {
-					"text": "AntriebeVerfahren.sL_Aktiv"
 				},
 				"stateVariables": {
 					"invisible": "((FALSE) OR VISU_VARS.bgVisuAntriebeVerfahrenAktiv) OR FALSE"
@@ -195,15 +189,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Bedienung aktiv","id":"5533"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(255,255,255,255)"}}
-				},
-				"textVariables": {
-					"text": "AntriebeVerfahren.sL_Aktiv"
 				},
 				"stateVariables": {
 					"invisible": "((FALSE) OR NOT VISU_VARS.bgVisuAntriebeVerfahrenAktiv) OR FALSE"
@@ -236,15 +227,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Bedienung aktiv","id":"5533"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(176,184,193,255)"}}
-				},
-				"textVariables": {
-					"text": "AntriebeVerfahren.sL_Aktiv"
 				},
 				"stateVariables": {
 					"invisible": "(NOT (FALSE)) OR FALSE"
@@ -272,15 +260,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"<","id":"5532"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(47,128,237,255)"}}
-				},
-				"textVariables": {
-					"text": "AntriebeVerfahren.sL_Zurueck"
 				},
 				"colorVariables": {
 					"toggleColor": "AntriebeVerfahren.bpAchseZurueck"
@@ -316,15 +301,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"<","id":"5532"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(176,184,193,255)"}}
-				},
-				"textVariables": {
-					"text": "AntriebeVerfahren.sL_Zurueck"
 				},
 				"stateVariables": {
 					"invisible": "(NOT (FALSE)) OR FALSE"
@@ -405,15 +387,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":">","id":"5531"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(47,128,237,255)"}}
-				},
-				"textVariables": {
-					"text": "AntriebeVerfahren.sL_Vor"
 				},
 				"colorVariables": {
 					"toggleColor": "AntriebeVerfahren.bpAchseVor"
@@ -449,15 +428,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":">","id":"5531"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(176,184,193,255)"}}
-				},
-				"textVariables": {
-					"text": "AntriebeVerfahren.sL_Vor"
 				},
 				"stateVariables": {
 					"invisible": "(NOT (FALSE)) OR FALSE"
@@ -485,15 +461,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Liste","id":"5530"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(47,128,237,255)"}}
-				},
-				"textVariables": {
-					"text": "AntriebeVerfahren.sL_Liste"
 				},
 				"colorVariables": {
 					"toggleColor": "AntriebeVerfahren.bpAuswahlOeffnen"
@@ -529,15 +502,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Liste","id":"5530"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(176,184,193,255)"}}
-				},
-				"textVariables": {
-					"text": "AntriebeVerfahren.sL_Liste"
 				},
 				"stateVariables": {
 					"invisible": "(NOT (FALSE)) OR FALSE"
@@ -674,15 +644,12 @@
 					"lineStyle": "hollow"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Status","id":"48"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "left",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":9.75,"style":"Bold","fontColor":{"color":"RGBA(31,41,51,255)"}}
-				},
-				"textVariables": {
-					"text": "AntriebeVerfahren.sL_Status"
 				}
 			}
 		},
@@ -707,15 +674,12 @@
 					"lineStyle": "hollow"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Achszustand","id":"5529"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "left",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":8.25,"style":"Bold","fontColor":{"color":"RGBA(31,41,51,255)"}}
-				},
-				"textVariables": {
-					"text": "AntriebeVerfahren.asLbl[1]"
 				},
 				"stateVariables": {
 					"invisible": "FALSE"
@@ -784,15 +748,12 @@
 					"lineStyle": "hollow"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Betriebsart aktiv","id":"5528"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "left",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":8.25,"style":"Bold","fontColor":{"color":"RGBA(31,41,51,255)"}}
-				},
-				"textVariables": {
-					"text": "AntriebeVerfahren.asLbl[2]"
 				},
 				"stateVariables": {
 					"invisible": "FALSE"
@@ -861,15 +822,12 @@
 					"lineStyle": "hollow"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Angefordert","id":"5527"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "left",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":8.25,"style":"Bold","fontColor":{"color":"RGBA(31,41,51,255)"}}
-				},
-				"textVariables": {
-					"text": "AntriebeVerfahren.asLbl[3]"
 				},
 				"stateVariables": {
 					"invisible": "FALSE"
@@ -938,15 +896,12 @@
 					"lineStyle": "hollow"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Freigabe","id":"1272"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "left",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":8.25,"style":"Bold","fontColor":{"color":"RGBA(31,41,51,255)"}}
-				},
-				"textVariables": {
-					"text": "AntriebeVerfahren.asLbl[4]"
 				},
 				"stateVariables": {
 					"invisible": "FALSE"
@@ -1015,15 +970,12 @@
 					"lineStyle": "hollow"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Regler bereit","id":"5526"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "left",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":8.25,"style":"Bold","fontColor":{"color":"RGBA(31,41,51,255)"}}
-				},
-				"textVariables": {
-					"text": "AntriebeVerfahren.asLbl[5]"
 				},
 				"stateVariables": {
 					"invisible": "FALSE"
@@ -1092,15 +1044,12 @@
 					"lineStyle": "hollow"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Referenz","id":"591"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "left",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":8.25,"style":"Bold","fontColor":{"color":"RGBA(31,41,51,255)"}}
-				},
-				"textVariables": {
-					"text": "AntriebeVerfahren.asLbl[6]"
 				},
 				"stateVariables": {
 					"invisible": "FALSE"
@@ -1169,15 +1118,12 @@
 					"lineStyle": "hollow"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Fehler","id":"42"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "left",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":8.25,"style":"Bold","fontColor":{"color":"RGBA(31,41,51,255)"}}
-				},
-				"textVariables": {
-					"text": "AntriebeVerfahren.asLbl[7]"
 				},
 				"stateVariables": {
 					"invisible": "FALSE"
@@ -1246,15 +1192,12 @@
 					"lineStyle": "hollow"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Bewegung","id":"5525"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "left",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":8.25,"style":"Bold","fontColor":{"color":"RGBA(31,41,51,255)"}}
-				},
-				"textVariables": {
-					"text": "AntriebeVerfahren.asLbl[8]"
 				},
 				"stateVariables": {
 					"invisible": "FALSE"
@@ -1323,15 +1266,12 @@
 					"lineStyle": "hollow"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Ist-Position","id":"5524"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "left",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":8.25,"style":"Bold","fontColor":{"color":"RGBA(31,41,51,255)"}}
-				},
-				"textVariables": {
-					"text": "AntriebeVerfahren.asLbl[9]"
 				},
 				"stateVariables": {
 					"invisible": "FALSE"
@@ -1400,15 +1340,12 @@
 					"lineStyle": "hollow"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Ist-Geschwindigkeit","id":"5523"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "left",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":8.25,"style":"Bold","fontColor":{"color":"RGBA(31,41,51,255)"}}
-				},
-				"textVariables": {
-					"text": "AntriebeVerfahren.asLbl[10]"
 				},
 				"stateVariables": {
 					"invisible": "FALSE"
@@ -1477,15 +1414,12 @@
 					"lineStyle": "hollow"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Endschalter","id":"5522"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "left",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":8.25,"style":"Bold","fontColor":{"color":"RGBA(31,41,51,255)"}}
-				},
-				"textVariables": {
-					"text": "AntriebeVerfahren.asLbl[11]"
 				},
 				"stateVariables": {
 					"invisible": "FALSE"
@@ -1554,15 +1488,12 @@
 					"lineStyle": "hollow"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Bremse","id":"5521"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "left",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":8.25,"style":"Bold","fontColor":{"color":"RGBA(31,41,51,255)"}}
-				},
-				"textVariables": {
-					"text": "AntriebeVerfahren.asLbl[12]"
 				},
 				"stateVariables": {
 					"invisible": "FALSE"
@@ -1631,15 +1562,12 @@
 					"lineStyle": "hollow"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Versorgung","id":"5520"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "left",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":8.25,"style":"Bold","fontColor":{"color":"RGBA(31,41,51,255)"}}
-				},
-				"textVariables": {
-					"text": "AntriebeVerfahren.asLbl[13]"
 				},
 				"stateVariables": {
 					"invisible": "FALSE"
@@ -1708,15 +1636,12 @@
 					"lineStyle": "hollow"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Langsamfahrt","id":"5519"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "left",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":8.25,"style":"Bold","fontColor":{"color":"RGBA(31,41,51,255)"}}
-				},
-				"textVariables": {
-					"text": "AntriebeVerfahren.asLbl[14]"
 				},
 				"stateVariables": {
 					"invisible": "FALSE"
@@ -1785,15 +1710,12 @@
 					"lineStyle": "hollow"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Master/Slave","id":"5518"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "left",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":8.25,"style":"Bold","fontColor":{"color":"RGBA(31,41,51,255)"}}
-				},
-				"textVariables": {
-					"text": "AntriebeVerfahren.asLbl[15]"
 				},
 				"stateVariables": {
 					"invisible": "FALSE"
@@ -1894,15 +1816,12 @@
 					"lineStyle": "hollow"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Diagnose","id":"5517"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "left",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":9.75,"style":"Bold","fontColor":{"color":"RGBA(31,41,51,255)"}}
-				},
-				"textVariables": {
-					"text": "AntriebeVerfahren.sL_Diagnose"
 				}
 			}
 		},
@@ -1927,15 +1846,12 @@
 					"lineStyle": "hollow"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Referenzbit S-0-0277","id":"5516"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "left",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":8.25,"style":"Bold","fontColor":{"color":"RGBA(31,41,51,255)"}}
-				},
-				"textVariables": {
-					"text": "AntriebeVerfahren.asLbl[16]"
 				},
 				"stateVariables": {
 					"invisible": "FALSE"
@@ -2004,15 +1920,12 @@
 					"lineStyle": "hollow"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Messtaster-Funktion","id":"5515"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "left",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":8.25,"style":"Bold","fontColor":{"color":"RGBA(31,41,51,255)"}}
-				},
-				"textVariables": {
-					"text": "AntriebeVerfahren.asLbl[17]"
 				},
 				"stateVariables": {
 					"invisible": "FALSE"
@@ -2081,15 +1994,12 @@
 					"lineStyle": "hollow"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Messtaster 1  + / -","id":"5514"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "left",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":8.25,"style":"Bold","fontColor":{"color":"RGBA(31,41,51,255)"}}
-				},
-				"textVariables": {
-					"text": "AntriebeVerfahren.asLbl[18]"
 				},
 				"stateVariables": {
 					"invisible": "FALSE"
@@ -2158,15 +2068,12 @@
 					"lineStyle": "hollow"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Messtaster 2  + / -","id":"5513"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "left",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":8.25,"style":"Bold","fontColor":{"color":"RGBA(31,41,51,255)"}}
-				},
-				"textVariables": {
-					"text": "AntriebeVerfahren.asLbl[19]"
 				},
 				"stateVariables": {
 					"invisible": "FALSE"
@@ -2235,15 +2142,12 @@
 					"lineStyle": "hollow"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Scheibenmessung","id":"5470"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "left",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":8.25,"style":"Bold","fontColor":{"color":"RGBA(31,41,51,255)"}}
-				},
-				"textVariables": {
-					"text": "AntriebeVerfahren.asLbl[20]"
 				},
 				"stateVariables": {
 					"invisible": "FALSE"
@@ -2312,15 +2216,12 @@
 					"lineStyle": "hollow"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Restweg","id":"5482"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "left",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":8.25,"style":"Bold","fontColor":{"color":"RGBA(31,41,51,255)"}}
-				},
-				"textVariables": {
-					"text": "AntriebeVerfahren.asLbl[21]"
 				},
 				"stateVariables": {
 					"invisible": "FALSE"
@@ -2389,15 +2290,12 @@
 					"lineStyle": "hollow"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Absolut setzen","id":"5501"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "left",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":8.25,"style":"Bold","fontColor":{"color":"RGBA(31,41,51,255)"}}
-				},
-				"textVariables": {
-					"text": "AntriebeVerfahren.asLbl[22]"
 				},
 				"stateVariables": {
 					"invisible": "FALSE"
@@ -2466,15 +2364,12 @@
 					"lineStyle": "hollow"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Verfahrbereich aktiv","id":"5512"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "left",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":8.25,"style":"Bold","fontColor":{"color":"RGBA(31,41,51,255)"}}
-				},
-				"textVariables": {
-					"text": "AntriebeVerfahren.asLbl[23]"
 				},
 				"stateVariables": {
 					"invisible": "FALSE"
@@ -2543,15 +2438,12 @@
 					"lineStyle": "hollow"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"MK SW-Endschalter","id":"5511"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "left",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":8.25,"style":"Bold","fontColor":{"color":"RGBA(31,41,51,255)"}}
-				},
-				"textVariables": {
-					"text": "AntriebeVerfahren.asLbl[24]"
 				},
 				"stateVariables": {
 					"invisible": "FALSE"
@@ -2620,15 +2512,12 @@
 					"lineStyle": "hollow"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"MK max. Geschw.","id":"5510"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "left",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":8.25,"style":"Bold","fontColor":{"color":"RGBA(31,41,51,255)"}}
-				},
-				"textVariables": {
-					"text": "AntriebeVerfahren.asLbl[25]"
 				},
 				"stateVariables": {
 					"invisible": "FALSE"
@@ -2697,15 +2586,12 @@
 					"lineStyle": "hollow"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"MK max. Beschl./Verz.","id":"5509"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "left",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":8.25,"style":"Bold","fontColor":{"color":"RGBA(31,41,51,255)"}}
-				},
-				"textVariables": {
-					"text": "AntriebeVerfahren.asLbl[26]"
 				},
 				"stateVariables": {
 					"invisible": "FALSE"
@@ -2774,15 +2660,12 @@
 					"lineStyle": "hollow"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"MK max. Ruckzeit","id":"5508"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "left",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":8.25,"style":"Bold","fontColor":{"color":"RGBA(31,41,51,255)"}}
-				},
-				"textVariables": {
-					"text": "AntriebeVerfahren.asLbl[27]"
 				},
 				"stateVariables": {
 					"invisible": "FALSE"
@@ -2851,15 +2734,12 @@
 					"lineStyle": "hollow"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"E°ConSet v / a / d","id":"5507"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "left",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":8.25,"style":"Bold","fontColor":{"color":"RGBA(31,41,51,255)"}}
-				},
-				"textVariables": {
-					"text": "AntriebeVerfahren.asLbl[28]"
 				},
 				"stateVariables": {
 					"invisible": "FALSE"
@@ -2928,15 +2808,12 @@
 					"lineStyle": "hollow"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"E°ConSet Rampenzeit","id":"5506"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "left",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":8.25,"style":"Bold","fontColor":{"color":"RGBA(31,41,51,255)"}}
-				},
-				"textVariables": {
-					"text": "AntriebeVerfahren.asLbl[29]"
 				},
 				"stateVariables": {
 					"invisible": "FALSE"
@@ -3037,15 +2914,12 @@
 					"lineStyle": "hollow"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Grundfunktionen","id":"5505"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "left",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":9.75,"style":"Bold","fontColor":{"color":"RGBA(31,41,51,255)"}}
-				},
-				"textVariables": {
-					"text": "AntriebeVerfahren.sL_Grund"
 				}
 			}
 		},
@@ -3070,15 +2944,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Freigabe erzwingen","id":"5504"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(28,79,153,255)"}}
-				},
-				"textVariables": {
-					"text": "AntriebeVerfahren.sL_Freigabe"
 				},
 				"stateVariables": {
 					"invisible": "(((NOT VISU_VARS.bgVisuAntriebeVerfahrenAktiv) OR AntriebeVerfahren.blAuswahlOffen) OR AntriebeVerfahren.bpFreigabeSetzen) OR FALSE"
@@ -3111,15 +2982,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Freigabe erzwingen","id":"5504"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(255,255,255,255)"}}
-				},
-				"textVariables": {
-					"text": "AntriebeVerfahren.sL_Freigabe"
 				},
 				"stateVariables": {
 					"invisible": "(((NOT VISU_VARS.bgVisuAntriebeVerfahrenAktiv) OR AntriebeVerfahren.blAuswahlOffen) OR NOT AntriebeVerfahren.bpFreigabeSetzen) OR FALSE"
@@ -3152,15 +3020,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Freigabe erzwingen","id":"5504"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(176,184,193,255)"}}
-				},
-				"textVariables": {
-					"text": "AntriebeVerfahren.sL_Freigabe"
 				},
 				"stateVariables": {
 					"invisible": "(NOT ((NOT VISU_VARS.bgVisuAntriebeVerfahrenAktiv) OR AntriebeVerfahren.blAuswahlOffen)) OR FALSE"
@@ -3188,15 +3053,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Bremse lösen","id":"5503"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(28,79,153,255)"}}
-				},
-				"textVariables": {
-					"text": "AntriebeVerfahren.sL_Bremse"
 				},
 				"stateVariables": {
 					"invisible": "(((NOT VISU_VARS.bgVisuAntriebeVerfahrenAktiv) OR AntriebeVerfahren.blAuswahlOffen) OR AntriebeVerfahren.bpBremseLoesen) OR FALSE"
@@ -3229,15 +3091,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Bremse lösen","id":"5503"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(255,255,255,255)"}}
-				},
-				"textVariables": {
-					"text": "AntriebeVerfahren.sL_Bremse"
 				},
 				"stateVariables": {
 					"invisible": "(((NOT VISU_VARS.bgVisuAntriebeVerfahrenAktiv) OR AntriebeVerfahren.blAuswahlOffen) OR NOT AntriebeVerfahren.bpBremseLoesen) OR FALSE"
@@ -3270,15 +3129,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Bremse lösen","id":"5503"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(176,184,193,255)"}}
-				},
-				"textVariables": {
-					"text": "AntriebeVerfahren.sL_Bremse"
 				},
 				"stateVariables": {
 					"invisible": "(NOT ((NOT VISU_VARS.bgVisuAntriebeVerfahrenAktiv) OR AntriebeVerfahren.blAuswahlOffen)) OR FALSE"
@@ -3306,15 +3162,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Reset","id":"43"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(47,128,237,255)"}}
-				},
-				"textVariables": {
-					"text": "AntriebeVerfahren.sL_Reset"
 				},
 				"colorVariables": {
 					"toggleColor": "AntriebeVerfahren.bpReset"
@@ -3350,15 +3203,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Reset","id":"43"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(176,184,193,255)"}}
-				},
-				"textVariables": {
-					"text": "AntriebeVerfahren.sL_Reset"
 				},
 				"stateVariables": {
 					"invisible": "(NOT ((NOT VISU_VARS.bgVisuAntriebeVerfahrenAktiv) OR AntriebeVerfahren.blAuswahlOffen)) OR FALSE"
@@ -3386,15 +3236,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"STOPP","id":"5502"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(47,128,237,255)"}}
-				},
-				"textVariables": {
-					"text": "AntriebeVerfahren.sL_Stopp"
 				},
 				"colorVariables": {
 					"toggleColor": "AntriebeVerfahren.bpStopp"
@@ -3430,15 +3277,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"STOPP","id":"5502"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(176,184,193,255)"}}
-				},
-				"textVariables": {
-					"text": "AntriebeVerfahren.sL_Stopp"
 				},
 				"stateVariables": {
 					"invisible": "(NOT ((NOT VISU_VARS.bgVisuAntriebeVerfahrenAktiv) OR AntriebeVerfahren.blAuswahlOffen)) OR FALSE"
@@ -3466,15 +3310,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Absolut setzen","id":"5501"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(47,128,237,255)"}}
-				},
-				"textVariables": {
-					"text": "AntriebeVerfahren.sL_AbsSetzen"
 				},
 				"colorVariables": {
 					"toggleColor": "AntriebeVerfahren.bpAbsolutSetzen"
@@ -3510,15 +3351,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Absolut setzen","id":"5501"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(176,184,193,255)"}}
-				},
-				"textVariables": {
-					"text": "AntriebeVerfahren.sL_AbsSetzen"
 				},
 				"stateVariables": {
 					"invisible": "(NOT ((NOT VISU_VARS.bgVisuAntriebeVerfahrenAktiv) OR AntriebeVerfahren.blAuswahlOffen)) OR FALSE"
@@ -3578,15 +3416,12 @@
 					"lineStyle": "hollow"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Fahrparameter","id":"5500"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "left",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":9.75,"style":"Bold","fontColor":{"color":"RGBA(31,41,51,255)"}}
-				},
-				"textVariables": {
-					"text": "AntriebeVerfahren.sL_Parameter"
 				}
 			}
 		},
@@ -3611,15 +3446,12 @@
 					"lineStyle": "hollow"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Geschwindigkeit","id":"5499"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "left",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(31,41,51,255)"}}
-				},
-				"textVariables": {
-					"text": "AntriebeVerfahren.sL_Geschw"
 				},
 				"stateVariables": {
 					"invisible": "FALSE"
@@ -3736,15 +3568,12 @@
 					"lineStyle": "hollow"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Ziel / Weg","id":"5498"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "left",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(31,41,51,255)"}}
-				},
-				"textVariables": {
-					"text": "AntriebeVerfahren.sL_ZielPos"
 				},
 				"stateVariables": {
 					"invisible": "FALSE"
@@ -3861,15 +3690,12 @@
 					"lineStyle": "hollow"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Override","id":"5497"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "left",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(31,41,51,255)"}}
-				},
-				"textVariables": {
-					"text": "AntriebeVerfahren.sL_Override"
 				},
 				"stateVariables": {
 					"invisible": "FALSE"
@@ -3897,15 +3723,12 @@
 					"lineStyle": "hollow"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"10","id":"5333"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(255,255,255,255)"}}
-				},
-				"textVariables": {
-					"text": "AntriebeVerfahren.asOverrideStufe[1]"
 				},
 				"colorVariables": {
 					"toggleColor": "AntriebeVerfahren.abOverrideStufe[1]",
@@ -3944,15 +3767,12 @@
 					"lineStyle": "hollow"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"20","id":"5343"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(255,255,255,255)"}}
-				},
-				"textVariables": {
-					"text": "AntriebeVerfahren.asOverrideStufe[2]"
 				},
 				"colorVariables": {
 					"toggleColor": "AntriebeVerfahren.abOverrideStufe[2]",
@@ -3991,15 +3811,12 @@
 					"lineStyle": "hollow"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"30","id":"5394"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(255,255,255,255)"}}
-				},
-				"textVariables": {
-					"text": "AntriebeVerfahren.asOverrideStufe[3]"
 				},
 				"colorVariables": {
 					"toggleColor": "AntriebeVerfahren.abOverrideStufe[3]",
@@ -4038,15 +3855,12 @@
 					"lineStyle": "hollow"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"40","id":"5496"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(255,255,255,255)"}}
-				},
-				"textVariables": {
-					"text": "AntriebeVerfahren.asOverrideStufe[4]"
 				},
 				"colorVariables": {
 					"toggleColor": "AntriebeVerfahren.abOverrideStufe[4]",
@@ -4085,15 +3899,12 @@
 					"lineStyle": "hollow"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"50","id":"5495"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(255,255,255,255)"}}
-				},
-				"textVariables": {
-					"text": "AntriebeVerfahren.asOverrideStufe[5]"
 				},
 				"colorVariables": {
 					"toggleColor": "AntriebeVerfahren.abOverrideStufe[5]",
@@ -4132,15 +3943,12 @@
 					"lineStyle": "hollow"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"60","id":"5494"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(255,255,255,255)"}}
-				},
-				"textVariables": {
-					"text": "AntriebeVerfahren.asOverrideStufe[6]"
 				},
 				"colorVariables": {
 					"toggleColor": "AntriebeVerfahren.abOverrideStufe[6]",
@@ -4179,15 +3987,12 @@
 					"lineStyle": "hollow"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"70","id":"5493"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(255,255,255,255)"}}
-				},
-				"textVariables": {
-					"text": "AntriebeVerfahren.asOverrideStufe[7]"
 				},
 				"colorVariables": {
 					"toggleColor": "AntriebeVerfahren.abOverrideStufe[7]",
@@ -4226,15 +4031,12 @@
 					"lineStyle": "hollow"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"80","id":"5492"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(255,255,255,255)"}}
-				},
-				"textVariables": {
-					"text": "AntriebeVerfahren.asOverrideStufe[8]"
 				},
 				"colorVariables": {
 					"toggleColor": "AntriebeVerfahren.abOverrideStufe[8]",
@@ -4273,15 +4075,12 @@
 					"lineStyle": "hollow"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"90","id":"5491"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(255,255,255,255)"}}
-				},
-				"textVariables": {
-					"text": "AntriebeVerfahren.asOverrideStufe[9]"
 				},
 				"colorVariables": {
 					"toggleColor": "AntriebeVerfahren.abOverrideStufe[9]",
@@ -4320,15 +4119,12 @@
 					"lineStyle": "hollow"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"100","id":"5490"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(255,255,255,255)"}}
-				},
-				"textVariables": {
-					"text": "AntriebeVerfahren.asOverrideStufe[10]"
 				},
 				"colorVariables": {
 					"toggleColor": "AntriebeVerfahren.abOverrideStufe[10]",
@@ -4367,15 +4163,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"übernehmen","id":"5489"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(28,79,153,255)"}}
-				},
-				"textVariables": {
-					"text": "AntriebeVerfahren.sL_Uebernehmen"
 				},
 				"stateVariables": {
 					"invisible": "(((NOT VISU_VARS.bgVisuAntriebeVerfahrenAktiv) OR AntriebeVerfahren.blAuswahlOffen) OR AntriebeVerfahren.bpOverrideAktiv) OR FALSE"
@@ -4408,15 +4201,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"übernehmen","id":"5489"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(255,255,255,255)"}}
-				},
-				"textVariables": {
-					"text": "AntriebeVerfahren.sL_Uebernehmen"
 				},
 				"stateVariables": {
 					"invisible": "(((NOT VISU_VARS.bgVisuAntriebeVerfahrenAktiv) OR AntriebeVerfahren.blAuswahlOffen) OR NOT AntriebeVerfahren.bpOverrideAktiv) OR FALSE"
@@ -4449,15 +4239,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"übernehmen","id":"5489"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(176,184,193,255)"}}
-				},
-				"textVariables": {
-					"text": "AntriebeVerfahren.sL_Uebernehmen"
 				},
 				"stateVariables": {
 					"invisible": "(NOT ((NOT VISU_VARS.bgVisuAntriebeVerfahrenAktiv) OR AntriebeVerfahren.blAuswahlOffen)) OR FALSE"
@@ -4485,15 +4272,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"-","id":"5488"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(47,128,237,255)"}}
-				},
-				"textVariables": {
-					"text": "AntriebeVerfahren.sL_Minus"
 				},
 				"colorVariables": {
 					"toggleColor": "AntriebeVerfahren.bpOverrideMinus"
@@ -4529,15 +4313,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"-","id":"5488"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(176,184,193,255)"}}
-				},
-				"textVariables": {
-					"text": "AntriebeVerfahren.sL_Minus"
 				},
 				"stateVariables": {
 					"invisible": "(NOT ((NOT VISU_VARS.bgVisuAntriebeVerfahrenAktiv) OR AntriebeVerfahren.blAuswahlOffen)) OR FALSE"
@@ -4606,15 +4387,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"+","id":"5487"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(47,128,237,255)"}}
-				},
-				"textVariables": {
-					"text": "AntriebeVerfahren.sL_Plus"
 				},
 				"colorVariables": {
 					"toggleColor": "AntriebeVerfahren.bpOverridePlus"
@@ -4650,15 +4428,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"+","id":"5487"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(176,184,193,255)"}}
-				},
-				"textVariables": {
-					"text": "AntriebeVerfahren.sL_Plus"
 				},
 				"stateVariables": {
 					"invisible": "(NOT ((NOT VISU_VARS.bgVisuAntriebeVerfahrenAktiv) OR AntriebeVerfahren.blAuswahlOffen)) OR FALSE"
@@ -4718,15 +4493,12 @@
 					"lineStyle": "hollow"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Fahren","id":"5486"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "left",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":9.75,"style":"Bold","fontColor":{"color":"RGBA(31,41,51,255)"}}
-				},
-				"textVariables": {
-					"text": "AntriebeVerfahren.sL_Fahren"
 				}
 			}
 		},
@@ -4751,15 +4523,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"- Hand","id":"5485"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(47,128,237,255)"}}
-				},
-				"textVariables": {
-					"text": "AntriebeVerfahren.sL_HandMinus"
 				},
 				"colorVariables": {
 					"toggleColor": "AntriebeVerfahren.bpHandMinus"
@@ -4795,15 +4564,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"- Hand","id":"5485"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(176,184,193,255)"}}
-				},
-				"textVariables": {
-					"text": "AntriebeVerfahren.sL_HandMinus"
 				},
 				"stateVariables": {
 					"invisible": "(NOT ((NOT VISU_VARS.bgVisuAntriebeVerfahrenAktiv) OR AntriebeVerfahren.blAuswahlOffen)) OR FALSE"
@@ -4831,15 +4597,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Hand +","id":"372"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(47,128,237,255)"}}
-				},
-				"textVariables": {
-					"text": "AntriebeVerfahren.sL_HandPlus"
 				},
 				"colorVariables": {
 					"toggleColor": "AntriebeVerfahren.bpHandPlus"
@@ -4875,15 +4638,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Hand +","id":"372"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(176,184,193,255)"}}
-				},
-				"textVariables": {
-					"text": "AntriebeVerfahren.sL_HandPlus"
 				},
 				"stateVariables": {
 					"invisible": "(NOT ((NOT VISU_VARS.bgVisuAntriebeVerfahrenAktiv) OR AntriebeVerfahren.blAuswahlOffen)) OR FALSE"
@@ -4911,15 +4671,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Referenz","id":"591"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(47,128,237,255)"}}
-				},
-				"textVariables": {
-					"text": "AntriebeVerfahren.sL_Referenz"
 				},
 				"colorVariables": {
 					"toggleColor": "AntriebeVerfahren.bpStartReferenz"
@@ -4955,15 +4712,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Referenz","id":"591"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(176,184,193,255)"}}
-				},
-				"textVariables": {
-					"text": "AntriebeVerfahren.sL_Referenz"
 				},
 				"stateVariables": {
 					"invisible": "(NOT ((NOT VISU_VARS.bgVisuAntriebeVerfahrenAktiv) OR AntriebeVerfahren.blAuswahlOffen)) OR FALSE"
@@ -4991,15 +4745,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Absolut","id":"5484"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(47,128,237,255)"}}
-				},
-				"textVariables": {
-					"text": "AntriebeVerfahren.sL_Absolut"
 				},
 				"colorVariables": {
 					"toggleColor": "AntriebeVerfahren.bpStartAbsolut"
@@ -5035,15 +4786,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Absolut","id":"5484"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(176,184,193,255)"}}
-				},
-				"textVariables": {
-					"text": "AntriebeVerfahren.sL_Absolut"
 				},
 				"stateVariables": {
 					"invisible": "(NOT ((NOT VISU_VARS.bgVisuAntriebeVerfahrenAktiv) OR AntriebeVerfahren.blAuswahlOffen)) OR FALSE"
@@ -5071,15 +4819,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Relativ","id":"5483"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(47,128,237,255)"}}
-				},
-				"textVariables": {
-					"text": "AntriebeVerfahren.sL_Relativ"
 				},
 				"colorVariables": {
 					"toggleColor": "AntriebeVerfahren.bpStartRelativ"
@@ -5115,15 +4860,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Relativ","id":"5483"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(176,184,193,255)"}}
-				},
-				"textVariables": {
-					"text": "AntriebeVerfahren.sL_Relativ"
 				},
 				"stateVariables": {
 					"invisible": "(NOT ((NOT VISU_VARS.bgVisuAntriebeVerfahrenAktiv) OR AntriebeVerfahren.blAuswahlOffen)) OR FALSE"
@@ -5183,15 +4925,12 @@
 					"lineStyle": "hollow"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Restweg","id":"5482"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "left",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":9.75,"style":"Bold","fontColor":{"color":"RGBA(31,41,51,255)"}}
-				},
-				"textVariables": {
-					"text": "AntriebeVerfahren.sL_Restweg"
 				}
 			}
 		},
@@ -5216,15 +4955,12 @@
 					"lineStyle": "hollow"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Richtung","id":"5481"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "left",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(31,41,51,255)"}}
-				},
-				"textVariables": {
-					"text": "AntriebeVerfahren.sL_Richtung"
 				},
 				"stateVariables": {
 					"invisible": "FALSE"
@@ -5252,15 +4988,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"positiv","id":"5480"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(28,79,153,255)"}}
-				},
-				"textVariables": {
-					"text": "AntriebeVerfahren.sL_Positiv"
 				},
 				"stateVariables": {
 					"invisible": "(((NOT VISU_VARS.bgVisuAntriebeVerfahrenAktiv) OR AntriebeVerfahren.blAuswahlOffen) OR AntriebeVerfahren.bpRestwegPositiv) OR FALSE"
@@ -5293,15 +5026,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"positiv","id":"5480"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(255,255,255,255)"}}
-				},
-				"textVariables": {
-					"text": "AntriebeVerfahren.sL_Positiv"
 				},
 				"stateVariables": {
 					"invisible": "(((NOT VISU_VARS.bgVisuAntriebeVerfahrenAktiv) OR AntriebeVerfahren.blAuswahlOffen) OR NOT AntriebeVerfahren.bpRestwegPositiv) OR FALSE"
@@ -5334,15 +5064,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"positiv","id":"5480"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(176,184,193,255)"}}
-				},
-				"textVariables": {
-					"text": "AntriebeVerfahren.sL_Positiv"
 				},
 				"stateVariables": {
 					"invisible": "(NOT ((NOT VISU_VARS.bgVisuAntriebeVerfahrenAktiv) OR AntriebeVerfahren.blAuswahlOffen)) OR FALSE"
@@ -5370,15 +5097,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"negativ","id":"5479"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(28,79,153,255)"}}
-				},
-				"textVariables": {
-					"text": "AntriebeVerfahren.sL_Negativ"
 				},
 				"stateVariables": {
 					"invisible": "(((NOT VISU_VARS.bgVisuAntriebeVerfahrenAktiv) OR AntriebeVerfahren.blAuswahlOffen) OR AntriebeVerfahren.bpRestwegNegativ) OR FALSE"
@@ -5411,15 +5135,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"negativ","id":"5479"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(255,255,255,255)"}}
-				},
-				"textVariables": {
-					"text": "AntriebeVerfahren.sL_Negativ"
 				},
 				"stateVariables": {
 					"invisible": "(((NOT VISU_VARS.bgVisuAntriebeVerfahrenAktiv) OR AntriebeVerfahren.blAuswahlOffen) OR NOT AntriebeVerfahren.bpRestwegNegativ) OR FALSE"
@@ -5452,15 +5173,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"negativ","id":"5479"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(176,184,193,255)"}}
-				},
-				"textVariables": {
-					"text": "AntriebeVerfahren.sL_Negativ"
 				},
 				"stateVariables": {
 					"invisible": "(NOT ((NOT VISU_VARS.bgVisuAntriebeVerfahrenAktiv) OR AntriebeVerfahren.blAuswahlOffen)) OR FALSE"
@@ -5488,15 +5206,12 @@
 					"lineStyle": "hollow"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Flanke","id":"5478"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "left",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(31,41,51,255)"}}
-				},
-				"textVariables": {
-					"text": "AntriebeVerfahren.sL_Flanke"
 				},
 				"stateVariables": {
 					"invisible": "FALSE"
@@ -5524,15 +5239,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"steigend","id":"5477"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(28,79,153,255)"}}
-				},
-				"textVariables": {
-					"text": "AntriebeVerfahren.sL_Steigend"
 				},
 				"stateVariables": {
 					"invisible": "(((NOT VISU_VARS.bgVisuAntriebeVerfahrenAktiv) OR AntriebeVerfahren.blAuswahlOffen) OR AntriebeVerfahren.bpRestwegSteigendeFlanke) OR FALSE"
@@ -5565,15 +5277,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"steigend","id":"5477"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(255,255,255,255)"}}
-				},
-				"textVariables": {
-					"text": "AntriebeVerfahren.sL_Steigend"
 				},
 				"stateVariables": {
 					"invisible": "(((NOT VISU_VARS.bgVisuAntriebeVerfahrenAktiv) OR AntriebeVerfahren.blAuswahlOffen) OR NOT AntriebeVerfahren.bpRestwegSteigendeFlanke) OR FALSE"
@@ -5606,15 +5315,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"steigend","id":"5477"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(176,184,193,255)"}}
-				},
-				"textVariables": {
-					"text": "AntriebeVerfahren.sL_Steigend"
 				},
 				"stateVariables": {
 					"invisible": "(NOT ((NOT VISU_VARS.bgVisuAntriebeVerfahrenAktiv) OR AntriebeVerfahren.blAuswahlOffen)) OR FALSE"
@@ -5642,15 +5348,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"fallend","id":"5476"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(28,79,153,255)"}}
-				},
-				"textVariables": {
-					"text": "AntriebeVerfahren.sL_Fallend"
 				},
 				"stateVariables": {
 					"invisible": "(((NOT VISU_VARS.bgVisuAntriebeVerfahrenAktiv) OR AntriebeVerfahren.blAuswahlOffen) OR AntriebeVerfahren.bpRestwegFallendeFlanke) OR FALSE"
@@ -5683,15 +5386,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"fallend","id":"5476"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(255,255,255,255)"}}
-				},
-				"textVariables": {
-					"text": "AntriebeVerfahren.sL_Fallend"
 				},
 				"stateVariables": {
 					"invisible": "(((NOT VISU_VARS.bgVisuAntriebeVerfahrenAktiv) OR AntriebeVerfahren.blAuswahlOffen) OR NOT AntriebeVerfahren.bpRestwegFallendeFlanke) OR FALSE"
@@ -5724,15 +5424,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"fallend","id":"5476"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(176,184,193,255)"}}
-				},
-				"textVariables": {
-					"text": "AntriebeVerfahren.sL_Fallend"
 				},
 				"stateVariables": {
 					"invisible": "(NOT ((NOT VISU_VARS.bgVisuAntriebeVerfahrenAktiv) OR AntriebeVerfahren.blAuswahlOffen)) OR FALSE"
@@ -5760,15 +5457,12 @@
 					"lineStyle": "hollow"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Sensoren","id":"5475"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "left",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(31,41,51,255)"}}
-				},
-				"textVariables": {
-					"text": "AntriebeVerfahren.sL_Sensoren"
 				},
 				"stateVariables": {
 					"invisible": "FALSE"
@@ -5796,15 +5490,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"S1","id":"5474"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(28,79,153,255)"}}
-				},
-				"textVariables": {
-					"text": "AntriebeVerfahren.sL_Sensor1"
 				},
 				"stateVariables": {
 					"invisible": "(((NOT VISU_VARS.bgVisuAntriebeVerfahrenAktiv) OR AntriebeVerfahren.blAuswahlOffen) OR AntriebeVerfahren.bpRestwegSensor1) OR FALSE"
@@ -5837,15 +5528,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"S1","id":"5474"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(255,255,255,255)"}}
-				},
-				"textVariables": {
-					"text": "AntriebeVerfahren.sL_Sensor1"
 				},
 				"stateVariables": {
 					"invisible": "(((NOT VISU_VARS.bgVisuAntriebeVerfahrenAktiv) OR AntriebeVerfahren.blAuswahlOffen) OR NOT AntriebeVerfahren.bpRestwegSensor1) OR FALSE"
@@ -5878,15 +5566,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"S1","id":"5474"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(176,184,193,255)"}}
-				},
-				"textVariables": {
-					"text": "AntriebeVerfahren.sL_Sensor1"
 				},
 				"stateVariables": {
 					"invisible": "(NOT ((NOT VISU_VARS.bgVisuAntriebeVerfahrenAktiv) OR AntriebeVerfahren.blAuswahlOffen)) OR FALSE"
@@ -5914,15 +5599,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"S2","id":"5473"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(28,79,153,255)"}}
-				},
-				"textVariables": {
-					"text": "AntriebeVerfahren.sL_Sensor2"
 				},
 				"stateVariables": {
 					"invisible": "(((NOT VISU_VARS.bgVisuAntriebeVerfahrenAktiv) OR AntriebeVerfahren.blAuswahlOffen) OR AntriebeVerfahren.bpRestwegSensor2) OR FALSE"
@@ -5955,15 +5637,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"S2","id":"5473"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(255,255,255,255)"}}
-				},
-				"textVariables": {
-					"text": "AntriebeVerfahren.sL_Sensor2"
 				},
 				"stateVariables": {
 					"invisible": "(((NOT VISU_VARS.bgVisuAntriebeVerfahrenAktiv) OR AntriebeVerfahren.blAuswahlOffen) OR NOT AntriebeVerfahren.bpRestwegSensor2) OR FALSE"
@@ -5996,15 +5675,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"S2","id":"5473"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(176,184,193,255)"}}
-				},
-				"textVariables": {
-					"text": "AntriebeVerfahren.sL_Sensor2"
 				},
 				"stateVariables": {
 					"invisible": "(NOT ((NOT VISU_VARS.bgVisuAntriebeVerfahrenAktiv) OR AntriebeVerfahren.blAuswahlOffen)) OR FALSE"
@@ -6032,15 +5708,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"S3","id":"5472"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(28,79,153,255)"}}
-				},
-				"textVariables": {
-					"text": "AntriebeVerfahren.sL_Sensor3"
 				},
 				"stateVariables": {
 					"invisible": "(((NOT VISU_VARS.bgVisuAntriebeVerfahrenAktiv) OR AntriebeVerfahren.blAuswahlOffen) OR AntriebeVerfahren.bpRestwegSensor3) OR FALSE"
@@ -6073,15 +5746,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"S3","id":"5472"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(255,255,255,255)"}}
-				},
-				"textVariables": {
-					"text": "AntriebeVerfahren.sL_Sensor3"
 				},
 				"stateVariables": {
 					"invisible": "(((NOT VISU_VARS.bgVisuAntriebeVerfahrenAktiv) OR AntriebeVerfahren.blAuswahlOffen) OR NOT AntriebeVerfahren.bpRestwegSensor3) OR FALSE"
@@ -6114,15 +5784,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"S3","id":"5472"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(176,184,193,255)"}}
-				},
-				"textVariables": {
-					"text": "AntriebeVerfahren.sL_Sensor3"
 				},
 				"stateVariables": {
 					"invisible": "(NOT ((NOT VISU_VARS.bgVisuAntriebeVerfahrenAktiv) OR AntriebeVerfahren.blAuswahlOffen)) OR FALSE"
@@ -6150,15 +5817,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"S4","id":"5471"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(28,79,153,255)"}}
-				},
-				"textVariables": {
-					"text": "AntriebeVerfahren.sL_Sensor4"
 				},
 				"stateVariables": {
 					"invisible": "(((NOT VISU_VARS.bgVisuAntriebeVerfahrenAktiv) OR AntriebeVerfahren.blAuswahlOffen) OR AntriebeVerfahren.bpRestwegSensor4) OR FALSE"
@@ -6191,15 +5855,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"S4","id":"5471"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(255,255,255,255)"}}
-				},
-				"textVariables": {
-					"text": "AntriebeVerfahren.sL_Sensor4"
 				},
 				"stateVariables": {
 					"invisible": "(((NOT VISU_VARS.bgVisuAntriebeVerfahrenAktiv) OR AntriebeVerfahren.blAuswahlOffen) OR NOT AntriebeVerfahren.bpRestwegSensor4) OR FALSE"
@@ -6232,15 +5893,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"S4","id":"5471"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(176,184,193,255)"}}
-				},
-				"textVariables": {
-					"text": "AntriebeVerfahren.sL_Sensor4"
 				},
 				"stateVariables": {
 					"invisible": "(NOT ((NOT VISU_VARS.bgVisuAntriebeVerfahrenAktiv) OR AntriebeVerfahren.blAuswahlOffen)) OR FALSE"
@@ -6268,15 +5926,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Start","id":"5467"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(47,128,237,255)"}}
-				},
-				"textVariables": {
-					"text": "AntriebeVerfahren.sL_Start"
 				},
 				"colorVariables": {
 					"toggleColor": "AntriebeVerfahren.bpStartRestweg"
@@ -6312,15 +5967,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Start","id":"5467"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(176,184,193,255)"}}
-				},
-				"textVariables": {
-					"text": "AntriebeVerfahren.sL_Start"
 				},
 				"stateVariables": {
 					"invisible": "(NOT ((NOT VISU_VARS.bgVisuAntriebeVerfahrenAktiv) OR AntriebeVerfahren.blAuswahlOffen)) OR FALSE"
@@ -6380,15 +6032,12 @@
 					"lineStyle": "hollow"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Scheibenmessung","id":"5470"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "left",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":9.75,"style":"Bold","fontColor":{"color":"RGBA(31,41,51,255)"}}
-				},
-				"textVariables": {
-					"text": "AntriebeVerfahren.sL_Messung"
 				}
 			}
 		},
@@ -6413,15 +6062,12 @@
 					"lineStyle": "hollow"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Sensor 1","id":"2729"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "left",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(31,41,51,255)"}}
-				},
-				"textVariables": {
-					"text": "AntriebeVerfahren.sL_Sensor1Mess"
 				},
 				"stateVariables": {
 					"invisible": "FALSE"
@@ -6502,15 +6148,12 @@
 					"lineStyle": "hollow"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Sensor 2","id":"598"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "left",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(31,41,51,255)"}}
-				},
-				"textVariables": {
-					"text": "AntriebeVerfahren.sL_Sensor2Mess"
 				},
 				"stateVariables": {
 					"invisible": "FALSE"
@@ -6591,15 +6234,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Gegenrichtung","id":"5469"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(28,79,153,255)"}}
-				},
-				"textVariables": {
-					"text": "AntriebeVerfahren.sL_Umkehr"
 				},
 				"stateVariables": {
 					"invisible": "(((NOT VISU_VARS.bgVisuAntriebeVerfahrenAktiv) OR AntriebeVerfahren.blAuswahlOffen) OR AntriebeVerfahren.bpDrehrichtungsumkehrMessung) OR FALSE"
@@ -6632,15 +6272,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Gegenrichtung","id":"5469"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(255,255,255,255)"}}
-				},
-				"textVariables": {
-					"text": "AntriebeVerfahren.sL_Umkehr"
 				},
 				"stateVariables": {
 					"invisible": "(((NOT VISU_VARS.bgVisuAntriebeVerfahrenAktiv) OR AntriebeVerfahren.blAuswahlOffen) OR NOT AntriebeVerfahren.bpDrehrichtungsumkehrMessung) OR FALSE"
@@ -6673,15 +6310,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Gegenrichtung","id":"5469"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(176,184,193,255)"}}
-				},
-				"textVariables": {
-					"text": "AntriebeVerfahren.sL_Umkehr"
 				},
 				"stateVariables": {
 					"invisible": "(NOT ((NOT VISU_VARS.bgVisuAntriebeVerfahrenAktiv) OR AntriebeVerfahren.blAuswahlOffen)) OR FALSE"
@@ -6709,15 +6343,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Vorab-Sensor","id":"5468"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(28,79,153,255)"}}
-				},
-				"textVariables": {
-					"text": "AntriebeVerfahren.sL_Vorab"
 				},
 				"stateVariables": {
 					"invisible": "(((NOT VISU_VARS.bgVisuAntriebeVerfahrenAktiv) OR AntriebeVerfahren.blAuswahlOffen) OR AntriebeVerfahren.bpSensorVorabMessung) OR FALSE"
@@ -6750,15 +6381,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Vorab-Sensor","id":"5468"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(255,255,255,255)"}}
-				},
-				"textVariables": {
-					"text": "AntriebeVerfahren.sL_Vorab"
 				},
 				"stateVariables": {
 					"invisible": "(((NOT VISU_VARS.bgVisuAntriebeVerfahrenAktiv) OR AntriebeVerfahren.blAuswahlOffen) OR NOT AntriebeVerfahren.bpSensorVorabMessung) OR FALSE"
@@ -6791,15 +6419,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Vorab-Sensor","id":"5468"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(176,184,193,255)"}}
-				},
-				"textVariables": {
-					"text": "AntriebeVerfahren.sL_Vorab"
 				},
 				"stateVariables": {
 					"invisible": "(NOT ((NOT VISU_VARS.bgVisuAntriebeVerfahrenAktiv) OR AntriebeVerfahren.blAuswahlOffen)) OR FALSE"
@@ -6827,15 +6452,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Start","id":"5467"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(47,128,237,255)"}}
-				},
-				"textVariables": {
-					"text": "AntriebeVerfahren.sL_Start"
 				},
 				"colorVariables": {
 					"toggleColor": "AntriebeVerfahren.bpStartMessung"
@@ -6871,15 +6493,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Start","id":"5467"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(176,184,193,255)"}}
-				},
-				"textVariables": {
-					"text": "AntriebeVerfahren.sL_Start"
 				},
 				"stateVariables": {
 					"invisible": "(NOT ((NOT VISU_VARS.bgVisuAntriebeVerfahrenAktiv) OR AntriebeVerfahren.blAuswahlOffen)) OR FALSE"
@@ -6980,15 +6599,12 @@
 					"lineStyle": "hollow"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Master / Slave","id":"5466"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "left",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":9.75,"style":"Bold","fontColor":{"color":"RGBA(31,41,51,255)"}}
-				},
-				"textVariables": {
-					"text": "AntriebeVerfahren.sL_MasterSlave"
 				}
 			}
 		},
@@ -7013,15 +6629,12 @@
 					"lineStyle": "hollow"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Master-Achse","id":"5465"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "left",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(31,41,51,255)"}}
-				},
-				"textVariables": {
-					"text": "AntriebeVerfahren.sL_Master"
 				},
 				"stateVariables": {
 					"invisible": "FALSE"
@@ -7102,15 +6715,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Koppeln","id":"5464"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(47,128,237,255)"}}
-				},
-				"textVariables": {
-					"text": "AntriebeVerfahren.sL_Koppeln"
 				},
 				"colorVariables": {
 					"toggleColor": "AntriebeVerfahren.bpMasterSlave"
@@ -7146,15 +6756,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Koppeln","id":"5464"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(176,184,193,255)"}}
-				},
-				"textVariables": {
-					"text": "AntriebeVerfahren.sL_Koppeln"
 				},
 				"stateVariables": {
 					"invisible": "(NOT ((NOT VISU_VARS.bgVisuAntriebeVerfahrenAktiv) OR AntriebeVerfahren.blAuswahlOffen)) OR FALSE"
@@ -7182,15 +6789,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Invertiert","id":"5463"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(47,128,237,255)"}}
-				},
-				"textVariables": {
-					"text": "AntriebeVerfahren.sL_KoppelnInv"
 				},
 				"colorVariables": {
 					"toggleColor": "AntriebeVerfahren.bpMasterSlaveInv"
@@ -7226,15 +6830,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Invertiert","id":"5463"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(176,184,193,255)"}}
-				},
-				"textVariables": {
-					"text": "AntriebeVerfahren.sL_KoppelnInv"
 				},
 				"stateVariables": {
 					"invisible": "(NOT ((NOT VISU_VARS.bgVisuAntriebeVerfahrenAktiv) OR AntriebeVerfahren.blAuswahlOffen)) OR FALSE"
@@ -7294,15 +6895,12 @@
 					"lineStyle": "hollow"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"NC-Fehlerliste","id":"5462"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "left",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":9.75,"style":"Bold","fontColor":{"color":"RGBA(31,41,51,255)"}}
-				},
-				"textVariables": {
-					"text": "AntriebeVerfahren.sL_NcFehler"
 				}
 			}
 		},
@@ -7363,15 +6961,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Liste löschen","id":"5461"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":8.25,"style":"Bold","fontColor":{"color":"RGBA(47,128,237,255)"}}
-				},
-				"textVariables": {
-					"text": "AntriebeVerfahren.sL_LogLoeschen"
 				},
 				"colorVariables": {
 					"toggleColor": "PRG_NcErrors.xResetLog"
@@ -7407,15 +7002,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Liste löschen","id":"5461"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":8.25,"style":"Bold","fontColor":{"color":"RGBA(176,184,193,255)"}}
-				},
-				"textVariables": {
-					"text": "AntriebeVerfahren.sL_LogLoeschen"
 				},
 				"stateVariables": {
 					"invisible": "(NOT (AntriebeVerfahren.blAuswahlOffen)) OR FALSE"
@@ -8093,15 +7685,12 @@
 					"lineStyle": "hollow"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Achse wählen   (blau = gewählt, rot = Fehler, orange = nicht referenziert)","id":"5460"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "left",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":9.75,"style":"Bold","fontColor":{"color":"RGBA(31,41,51,255)"}}
-				},
-				"textVariables": {
-					"text": "AntriebeVerfahren.sL_AuswahlTitel"
 				},
 				"stateVariables": {
 					"invisible": "NOT AntriebeVerfahren.blAuswahlOffen"
@@ -11209,7 +10798,8 @@
 					"variable": "AntriebeVerfahren.abAuswahlTaster[65]"
 				}
 			}
-		}
+		},
+		{"element": {"name": "GenElemInst_276", "type": "roundedRectangle", "elementId": 276}, "properties": {"position": {"x": 294, "y": 774, "width": 130, "height": 22, "angle": 0}, "center": {"x": 359, "y": 785}, "colors": {"normalColors": {"frameColor": {"color": "RGBA(150,160,170,255)"}, "fillColor": {"color": "RGBA(225,228,232,255)"}}, "alarmColors": {"frameColor": {"color": "RGBA(39,140,70,255)"}, "fillColor": {"color": "RGBA(200,240,210,255)"}}}, "appearance": {"lineWidth": 1, "fillAttributes": "filled", "lineStyle": "solid"}, "texts": {"text": {"text": "Visu-Daten aktiv", "id": "5535"}}, "textProperties": {"horizontalAlignment": "centeredHorizontal", "verticalAlignment": "centered", "font": {"family": "Arial", "size": 7.5, "style": "Bold", "fontColor": {"color": "RGBA(31,41,51,255)"}}}, "colorVariables": {"toggleColor": "VISU_VARS.bgVisuAktiv"}}, "inputConfiguration": {"toggle": {"variable": "VISU_VARS.bgVisuSchalter"}}}
 	],
 	"frameInterfaceConfiguration": [],
 	"visuSizeManager": {

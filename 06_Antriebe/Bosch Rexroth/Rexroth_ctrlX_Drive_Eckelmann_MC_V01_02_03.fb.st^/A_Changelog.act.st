@@ -191,5 +191,15 @@ ACTION A_Changelog
   - Uebernahme des Nachtrags V01_02_02 vom 2026-11-30 aus dem Master V1.0.0.1 (Simulation ueber Compiler-Define SIMULATION,
     abgSimSensorenExtern, Referenz Riemenantriebe in der Simulation). bgSPS_SIMULATION entfaellt in Global_Vars.
 
+- 2026-12-11 - V01_02_03 (Nachtrag, Versionsnummer unveraendert, reine Laufzeitoptimierung): Tobias Brekerbohm
+  - Unbelegte Instanz (ppAntriebsInformationen ungueltig oder NummerSPS = 0): Defaults() und _Steuerwort() nur noch einmal,
+    nicht mehr jeden Zyklus (Regency: 46 von 66 Instanzen, ca. 7 us je Instanz und Zyklus in der FastTask).
+  - l_fb_CoeS277Lesen wird ausserhalb der S277-Pruefung nur noch mit Execute FALSE aufgerufen, solange er Busy oder Done meldet,
+    nicht mehr jeden Zyklus.
+  - _Fehlerauswertung: DiagnoseAuswertung nur noch bei geaenderter Fehlernummer (vorher jeden Zyklus bei anstehendem Fehler,
+    inkl. FB_INIT des Rueckgabewerts Rexroth_Fehler).
+  - Dummy-Achse 65: Defaults() nur noch einmal statt jeden Zyklus, danach nur bpFehler := FALSE / bpDone := TRUE.
+    (Ergaenzend ruft das Programm Antriebe nur noch belegte Achs-Instanzen auf.)
+
 *)
 END_ACTION

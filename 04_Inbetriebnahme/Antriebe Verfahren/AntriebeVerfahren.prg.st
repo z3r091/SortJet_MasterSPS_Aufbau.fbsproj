@@ -104,6 +104,14 @@ VAR
   wlNcIndex    : WORD;
   wlNcZeile    : WORD;
   wlNcAchse    : WORD;
+  fbSb         : StringBuilder_FB; // Texte ohne CONCAT
+
+  // NC-Fehlerliste nur bei Aenderung neu aufbauen
+  blNcInit        : BOOL;
+  blNcGeaendert   : BOOL;
+  blNcNachlauf    : BOOL;  // nach einer Aenderung noch einmal aufbauen (PRG_NcErrors laeuft in der SlowTask)
+  blNcOverrunAlt  : BOOL;
+  udilNcLoggedAlt : UDINT;
 
   // Statuszeilen: Text und Farbe je Zeile (Beschriftung in asLbl)
   asWert   : ARRAY[1..29] OF STRING(80);
@@ -157,58 +165,9 @@ VAR
 
   // Beschriftungen (benannt, damit Visu und Programm nicht unbemerkt auseinanderlaufen)
   sL_Titel        : STRING(60) := 'Antriebe verfahren';
-  sL_Aktiv        : STRING(30) := 'Bedienung aktiv';
-  sL_Achse        : STRING(30) := 'Achse';
-  sL_Status       : STRING(30) := 'Status';
-  sL_Diagnose     : STRING(30) := 'Diagnose';
-  sL_Grund        : STRING(30) := 'Grundfunktionen';
-  sL_Parameter    : STRING(30) := 'Fahrparameter';
-  sL_Fahren       : STRING(30) := 'Fahren';
-  sL_Restweg      : STRING(30) := 'Restweg';
-  sL_Messung      : STRING(30) := 'Scheibenmessung';
-  sL_MasterSlave  : STRING(30) := 'Master / Slave';
-  sL_NcFehler     : STRING(30) := 'NC-Fehlerliste';
   sL_Zurueck      : STRING(10) := '<';
   sL_Vor          : STRING(10) := '>';
-  sL_Freigabe     : STRING(30) := 'Freigabe erzwingen';
-  sL_Reset        : STRING(30) := 'Reset';
-  sL_Stopp        : STRING(30) := 'STOPP';
-  sL_Bremse       : STRING(30) := 'Bremse lösen';
-  sL_AbsSetzen    : STRING(30) := 'Absolut setzen';
-  sL_Geschw       : STRING(30) := 'Geschwindigkeit';
-  sL_ZielPos      : STRING(30) := 'Ziel / Weg';
-  sL_Master       : STRING(30) := 'Master-Achse';
-  sL_HandMinus    : STRING(30) := '- Hand';
-  sL_HandPlus     : STRING(30) := 'Hand +';
   sL_Referenz     : STRING(30) := 'Referenz';
-  sL_Absolut      : STRING(30) := 'Absolut';
-  sL_Relativ      : STRING(30) := 'Relativ';
-  sL_Positiv      : STRING(30) := 'positiv';
-  sL_Negativ      : STRING(30) := 'negativ';
-  sL_Steigend     : STRING(30) := 'steigend';
-  sL_Fallend      : STRING(30) := 'fallend';
-  sL_Sensor1      : STRING(10) := 'S1';
-  sL_Sensor2      : STRING(10) := 'S2';
-  sL_Sensor3      : STRING(10) := 'S3';
-  sL_Sensor4      : STRING(10) := 'S4';
-  sL_Richtung     : STRING(30) := 'Richtung';
-  sL_Flanke       : STRING(30) := 'Flanke';
-  sL_Sensoren     : STRING(30) := 'Sensoren';
-  sL_Start        : STRING(30) := 'Start';
-  sL_Sensor1Mess  : STRING(30) := 'Sensor 1';
-  sL_Sensor2Mess  : STRING(30) := 'Sensor 2';
-  sL_Umkehr       : STRING(30) := 'Gegenrichtung';
-  sL_Vorab        : STRING(30) := 'Vorab-Sensor';
-  sL_Koppeln      : STRING(30) := 'Koppeln';
-  sL_KoppelnInv   : STRING(30) := 'Invertiert';
-  sL_LogLoeschen  : STRING(30) := 'Liste löschen';
-  sL_Ergebnis     : STRING(30) := 'Ergebnis';
-  sL_Override     : STRING(30) := 'Override';
-  sL_Uebernehmen  : STRING(30) := 'übernehmen';
-  sL_Minus        : STRING(10) := '-';
-  sL_Plus         : STRING(10) := '+';
-  sL_Liste        : STRING(20) := 'Liste';
-  sL_AuswahlTitel : STRING(80) := 'Achse wählen   (blau = gewählt, rot = Fehler, orange = nicht referenziert)';
   sL_Leer         : STRING(2)  := '';
 END_VAR
 
@@ -331,8 +290,10 @@ END_IF
 
 bpOverrideWirksam := bgVisuAntriebeVerfahrenAktiv AND bpOverrideAktiv;
 
-// Anzeige auch ohne aktive Bedienung
-A_VisuDaten();
+// Anzeige auch ohne aktive Bedienung, aber nur wenn eine Visu aktiv ist (VISU_VARS.bgVisuAktiv, s. SlowTask)
+IF VISU_VARS.bgVisuAktiv THEN
+  A_VisuDaten();
+END_IF
 
 IF NOT bgVisuAntriebeVerfahrenAktiv THEN
   RETURN;

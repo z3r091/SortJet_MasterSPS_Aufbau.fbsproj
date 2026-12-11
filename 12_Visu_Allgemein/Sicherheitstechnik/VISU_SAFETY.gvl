@@ -27,11 +27,6 @@ VAR_GLOBAL
   astTuer       : ARRAY[1..cMAX_TUEREN] OF VisuSafety_Tuer_ST;
 
   // Beschriftungen
-  sLblNotHalt   : STRING(30) := 'NOT-HALT';
-  sLblEDM       : STRING(30) := 'EDM';
-  sLblOA        : STRING(30) := 'FSOE / OPERATOR ACK.';
-  sLblSPS       : STRING(30) := 'NOT-HALT-FREIGABE SPS';
-  sLblSK        : STRING(30) := 'SICHERHEITSKREISE';
   sLblTueren    : STRING(30) := 'TÜREN';
 END_VAR
 

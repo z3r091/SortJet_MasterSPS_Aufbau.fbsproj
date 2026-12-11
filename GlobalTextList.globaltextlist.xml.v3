@@ -3238,6 +3238,771 @@ Auswahl</Single>
 			<Single Name="TextDefault" Type="string">31</Single>
 			<List Name="LanguageTexts" Type="System.Collections.ArrayList" />
 		</Single>
+		<Single Type="{53da1be7-ad25-47c3-b0e8-e26286dad2e0}" Method="IArchivable">
+			<Single Name="TextID" Type="string">5396</Single>
+			<Single Name="TextDefault" Type="string">Skalierung neu lernen</Single>
+			<List Name="LanguageTexts" Type="System.Collections.ArrayList" />
+		</Single>
+		<Single Type="{53da1be7-ad25-47c3-b0e8-e26286dad2e0}" Method="IArchivable">
+			<Single Name="TextID" Type="string">5397</Single>
+			<Single Name="TextDefault" Type="string">Grün = Automatik    Orange = Hand    Blau = Reset / Referenz    Rot = Störung    Grau = deaktiviert</Single>
+			<List Name="LanguageTexts" Type="System.Collections.ArrayList" />
+		</Single>
+		<Single Type="{53da1be7-ad25-47c3-b0e8-e26286dad2e0}" Method="IArchivable">
+			<Single Name="TextID" Type="string">5398</Single>
+			<Single Name="TextDefault" Type="string">E</Single>
+			<List Name="LanguageTexts" Type="System.Collections.ArrayList" />
+		</Single>
+		<Single Type="{53da1be7-ad25-47c3-b0e8-e26286dad2e0}" Method="IArchivable">
+			<Single Name="TextID" Type="string">5399</Single>
+			<Single Name="TextDefault" Type="string">A</Single>
+			<List Name="LanguageTexts" Type="System.Collections.ArrayList" />
+		</Single>
+		<Single Type="{53da1be7-ad25-47c3-b0e8-e26286dad2e0}" Method="IArchivable">
+			<Single Name="TextID" Type="string">5400</Single>
+			<Single Name="TextDefault" Type="string">S O R T I E R S P E I C H E R</Single>
+			<List Name="LanguageTexts" Type="System.Collections.ArrayList" />
+		</Single>
+		<Single Type="{53da1be7-ad25-47c3-b0e8-e26286dad2e0}" Method="IArchivable">
+			<Single Name="TextID" Type="string">5401</Single>
+			<Single Name="TextDefault" Type="string">QUERFAHRT SHUTTLE 101</Single>
+			<List Name="LanguageTexts" Type="System.Collections.ArrayList" />
+		</Single>
+		<Single Type="{53da1be7-ad25-47c3-b0e8-e26286dad2e0}" Method="IArchivable">
+			<Single Name="TextID" Type="string">5402</Single>
+			<Single Name="TextDefault" Type="string">EV</Single>
+			<List Name="LanguageTexts" Type="System.Collections.ArrayList" />
+		</Single>
+		<Single Type="{53da1be7-ad25-47c3-b0e8-e26286dad2e0}" Method="IArchivable">
+			<Single Name="TextID" Type="string">5403</Single>
+			<Single Name="TextDefault" Type="string">AV</Single>
+			<List Name="LanguageTexts" Type="System.Collections.ArrayList" />
+		</Single>
+		<Single Type="{53da1be7-ad25-47c3-b0e8-e26286dad2e0}" Method="IArchivable">
+			<Single Name="TextID" Type="string">5404</Single>
+			<Single Name="TextDefault" Type="string">AS</Single>
+			<List Name="LanguageTexts" Type="System.Collections.ArrayList" />
+		</Single>
+		<Single Type="{53da1be7-ad25-47c3-b0e8-e26286dad2e0}" Method="IArchivable">
+			<Single Name="TextID" Type="string">5405</Single>
+			<Single Name="TextDefault" Type="string">QUERFAHRT SHUTTLE 102</Single>
+			<List Name="LanguageTexts" Type="System.Collections.ArrayList" />
+		</Single>
+		<Single Type="{53da1be7-ad25-47c3-b0e8-e26286dad2e0}" Method="IArchivable">
+			<Single Name="TextID" Type="string">5406</Single>
+			<Single Name="TextDefault" Type="string">DURCHGÄNGE</Single>
+			<List Name="LanguageTexts" Type="System.Collections.ArrayList" />
+		</Single>
+		<Single Type="{53da1be7-ad25-47c3-b0e8-e26286dad2e0}" Method="IArchivable">
+			<Single Name="TextID" Type="string">5407</Single>
+			<Single Name="TextDefault" Type="string">TÜREN</Single>
+			<List Name="LanguageTexts" Type="System.Collections.ArrayList" />
+		</Single>
+		<Single Type="{53da1be7-ad25-47c3-b0e8-e26286dad2e0}" Method="IArchivable">
+			<Single Name="TextID" Type="string">5408</Single>
+			<Single Name="TextDefault" Type="string">NOT-HALT AUSGELÖST</Single>
+			<List Name="LanguageTexts" Type="System.Collections.ArrayList" />
+		</Single>
+		<Single Type="{53da1be7-ad25-47c3-b0e8-e26286dad2e0}" Method="IArchivable">
+			<Single Name="TextID" Type="string">5409</Single>
+			<Single Name="TextDefault" Type="string">NOT-HALT OK</Single>
+			<List Name="LanguageTexts" Type="System.Collections.ArrayList" />
+		</Single>
+		<Single Type="{53da1be7-ad25-47c3-b0e8-e26286dad2e0}" Method="IArchivable">
+			<Single Name="TextID" Type="string">5410</Single>
+			<Single Name="TextDefault" Type="string">Anlegetisch 201/205 &gt; Eckübergabe 204 &gt; Drehstation 207 &gt; Shuttle 101 &gt; Speicher &gt; Shuttle 102 &gt; Fächerwagen</Single>
+			<List Name="LanguageTexts" Type="System.Collections.ArrayList" />
+		</Single>
+		<Single Type="{53da1be7-ad25-47c3-b0e8-e26286dad2e0}" Method="IArchivable">
+			<Single Name="TextID" Type="string">5411</Single>
+			<Single Name="TextDefault" Type="string">Taster (weiß) = Tippbetrieb solange gedrückt   |   Schalter (blau hinterlegt wenn EIN) = Ein/Aus   |   Gesperrt = grau</Single>
+			<List Name="LanguageTexts" Type="System.Collections.ArrayList" />
+		</Single>
+		<Single Type="{53da1be7-ad25-47c3-b0e8-e26286dad2e0}" Method="IArchivable">
+			<Single Name="TextID" Type="string">5412</Single>
+			<Single Name="TextDefault" Type="string">Schließen</Single>
+			<List Name="LanguageTexts" Type="System.Collections.ArrayList" />
+		</Single>
+		<Single Type="{53da1be7-ad25-47c3-b0e8-e26286dad2e0}" Method="IArchivable">
+			<Single Name="TextID" Type="string">5413</Single>
+			<Single Name="TextDefault" Type="string">Abschrank.</Single>
+			<List Name="LanguageTexts" Type="System.Collections.ArrayList" />
+		</Single>
+		<Single Type="{53da1be7-ad25-47c3-b0e8-e26286dad2e0}" Method="IArchivable">
+			<Single Name="TextID" Type="string">5414</Single>
+			<Single Name="TextDefault" Type="string">+ Auf</Single>
+			<List Name="LanguageTexts" Type="System.Collections.ArrayList" />
+		</Single>
+		<Single Type="{53da1be7-ad25-47c3-b0e8-e26286dad2e0}" Method="IArchivable">
+			<Single Name="TextID" Type="string">5415</Single>
+			<Single Name="TextDefault" Type="string">- Ab</Single>
+			<List Name="LanguageTexts" Type="System.Collections.ArrayList" />
+		</Single>
+		<Single Type="{53da1be7-ad25-47c3-b0e8-e26286dad2e0}" Method="IArchivable">
+			<Single Name="TextID" Type="string">5416</Single>
+			<Single Name="TextDefault" Type="string">Vor &gt;&gt;</Single>
+			<List Name="LanguageTexts" Type="System.Collections.ArrayList" />
+		</Single>
+		<Single Type="{53da1be7-ad25-47c3-b0e8-e26286dad2e0}" Method="IArchivable">
+			<Single Name="TextID" Type="string">5417</Single>
+			<Single Name="TextDefault" Type="string">&lt;&lt; Zurück</Single>
+			<List Name="LanguageTexts" Type="System.Collections.ArrayList" />
+		</Single>
+		<Single Type="{53da1be7-ad25-47c3-b0e8-e26286dad2e0}" Method="IArchivable">
+			<Single Name="TextID" Type="string">5418</Single>
+			<Single Name="TextDefault" Type="string">Riemen</Single>
+			<List Name="LanguageTexts" Type="System.Collections.ArrayList" />
+		</Single>
+		<Single Type="{53da1be7-ad25-47c3-b0e8-e26286dad2e0}" Method="IArchivable">
+			<Single Name="TextID" Type="string">5419</Single>
+			<Single Name="TextDefault" Type="string">Ein / Aus</Single>
+			<List Name="LanguageTexts" Type="System.Collections.ArrayList" />
+		</Single>
+		<Single Type="{53da1be7-ad25-47c3-b0e8-e26286dad2e0}" Method="IArchivable">
+			<Single Name="TextID" Type="string">5420</Single>
+			<Single Name="TextDefault" Type="string">Gebläse</Single>
+			<List Name="LanguageTexts" Type="System.Collections.ArrayList" />
+		</Single>
+		<Single Type="{53da1be7-ad25-47c3-b0e8-e26286dad2e0}" Method="IArchivable">
+			<Single Name="TextID" Type="string">5421</Single>
+			<Single Name="TextDefault" Type="string">90°</Single>
+			<List Name="LanguageTexts" Type="System.Collections.ArrayList" />
+		</Single>
+		<Single Type="{53da1be7-ad25-47c3-b0e8-e26286dad2e0}" Method="IArchivable">
+			<Single Name="TextID" Type="string">5422</Single>
+			<Single Name="TextDefault" Type="string">84°</Single>
+			<List Name="LanguageTexts" Type="System.Collections.ArrayList" />
+		</Single>
+		<Single Type="{53da1be7-ad25-47c3-b0e8-e26286dad2e0}" Method="IArchivable">
+			<Single Name="TextID" Type="string">5423</Single>
+			<Single Name="TextDefault" Type="string">Ausfahren</Single>
+			<List Name="LanguageTexts" Type="System.Collections.ArrayList" />
+		</Single>
+		<Single Type="{53da1be7-ad25-47c3-b0e8-e26286dad2e0}" Method="IArchivable">
+			<Single Name="TextID" Type="string">5424</Single>
+			<Single Name="TextDefault" Type="string">Einfahren</Single>
+			<List Name="LanguageTexts" Type="System.Collections.ArrayList" />
+		</Single>
+		<Single Type="{53da1be7-ad25-47c3-b0e8-e26286dad2e0}" Method="IArchivable">
+			<Single Name="TextID" Type="string">5425</Single>
+			<Single Name="TextDefault" Type="string">Arretierung</Single>
+			<List Name="LanguageTexts" Type="System.Collections.ArrayList" />
+		</Single>
+		<Single Type="{53da1be7-ad25-47c3-b0e8-e26286dad2e0}" Method="IArchivable">
+			<Single Name="TextID" Type="string">5426</Single>
+			<Single Name="TextDefault" Type="string">270°</Single>
+			<List Name="LanguageTexts" Type="System.Collections.ArrayList" />
+		</Single>
+		<Single Type="{53da1be7-ad25-47c3-b0e8-e26286dad2e0}" Method="IArchivable">
+			<Single Name="TextID" Type="string">5427</Single>
+			<Single Name="TextDefault" Type="string">180°</Single>
+			<List Name="LanguageTexts" Type="System.Collections.ArrayList" />
+		</Single>
+		<Single Type="{53da1be7-ad25-47c3-b0e8-e26286dad2e0}" Method="IArchivable">
+			<Single Name="TextID" Type="string">5428</Single>
+			<Single Name="TextDefault" Type="string">0°</Single>
+			<List Name="LanguageTexts" Type="System.Collections.ArrayList" />
+		</Single>
+		<Single Type="{53da1be7-ad25-47c3-b0e8-e26286dad2e0}" Method="IArchivable">
+			<Single Name="TextID" Type="string">5429</Single>
+			<Single Name="TextDefault" Type="string">Senkrecht</Single>
+			<List Name="LanguageTexts" Type="System.Collections.ArrayList" />
+		</Single>
+		<Single Type="{53da1be7-ad25-47c3-b0e8-e26286dad2e0}" Method="IArchivable">
+			<Single Name="TextID" Type="string">5430</Single>
+			<Single Name="TextDefault" Type="string">Waagerecht</Single>
+			<List Name="LanguageTexts" Type="System.Collections.ArrayList" />
+		</Single>
+		<Single Type="{53da1be7-ad25-47c3-b0e8-e26286dad2e0}" Method="IArchivable">
+			<Single Name="TextID" Type="string">5431</Single>
+			<Single Name="TextDefault" Type="string">Heben</Single>
+			<List Name="LanguageTexts" Type="System.Collections.ArrayList" />
+		</Single>
+		<Single Type="{53da1be7-ad25-47c3-b0e8-e26286dad2e0}" Method="IArchivable">
+			<Single Name="TextID" Type="string">5432</Single>
+			<Single Name="TextDefault" Type="string">Senken</Single>
+			<List Name="LanguageTexts" Type="System.Collections.ArrayList" />
+		</Single>
+		<Single Type="{53da1be7-ad25-47c3-b0e8-e26286dad2e0}" Method="IArchivable">
+			<Single Name="TextID" Type="string">5433</Single>
+			<Single Name="TextDefault" Type="string">Hubrahmen</Single>
+			<List Name="LanguageTexts" Type="System.Collections.ArrayList" />
+		</Single>
+		<Single Type="{53da1be7-ad25-47c3-b0e8-e26286dad2e0}" Method="IArchivable">
+			<Single Name="TextID" Type="string">5434</Single>
+			<Single Name="TextDefault" Type="string">Riemen Y</Single>
+			<List Name="LanguageTexts" Type="System.Collections.ArrayList" />
+		</Single>
+		<Single Type="{53da1be7-ad25-47c3-b0e8-e26286dad2e0}" Method="IArchivable">
+			<Single Name="TextID" Type="string">5435</Single>
+			<Single Name="TextDefault" Type="string">Riemen X</Single>
+			<List Name="LanguageTexts" Type="System.Collections.ArrayList" />
+		</Single>
+		<Single Type="{53da1be7-ad25-47c3-b0e8-e26286dad2e0}" Method="IArchivable">
+			<Single Name="TextID" Type="string">5436</Single>
+			<Single Name="TextDefault" Type="string">Auf / Zu</Single>
+			<List Name="LanguageTexts" Type="System.Collections.ArrayList" />
+		</Single>
+		<Single Type="{53da1be7-ad25-47c3-b0e8-e26286dad2e0}" Method="IArchivable">
+			<Single Name="TextID" Type="string">5437</Single>
+			<Single Name="TextDefault" Type="string">Drosselkl.</Single>
+			<List Name="LanguageTexts" Type="System.Collections.ArrayList" />
+		</Single>
+		<Single Type="{53da1be7-ad25-47c3-b0e8-e26286dad2e0}" Method="IArchivable">
+			<Single Name="TextID" Type="string">5438</Single>
+			<Single Name="TextDefault" Type="string">Auf</Single>
+			<List Name="LanguageTexts" Type="System.Collections.ArrayList" />
+		</Single>
+		<Single Type="{53da1be7-ad25-47c3-b0e8-e26286dad2e0}" Method="IArchivable">
+			<Single Name="TextID" Type="string">5439</Single>
+			<Single Name="TextDefault" Type="string">Ab</Single>
+			<List Name="LanguageTexts" Type="System.Collections.ArrayList" />
+		</Single>
+		<Single Type="{53da1be7-ad25-47c3-b0e8-e26286dad2e0}" Method="IArchivable">
+			<Single Name="TextID" Type="string">5440</Single>
+			<Single Name="TextDefault" Type="string">SortJet  -  Handbetrieb 201 - 208</Single>
+			<List Name="LanguageTexts" Type="System.Collections.ArrayList" />
+		</Single>
+		<Single Type="{53da1be7-ad25-47c3-b0e8-e26286dad2e0}" Method="IArchivable">
+			<Single Name="TextID" Type="string">5441</Single>
+			<Single Name="TextDefault" Type="string">Hoch</Single>
+			<List Name="LanguageTexts" Type="System.Collections.ArrayList" />
+		</Single>
+		<Single Type="{53da1be7-ad25-47c3-b0e8-e26286dad2e0}" Method="IArchivable">
+			<Single Name="TextID" Type="string">5442</Single>
+			<Single Name="TextDefault" Type="string">Runter</Single>
+			<List Name="LanguageTexts" Type="System.Collections.ArrayList" />
+		</Single>
+		<Single Type="{53da1be7-ad25-47c3-b0e8-e26286dad2e0}" Method="IArchivable">
+			<Single Name="TextID" Type="string">5443</Single>
+			<Single Name="TextDefault" Type="string">Starten</Single>
+			<List Name="LanguageTexts" Type="System.Collections.ArrayList" />
+		</Single>
+		<Single Type="{53da1be7-ad25-47c3-b0e8-e26286dad2e0}" Method="IArchivable">
+			<Single Name="TextID" Type="string">5444</Single>
+			<Single Name="TextDefault" Type="string">Schmierung</Single>
+			<List Name="LanguageTexts" Type="System.Collections.ArrayList" />
+		</Single>
+		<Single Type="{53da1be7-ad25-47c3-b0e8-e26286dad2e0}" Method="IArchivable">
+			<Single Name="TextID" Type="string">5445</Single>
+			<Single Name="TextDefault" Type="string">+ Plus</Single>
+			<List Name="LanguageTexts" Type="System.Collections.ArrayList" />
+		</Single>
+		<Single Type="{53da1be7-ad25-47c3-b0e8-e26286dad2e0}" Method="IArchivable">
+			<Single Name="TextID" Type="string">5446</Single>
+			<Single Name="TextDefault" Type="string">- Minus</Single>
+			<List Name="LanguageTexts" Type="System.Collections.ArrayList" />
+		</Single>
+		<Single Type="{53da1be7-ad25-47c3-b0e8-e26286dad2e0}" Method="IArchivable">
+			<Single Name="TextID" Type="string">5447</Single>
+			<Single Name="TextDefault" Type="string">Luft ein</Single>
+			<List Name="LanguageTexts" Type="System.Collections.ArrayList" />
+		</Single>
+		<Single Type="{53da1be7-ad25-47c3-b0e8-e26286dad2e0}" Method="IArchivable">
+			<Single Name="TextID" Type="string">5448</Single>
+			<Single Name="TextDefault" Type="string">Abfr. Ausl.</Single>
+			<List Name="LanguageTexts" Type="System.Collections.ArrayList" />
+		</Single>
+		<Single Type="{53da1be7-ad25-47c3-b0e8-e26286dad2e0}" Method="IArchivable">
+			<Single Name="TextID" Type="string">5449</Single>
+			<Single Name="TextDefault" Type="string">Abfr. Einl.</Single>
+			<List Name="LanguageTexts" Type="System.Collections.ArrayList" />
+		</Single>
+		<Single Type="{53da1be7-ad25-47c3-b0e8-e26286dad2e0}" Method="IArchivable">
+			<Single Name="TextID" Type="string">5450</Single>
+			<Single Name="TextDefault" Type="string">Anheben</Single>
+			<List Name="LanguageTexts" Type="System.Collections.ArrayList" />
+		</Single>
+		<Single Type="{53da1be7-ad25-47c3-b0e8-e26286dad2e0}" Method="IArchivable">
+			<Single Name="TextID" Type="string">5451</Single>
+			<Single Name="TextDefault" Type="string">Riemen Hub</Single>
+			<List Name="LanguageTexts" Type="System.Collections.ArrayList" />
+		</Single>
+		<Single Type="{53da1be7-ad25-47c3-b0e8-e26286dad2e0}" Method="IArchivable">
+			<Single Name="TextID" Type="string">5452</Single>
+			<Single Name="TextDefault" Type="string">Rückhalter</Single>
+			<List Name="LanguageTexts" Type="System.Collections.ArrayList" />
+		</Single>
+		<Single Type="{53da1be7-ad25-47c3-b0e8-e26286dad2e0}" Method="IArchivable">
+			<Single Name="TextID" Type="string">5453</Single>
+			<Single Name="TextDefault" Type="string">29 mm</Single>
+			<List Name="LanguageTexts" Type="System.Collections.ArrayList" />
+		</Single>
+		<Single Type="{53da1be7-ad25-47c3-b0e8-e26286dad2e0}" Method="IArchivable">
+			<Single Name="TextID" Type="string">5454</Single>
+			<Single Name="TextDefault" Type="string">23 mm</Single>
+			<List Name="LanguageTexts" Type="System.Collections.ArrayList" />
+		</Single>
+		<Single Type="{53da1be7-ad25-47c3-b0e8-e26286dad2e0}" Method="IArchivable">
+			<Single Name="TextID" Type="string">5455</Single>
+			<Single Name="TextDefault" Type="string">16 mm</Single>
+			<List Name="LanguageTexts" Type="System.Collections.ArrayList" />
+		</Single>
+		<Single Type="{53da1be7-ad25-47c3-b0e8-e26286dad2e0}" Method="IArchivable">
+			<Single Name="TextID" Type="string">5456</Single>
+			<Single Name="TextDefault" Type="string">Zange</Single>
+			<List Name="LanguageTexts" Type="System.Collections.ArrayList" />
+		</Single>
+		<Single Type="{53da1be7-ad25-47c3-b0e8-e26286dad2e0}" Method="IArchivable">
+			<Single Name="TextID" Type="string">5457</Single>
+			<Single Name="TextDefault" Type="string">Gr.-Achse</Single>
+			<List Name="LanguageTexts" Type="System.Collections.ArrayList" />
+		</Single>
+		<Single Type="{53da1be7-ad25-47c3-b0e8-e26286dad2e0}" Method="IArchivable">
+			<Single Name="TextID" Type="string">5458</Single>
+			<Single Name="TextDefault" Type="string">Öffnung</Single>
+			<List Name="LanguageTexts" Type="System.Collections.ArrayList" />
+		</Single>
+		<Single Type="{53da1be7-ad25-47c3-b0e8-e26286dad2e0}" Method="IArchivable">
+			<Single Name="TextID" Type="string">5459</Single>
+			<Single Name="TextDefault" Type="string">SortJet  -  Handbetrieb Speicher</Single>
+			<List Name="LanguageTexts" Type="System.Collections.ArrayList" />
+		</Single>
+		<Single Type="{53da1be7-ad25-47c3-b0e8-e26286dad2e0}" Method="IArchivable">
+			<Single Name="TextID" Type="string">5460</Single>
+			<Single Name="TextDefault" Type="string">Achse wählen   (blau = gewählt, rot = Fehler, orange = nicht referenziert)</Single>
+			<List Name="LanguageTexts" Type="System.Collections.ArrayList" />
+		</Single>
+		<Single Type="{53da1be7-ad25-47c3-b0e8-e26286dad2e0}" Method="IArchivable">
+			<Single Name="TextID" Type="string">5461</Single>
+			<Single Name="TextDefault" Type="string">Liste löschen</Single>
+			<List Name="LanguageTexts" Type="System.Collections.ArrayList" />
+		</Single>
+		<Single Type="{53da1be7-ad25-47c3-b0e8-e26286dad2e0}" Method="IArchivable">
+			<Single Name="TextID" Type="string">5462</Single>
+			<Single Name="TextDefault" Type="string">NC-Fehlerliste</Single>
+			<List Name="LanguageTexts" Type="System.Collections.ArrayList" />
+		</Single>
+		<Single Type="{53da1be7-ad25-47c3-b0e8-e26286dad2e0}" Method="IArchivable">
+			<Single Name="TextID" Type="string">5463</Single>
+			<Single Name="TextDefault" Type="string">Invertiert</Single>
+			<List Name="LanguageTexts" Type="System.Collections.ArrayList" />
+		</Single>
+		<Single Type="{53da1be7-ad25-47c3-b0e8-e26286dad2e0}" Method="IArchivable">
+			<Single Name="TextID" Type="string">5464</Single>
+			<Single Name="TextDefault" Type="string">Koppeln</Single>
+			<List Name="LanguageTexts" Type="System.Collections.ArrayList" />
+		</Single>
+		<Single Type="{53da1be7-ad25-47c3-b0e8-e26286dad2e0}" Method="IArchivable">
+			<Single Name="TextID" Type="string">5465</Single>
+			<Single Name="TextDefault" Type="string">Master-Achse</Single>
+			<List Name="LanguageTexts" Type="System.Collections.ArrayList" />
+		</Single>
+		<Single Type="{53da1be7-ad25-47c3-b0e8-e26286dad2e0}" Method="IArchivable">
+			<Single Name="TextID" Type="string">5466</Single>
+			<Single Name="TextDefault" Type="string">Master / Slave</Single>
+			<List Name="LanguageTexts" Type="System.Collections.ArrayList" />
+		</Single>
+		<Single Type="{53da1be7-ad25-47c3-b0e8-e26286dad2e0}" Method="IArchivable">
+			<Single Name="TextID" Type="string">5467</Single>
+			<Single Name="TextDefault" Type="string">Start</Single>
+			<List Name="LanguageTexts" Type="System.Collections.ArrayList" />
+		</Single>
+		<Single Type="{53da1be7-ad25-47c3-b0e8-e26286dad2e0}" Method="IArchivable">
+			<Single Name="TextID" Type="string">5468</Single>
+			<Single Name="TextDefault" Type="string">Vorab-Sensor</Single>
+			<List Name="LanguageTexts" Type="System.Collections.ArrayList" />
+		</Single>
+		<Single Type="{53da1be7-ad25-47c3-b0e8-e26286dad2e0}" Method="IArchivable">
+			<Single Name="TextID" Type="string">5469</Single>
+			<Single Name="TextDefault" Type="string">Gegenrichtung</Single>
+			<List Name="LanguageTexts" Type="System.Collections.ArrayList" />
+		</Single>
+		<Single Type="{53da1be7-ad25-47c3-b0e8-e26286dad2e0}" Method="IArchivable">
+			<Single Name="TextID" Type="string">5470</Single>
+			<Single Name="TextDefault" Type="string">Scheibenmessung</Single>
+			<List Name="LanguageTexts" Type="System.Collections.ArrayList" />
+		</Single>
+		<Single Type="{53da1be7-ad25-47c3-b0e8-e26286dad2e0}" Method="IArchivable">
+			<Single Name="TextID" Type="string">5471</Single>
+			<Single Name="TextDefault" Type="string">S4</Single>
+			<List Name="LanguageTexts" Type="System.Collections.ArrayList" />
+		</Single>
+		<Single Type="{53da1be7-ad25-47c3-b0e8-e26286dad2e0}" Method="IArchivable">
+			<Single Name="TextID" Type="string">5472</Single>
+			<Single Name="TextDefault" Type="string">S3</Single>
+			<List Name="LanguageTexts" Type="System.Collections.ArrayList" />
+		</Single>
+		<Single Type="{53da1be7-ad25-47c3-b0e8-e26286dad2e0}" Method="IArchivable">
+			<Single Name="TextID" Type="string">5473</Single>
+			<Single Name="TextDefault" Type="string">S2</Single>
+			<List Name="LanguageTexts" Type="System.Collections.ArrayList" />
+		</Single>
+		<Single Type="{53da1be7-ad25-47c3-b0e8-e26286dad2e0}" Method="IArchivable">
+			<Single Name="TextID" Type="string">5474</Single>
+			<Single Name="TextDefault" Type="string">S1</Single>
+			<List Name="LanguageTexts" Type="System.Collections.ArrayList" />
+		</Single>
+		<Single Type="{53da1be7-ad25-47c3-b0e8-e26286dad2e0}" Method="IArchivable">
+			<Single Name="TextID" Type="string">5475</Single>
+			<Single Name="TextDefault" Type="string">Sensoren</Single>
+			<List Name="LanguageTexts" Type="System.Collections.ArrayList" />
+		</Single>
+		<Single Type="{53da1be7-ad25-47c3-b0e8-e26286dad2e0}" Method="IArchivable">
+			<Single Name="TextID" Type="string">5476</Single>
+			<Single Name="TextDefault" Type="string">fallend</Single>
+			<List Name="LanguageTexts" Type="System.Collections.ArrayList" />
+		</Single>
+		<Single Type="{53da1be7-ad25-47c3-b0e8-e26286dad2e0}" Method="IArchivable">
+			<Single Name="TextID" Type="string">5477</Single>
+			<Single Name="TextDefault" Type="string">steigend</Single>
+			<List Name="LanguageTexts" Type="System.Collections.ArrayList" />
+		</Single>
+		<Single Type="{53da1be7-ad25-47c3-b0e8-e26286dad2e0}" Method="IArchivable">
+			<Single Name="TextID" Type="string">5478</Single>
+			<Single Name="TextDefault" Type="string">Flanke</Single>
+			<List Name="LanguageTexts" Type="System.Collections.ArrayList" />
+		</Single>
+		<Single Type="{53da1be7-ad25-47c3-b0e8-e26286dad2e0}" Method="IArchivable">
+			<Single Name="TextID" Type="string">5479</Single>
+			<Single Name="TextDefault" Type="string">negativ</Single>
+			<List Name="LanguageTexts" Type="System.Collections.ArrayList" />
+		</Single>
+		<Single Type="{53da1be7-ad25-47c3-b0e8-e26286dad2e0}" Method="IArchivable">
+			<Single Name="TextID" Type="string">5480</Single>
+			<Single Name="TextDefault" Type="string">positiv</Single>
+			<List Name="LanguageTexts" Type="System.Collections.ArrayList" />
+		</Single>
+		<Single Type="{53da1be7-ad25-47c3-b0e8-e26286dad2e0}" Method="IArchivable">
+			<Single Name="TextID" Type="string">5481</Single>
+			<Single Name="TextDefault" Type="string">Richtung</Single>
+			<List Name="LanguageTexts" Type="System.Collections.ArrayList" />
+		</Single>
+		<Single Type="{53da1be7-ad25-47c3-b0e8-e26286dad2e0}" Method="IArchivable">
+			<Single Name="TextID" Type="string">5482</Single>
+			<Single Name="TextDefault" Type="string">Restweg</Single>
+			<List Name="LanguageTexts" Type="System.Collections.ArrayList" />
+		</Single>
+		<Single Type="{53da1be7-ad25-47c3-b0e8-e26286dad2e0}" Method="IArchivable">
+			<Single Name="TextID" Type="string">5483</Single>
+			<Single Name="TextDefault" Type="string">Relativ</Single>
+			<List Name="LanguageTexts" Type="System.Collections.ArrayList" />
+		</Single>
+		<Single Type="{53da1be7-ad25-47c3-b0e8-e26286dad2e0}" Method="IArchivable">
+			<Single Name="TextID" Type="string">5484</Single>
+			<Single Name="TextDefault" Type="string">Absolut</Single>
+			<List Name="LanguageTexts" Type="System.Collections.ArrayList" />
+		</Single>
+		<Single Type="{53da1be7-ad25-47c3-b0e8-e26286dad2e0}" Method="IArchivable">
+			<Single Name="TextID" Type="string">5485</Single>
+			<Single Name="TextDefault" Type="string">- Hand</Single>
+			<List Name="LanguageTexts" Type="System.Collections.ArrayList" />
+		</Single>
+		<Single Type="{53da1be7-ad25-47c3-b0e8-e26286dad2e0}" Method="IArchivable">
+			<Single Name="TextID" Type="string">5486</Single>
+			<Single Name="TextDefault" Type="string">Fahren</Single>
+			<List Name="LanguageTexts" Type="System.Collections.ArrayList" />
+		</Single>
+		<Single Type="{53da1be7-ad25-47c3-b0e8-e26286dad2e0}" Method="IArchivable">
+			<Single Name="TextID" Type="string">5487</Single>
+			<Single Name="TextDefault" Type="string">+</Single>
+			<List Name="LanguageTexts" Type="System.Collections.ArrayList" />
+		</Single>
+		<Single Type="{53da1be7-ad25-47c3-b0e8-e26286dad2e0}" Method="IArchivable">
+			<Single Name="TextID" Type="string">5488</Single>
+			<Single Name="TextDefault" Type="string">-</Single>
+			<List Name="LanguageTexts" Type="System.Collections.ArrayList" />
+		</Single>
+		<Single Type="{53da1be7-ad25-47c3-b0e8-e26286dad2e0}" Method="IArchivable">
+			<Single Name="TextID" Type="string">5489</Single>
+			<Single Name="TextDefault" Type="string">übernehmen</Single>
+			<List Name="LanguageTexts" Type="System.Collections.ArrayList" />
+		</Single>
+		<Single Type="{53da1be7-ad25-47c3-b0e8-e26286dad2e0}" Method="IArchivable">
+			<Single Name="TextID" Type="string">5490</Single>
+			<Single Name="TextDefault" Type="string">100</Single>
+			<List Name="LanguageTexts" Type="System.Collections.ArrayList" />
+		</Single>
+		<Single Type="{53da1be7-ad25-47c3-b0e8-e26286dad2e0}" Method="IArchivable">
+			<Single Name="TextID" Type="string">5491</Single>
+			<Single Name="TextDefault" Type="string">90</Single>
+			<List Name="LanguageTexts" Type="System.Collections.ArrayList" />
+		</Single>
+		<Single Type="{53da1be7-ad25-47c3-b0e8-e26286dad2e0}" Method="IArchivable">
+			<Single Name="TextID" Type="string">5492</Single>
+			<Single Name="TextDefault" Type="string">80</Single>
+			<List Name="LanguageTexts" Type="System.Collections.ArrayList" />
+		</Single>
+		<Single Type="{53da1be7-ad25-47c3-b0e8-e26286dad2e0}" Method="IArchivable">
+			<Single Name="TextID" Type="string">5493</Single>
+			<Single Name="TextDefault" Type="string">70</Single>
+			<List Name="LanguageTexts" Type="System.Collections.ArrayList" />
+		</Single>
+		<Single Type="{53da1be7-ad25-47c3-b0e8-e26286dad2e0}" Method="IArchivable">
+			<Single Name="TextID" Type="string">5494</Single>
+			<Single Name="TextDefault" Type="string">60</Single>
+			<List Name="LanguageTexts" Type="System.Collections.ArrayList" />
+		</Single>
+		<Single Type="{53da1be7-ad25-47c3-b0e8-e26286dad2e0}" Method="IArchivable">
+			<Single Name="TextID" Type="string">5495</Single>
+			<Single Name="TextDefault" Type="string">50</Single>
+			<List Name="LanguageTexts" Type="System.Collections.ArrayList" />
+		</Single>
+		<Single Type="{53da1be7-ad25-47c3-b0e8-e26286dad2e0}" Method="IArchivable">
+			<Single Name="TextID" Type="string">5496</Single>
+			<Single Name="TextDefault" Type="string">40</Single>
+			<List Name="LanguageTexts" Type="System.Collections.ArrayList" />
+		</Single>
+		<Single Type="{53da1be7-ad25-47c3-b0e8-e26286dad2e0}" Method="IArchivable">
+			<Single Name="TextID" Type="string">5497</Single>
+			<Single Name="TextDefault" Type="string">Override</Single>
+			<List Name="LanguageTexts" Type="System.Collections.ArrayList" />
+		</Single>
+		<Single Type="{53da1be7-ad25-47c3-b0e8-e26286dad2e0}" Method="IArchivable">
+			<Single Name="TextID" Type="string">5498</Single>
+			<Single Name="TextDefault" Type="string">Ziel / Weg</Single>
+			<List Name="LanguageTexts" Type="System.Collections.ArrayList" />
+		</Single>
+		<Single Type="{53da1be7-ad25-47c3-b0e8-e26286dad2e0}" Method="IArchivable">
+			<Single Name="TextID" Type="string">5499</Single>
+			<Single Name="TextDefault" Type="string">Geschwindigkeit</Single>
+			<List Name="LanguageTexts" Type="System.Collections.ArrayList" />
+		</Single>
+		<Single Type="{53da1be7-ad25-47c3-b0e8-e26286dad2e0}" Method="IArchivable">
+			<Single Name="TextID" Type="string">5500</Single>
+			<Single Name="TextDefault" Type="string">Fahrparameter</Single>
+			<List Name="LanguageTexts" Type="System.Collections.ArrayList" />
+		</Single>
+		<Single Type="{53da1be7-ad25-47c3-b0e8-e26286dad2e0}" Method="IArchivable">
+			<Single Name="TextID" Type="string">5501</Single>
+			<Single Name="TextDefault" Type="string">Absolut setzen</Single>
+			<List Name="LanguageTexts" Type="System.Collections.ArrayList" />
+		</Single>
+		<Single Type="{53da1be7-ad25-47c3-b0e8-e26286dad2e0}" Method="IArchivable">
+			<Single Name="TextID" Type="string">5502</Single>
+			<Single Name="TextDefault" Type="string">STOPP</Single>
+			<List Name="LanguageTexts" Type="System.Collections.ArrayList" />
+		</Single>
+		<Single Type="{53da1be7-ad25-47c3-b0e8-e26286dad2e0}" Method="IArchivable">
+			<Single Name="TextID" Type="string">5503</Single>
+			<Single Name="TextDefault" Type="string">Bremse lösen</Single>
+			<List Name="LanguageTexts" Type="System.Collections.ArrayList" />
+		</Single>
+		<Single Type="{53da1be7-ad25-47c3-b0e8-e26286dad2e0}" Method="IArchivable">
+			<Single Name="TextID" Type="string">5504</Single>
+			<Single Name="TextDefault" Type="string">Freigabe erzwingen</Single>
+			<List Name="LanguageTexts" Type="System.Collections.ArrayList" />
+		</Single>
+		<Single Type="{53da1be7-ad25-47c3-b0e8-e26286dad2e0}" Method="IArchivable">
+			<Single Name="TextID" Type="string">5505</Single>
+			<Single Name="TextDefault" Type="string">Grundfunktionen</Single>
+			<List Name="LanguageTexts" Type="System.Collections.ArrayList" />
+		</Single>
+		<Single Type="{53da1be7-ad25-47c3-b0e8-e26286dad2e0}" Method="IArchivable">
+			<Single Name="TextID" Type="string">5506</Single>
+			<Single Name="TextDefault" Type="string">E°ConSet Rampenzeit</Single>
+			<List Name="LanguageTexts" Type="System.Collections.ArrayList" />
+		</Single>
+		<Single Type="{53da1be7-ad25-47c3-b0e8-e26286dad2e0}" Method="IArchivable">
+			<Single Name="TextID" Type="string">5507</Single>
+			<Single Name="TextDefault" Type="string">E°ConSet v / a / d</Single>
+			<List Name="LanguageTexts" Type="System.Collections.ArrayList" />
+		</Single>
+		<Single Type="{53da1be7-ad25-47c3-b0e8-e26286dad2e0}" Method="IArchivable">
+			<Single Name="TextID" Type="string">5508</Single>
+			<Single Name="TextDefault" Type="string">MK max. Ruckzeit</Single>
+			<List Name="LanguageTexts" Type="System.Collections.ArrayList" />
+		</Single>
+		<Single Type="{53da1be7-ad25-47c3-b0e8-e26286dad2e0}" Method="IArchivable">
+			<Single Name="TextID" Type="string">5509</Single>
+			<Single Name="TextDefault" Type="string">MK max. Beschl./Verz.</Single>
+			<List Name="LanguageTexts" Type="System.Collections.ArrayList" />
+		</Single>
+		<Single Type="{53da1be7-ad25-47c3-b0e8-e26286dad2e0}" Method="IArchivable">
+			<Single Name="TextID" Type="string">5510</Single>
+			<Single Name="TextDefault" Type="string">MK max. Geschw.</Single>
+			<List Name="LanguageTexts" Type="System.Collections.ArrayList" />
+		</Single>
+		<Single Type="{53da1be7-ad25-47c3-b0e8-e26286dad2e0}" Method="IArchivable">
+			<Single Name="TextID" Type="string">5511</Single>
+			<Single Name="TextDefault" Type="string">MK SW-Endschalter</Single>
+			<List Name="LanguageTexts" Type="System.Collections.ArrayList" />
+		</Single>
+		<Single Type="{53da1be7-ad25-47c3-b0e8-e26286dad2e0}" Method="IArchivable">
+			<Single Name="TextID" Type="string">5512</Single>
+			<Single Name="TextDefault" Type="string">Verfahrbereich aktiv</Single>
+			<List Name="LanguageTexts" Type="System.Collections.ArrayList" />
+		</Single>
+		<Single Type="{53da1be7-ad25-47c3-b0e8-e26286dad2e0}" Method="IArchivable">
+			<Single Name="TextID" Type="string">5513</Single>
+			<Single Name="TextDefault" Type="string">Messtaster 2  + / -</Single>
+			<List Name="LanguageTexts" Type="System.Collections.ArrayList" />
+		</Single>
+		<Single Type="{53da1be7-ad25-47c3-b0e8-e26286dad2e0}" Method="IArchivable">
+			<Single Name="TextID" Type="string">5514</Single>
+			<Single Name="TextDefault" Type="string">Messtaster 1  + / -</Single>
+			<List Name="LanguageTexts" Type="System.Collections.ArrayList" />
+		</Single>
+		<Single Type="{53da1be7-ad25-47c3-b0e8-e26286dad2e0}" Method="IArchivable">
+			<Single Name="TextID" Type="string">5515</Single>
+			<Single Name="TextDefault" Type="string">Messtaster-Funktion</Single>
+			<List Name="LanguageTexts" Type="System.Collections.ArrayList" />
+		</Single>
+		<Single Type="{53da1be7-ad25-47c3-b0e8-e26286dad2e0}" Method="IArchivable">
+			<Single Name="TextID" Type="string">5516</Single>
+			<Single Name="TextDefault" Type="string">Referenzbit S-0-0277</Single>
+			<List Name="LanguageTexts" Type="System.Collections.ArrayList" />
+		</Single>
+		<Single Type="{53da1be7-ad25-47c3-b0e8-e26286dad2e0}" Method="IArchivable">
+			<Single Name="TextID" Type="string">5517</Single>
+			<Single Name="TextDefault" Type="string">Diagnose</Single>
+			<List Name="LanguageTexts" Type="System.Collections.ArrayList" />
+		</Single>
+		<Single Type="{53da1be7-ad25-47c3-b0e8-e26286dad2e0}" Method="IArchivable">
+			<Single Name="TextID" Type="string">5518</Single>
+			<Single Name="TextDefault" Type="string">Master/Slave</Single>
+			<List Name="LanguageTexts" Type="System.Collections.ArrayList" />
+		</Single>
+		<Single Type="{53da1be7-ad25-47c3-b0e8-e26286dad2e0}" Method="IArchivable">
+			<Single Name="TextID" Type="string">5519</Single>
+			<Single Name="TextDefault" Type="string">Langsamfahrt</Single>
+			<List Name="LanguageTexts" Type="System.Collections.ArrayList" />
+		</Single>
+		<Single Type="{53da1be7-ad25-47c3-b0e8-e26286dad2e0}" Method="IArchivable">
+			<Single Name="TextID" Type="string">5520</Single>
+			<Single Name="TextDefault" Type="string">Versorgung</Single>
+			<List Name="LanguageTexts" Type="System.Collections.ArrayList" />
+		</Single>
+		<Single Type="{53da1be7-ad25-47c3-b0e8-e26286dad2e0}" Method="IArchivable">
+			<Single Name="TextID" Type="string">5521</Single>
+			<Single Name="TextDefault" Type="string">Bremse</Single>
+			<List Name="LanguageTexts" Type="System.Collections.ArrayList" />
+		</Single>
+		<Single Type="{53da1be7-ad25-47c3-b0e8-e26286dad2e0}" Method="IArchivable">
+			<Single Name="TextID" Type="string">5522</Single>
+			<Single Name="TextDefault" Type="string">Endschalter</Single>
+			<List Name="LanguageTexts" Type="System.Collections.ArrayList" />
+		</Single>
+		<Single Type="{53da1be7-ad25-47c3-b0e8-e26286dad2e0}" Method="IArchivable">
+			<Single Name="TextID" Type="string">5523</Single>
+			<Single Name="TextDefault" Type="string">Ist-Geschwindigkeit</Single>
+			<List Name="LanguageTexts" Type="System.Collections.ArrayList" />
+		</Single>
+		<Single Type="{53da1be7-ad25-47c3-b0e8-e26286dad2e0}" Method="IArchivable">
+			<Single Name="TextID" Type="string">5524</Single>
+			<Single Name="TextDefault" Type="string">Ist-Position</Single>
+			<List Name="LanguageTexts" Type="System.Collections.ArrayList" />
+		</Single>
+		<Single Type="{53da1be7-ad25-47c3-b0e8-e26286dad2e0}" Method="IArchivable">
+			<Single Name="TextID" Type="string">5525</Single>
+			<Single Name="TextDefault" Type="string">Bewegung</Single>
+			<List Name="LanguageTexts" Type="System.Collections.ArrayList" />
+		</Single>
+		<Single Type="{53da1be7-ad25-47c3-b0e8-e26286dad2e0}" Method="IArchivable">
+			<Single Name="TextID" Type="string">5526</Single>
+			<Single Name="TextDefault" Type="string">Regler bereit</Single>
+			<List Name="LanguageTexts" Type="System.Collections.ArrayList" />
+		</Single>
+		<Single Type="{53da1be7-ad25-47c3-b0e8-e26286dad2e0}" Method="IArchivable">
+			<Single Name="TextID" Type="string">5527</Single>
+			<Single Name="TextDefault" Type="string">Angefordert</Single>
+			<List Name="LanguageTexts" Type="System.Collections.ArrayList" />
+		</Single>
+		<Single Type="{53da1be7-ad25-47c3-b0e8-e26286dad2e0}" Method="IArchivable">
+			<Single Name="TextID" Type="string">5528</Single>
+			<Single Name="TextDefault" Type="string">Betriebsart aktiv</Single>
+			<List Name="LanguageTexts" Type="System.Collections.ArrayList" />
+		</Single>
+		<Single Type="{53da1be7-ad25-47c3-b0e8-e26286dad2e0}" Method="IArchivable">
+			<Single Name="TextID" Type="string">5529</Single>
+			<Single Name="TextDefault" Type="string">Achszustand</Single>
+			<List Name="LanguageTexts" Type="System.Collections.ArrayList" />
+		</Single>
+		<Single Type="{53da1be7-ad25-47c3-b0e8-e26286dad2e0}" Method="IArchivable">
+			<Single Name="TextID" Type="string">5530</Single>
+			<Single Name="TextDefault" Type="string">Liste</Single>
+			<List Name="LanguageTexts" Type="System.Collections.ArrayList" />
+		</Single>
+		<Single Type="{53da1be7-ad25-47c3-b0e8-e26286dad2e0}" Method="IArchivable">
+			<Single Name="TextID" Type="string">5531</Single>
+			<Single Name="TextDefault" Type="string">&gt;</Single>
+			<List Name="LanguageTexts" Type="System.Collections.ArrayList" />
+		</Single>
+		<Single Type="{53da1be7-ad25-47c3-b0e8-e26286dad2e0}" Method="IArchivable">
+			<Single Name="TextID" Type="string">5532</Single>
+			<Single Name="TextDefault" Type="string">&lt;</Single>
+			<List Name="LanguageTexts" Type="System.Collections.ArrayList" />
+		</Single>
+		<Single Type="{53da1be7-ad25-47c3-b0e8-e26286dad2e0}" Method="IArchivable">
+			<Single Name="TextID" Type="string">5533</Single>
+			<Single Name="TextDefault" Type="string">Bedienung aktiv</Single>
+			<List Name="LanguageTexts" Type="System.Collections.ArrayList" />
+		</Single>
+		<Single Type="{53da1be7-ad25-47c3-b0e8-e26286dad2e0}" Method="IArchivable">
+			<Single Name="TextID" Type="string">5534</Single>
+			<Single Name="TextDefault" Type="string">Antriebe verfahren</Single>
+			<List Name="LanguageTexts" Type="System.Collections.ArrayList" />
+		</Single>
+		<Single Type="{53da1be7-ad25-47c3-b0e8-e26286dad2e0}" Method="IArchivable">
+			<Single Name="TextID" Type="string">5535</Single>
+			<Single Name="TextDefault" Type="string">Visu-Daten aktiv</Single>
+			<List Name="LanguageTexts" Type="System.Collections.ArrayList" />
+		</Single>
+		<Single Type="{53da1be7-ad25-47c3-b0e8-e26286dad2e0}" Method="IArchivable">
+			<Single Name="TextID" Type="string">5536</Single>
+			<Single Name="TextDefault" Type="string">FAHREN (solange gedrückt)</Single>
+			<List Name="LanguageTexts" Type="System.Collections.ArrayList" />
+		</Single>
+		<Single Type="{53da1be7-ad25-47c3-b0e8-e26286dad2e0}" Method="IArchivable">
+			<Single Name="TextID" Type="string">5537</Single>
+			<Single Name="TextDefault" Type="string">Sensoren Wand 2</Single>
+			<List Name="LanguageTexts" Type="System.Collections.ArrayList" />
+		</Single>
+		<Single Type="{53da1be7-ad25-47c3-b0e8-e26286dad2e0}" Method="IArchivable">
+			<Single Name="TextID" Type="string">5538</Single>
+			<Single Name="TextDefault" Type="string">Sensoren Wand 1</Single>
+			<List Name="LanguageTexts" Type="System.Collections.ArrayList" />
+		</Single>
+		<Single Type="{53da1be7-ad25-47c3-b0e8-e26286dad2e0}" Method="IArchivable">
+			<Single Name="TextID" Type="string">5539</Single>
+			<Single Name="TextDefault" Type="string">Y-Riemen</Single>
+			<List Name="LanguageTexts" Type="System.Collections.ArrayList" />
+		</Single>
+		<Single Type="{53da1be7-ad25-47c3-b0e8-e26286dad2e0}" Method="IArchivable">
+			<Single Name="TextID" Type="string">5540</Single>
+			<Single Name="TextDefault" Type="string">STATION 2</Single>
+			<List Name="LanguageTexts" Type="System.Collections.ArrayList" />
+		</Single>
+		<Single Type="{53da1be7-ad25-47c3-b0e8-e26286dad2e0}" Method="IArchivable">
+			<Single Name="TextID" Type="string">5541</Single>
+			<Single Name="TextDefault" Type="string">STATION 1</Single>
+			<List Name="LanguageTexts" Type="System.Collections.ArrayList" />
+		</Single>
+		<Single Type="{53da1be7-ad25-47c3-b0e8-e26286dad2e0}" Method="IArchivable">
+			<Single Name="TextID" Type="string">5542</Single>
+			<Single Name="TextDefault" Type="string">ZWEI STATIONEN GLEICHZEITIG FAHREN</Single>
+			<List Name="LanguageTexts" Type="System.Collections.ArrayList" />
+		</Single>
+		<Single Type="{53da1be7-ad25-47c3-b0e8-e26286dad2e0}" Method="IArchivable">
+			<Single Name="TextID" Type="string">5543</Single>
+			<Single Name="TextDefault" Type="string">SCHRITTKETTEN-LOGGER   (Zeile 0 = neuester Schritt)</Single>
+			<List Name="LanguageTexts" Type="System.Collections.ArrayList" />
+		</Single>
+		<Single Type="{53da1be7-ad25-47c3-b0e8-e26286dad2e0}" Method="IArchivable">
+			<Single Name="TextID" Type="string">5544</Single>
+			<Single Name="TextDefault" Type="string">SICHERHEITSKREISE</Single>
+			<List Name="LanguageTexts" Type="System.Collections.ArrayList" />
+		</Single>
+		<Single Type="{53da1be7-ad25-47c3-b0e8-e26286dad2e0}" Method="IArchivable">
+			<Single Name="TextID" Type="string">5545</Single>
+			<Single Name="TextDefault" Type="string">NOT-HALT-FREIGABE SPS</Single>
+			<List Name="LanguageTexts" Type="System.Collections.ArrayList" />
+		</Single>
+		<Single Type="{53da1be7-ad25-47c3-b0e8-e26286dad2e0}" Method="IArchivable">
+			<Single Name="TextID" Type="string">5546</Single>
+			<Single Name="TextDefault" Type="string">FSOE / OPERATOR ACK.</Single>
+			<List Name="LanguageTexts" Type="System.Collections.ArrayList" />
+		</Single>
+		<Single Type="{53da1be7-ad25-47c3-b0e8-e26286dad2e0}" Method="IArchivable">
+			<Single Name="TextID" Type="string">5547</Single>
+			<Single Name="TextDefault" Type="string">EDM</Single>
+			<List Name="LanguageTexts" Type="System.Collections.ArrayList" />
+		</Single>
+		<Single Type="{53da1be7-ad25-47c3-b0e8-e26286dad2e0}" Method="IArchivable">
+			<Single Name="TextID" Type="string">5548</Single>
+			<Single Name="TextDefault" Type="string">NOT-HALT</Single>
+			<List Name="LanguageTexts" Type="System.Collections.ArrayList" />
+		</Single>
 	</List>
 	<List Name="Languages" Type="System.Collections.ArrayList" />
 	<Single Name="GuidInit" Type="System.Guid">e9061f21-786f-4af7-9144-45b4f578d3ec</Single>

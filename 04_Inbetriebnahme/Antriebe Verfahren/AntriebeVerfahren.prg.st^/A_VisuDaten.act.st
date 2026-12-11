@@ -20,11 +20,20 @@ sEinheitPos    := SEL( blRotativ, ' mm',    ' °' );
 sEinheitGeschw := SEL( blRotativ, ' mm/s',  ' °/s' );
 sEinheitBeschl := SEL( blRotativ, ' mm/s²', ' °/s²' );
 
-sAchsKopf := CONCAT( CONCAT( 'ID ', WORD_TO_STRING( wgAuswahlAchsID ) ), '   ' );
+// Texte ohne CONCAT: StringBuilder_FB schreibt direkt in den Zielstring
+fbSb.Init( ADR( sAchsKopf ), SIZEOF( sAchsKopf ) );
+fbSb.AddText( 'ID ' );
+fbSb.AddUDINT( wgAuswahlAchsID );
+fbSb.AddText( '   ' );
 IF ( stlAchse.slAchsname <> '' ) THEN
-  sAchsKopf := CONCAT( CONCAT( sAchsKopf, stlAchse.slAchsname ), SEL( blRotativ, '   (linear)', '   (rotativ)' ) );
+  fbSb.AddText( stlAchse.slAchsname );
+  IF ( blRotativ ) THEN
+    fbSb.AddText( '   (rotativ)' );
+  ELSE
+    fbSb.AddText( '   (linear)' );
+  END_IF
 ELSE
-  sAchsKopf := CONCAT( sAchsKopf, '(nicht vorhanden)' );
+  fbSb.AddText( '(nicht vorhanden)' );
 END_IF
 
 // 1 Achszustand
@@ -67,8 +76,11 @@ adwFarbe[6] := SEL( stlAchse.bpIstReferenziert, VISU_UEBERSICHT.cFARBE_ORANGE, V
 
 // 7 Fehler
 IF ( stlAchse.bpFehler ) THEN
-  asWert[7] := CONCAT( CONCAT( 'Baustein ', DWORD_TO_STRING( stlAchse.Antriebsfehler.wlBausteinFehlerNr ) ),
-                       CONCAT( ' / Antrieb ', DWORD_TO_STRING( stlAchse.Antriebsfehler.wlAntriebsFehler ) ) );
+  fbSb.Init( ADR( asWert[7] ), SIZEOF( asWert[7] ) );
+  fbSb.AddText( 'Baustein ' );
+  fbSb.AddUDINT( DWORD_TO_UDINT( stlAchse.Antriebsfehler.wlBausteinFehlerNr ) );
+  fbSb.AddText( ' / Antrieb ' );
+  fbSb.AddUDINT( DWORD_TO_UDINT( stlAchse.Antriebsfehler.wlAntriebsFehler ) );
   adwFarbe[7] := VISU_UEBERSICHT.cFARBE_ROT;
 ELSE
   asWert[7] := 'kein Fehler';           adwFarbe[7] := VISU_UEBERSICHT.cFARBE_GRUEN;
@@ -85,8 +97,12 @@ ELSE
 END_IF
 
 // 9 / 10 Ist-Position / Ist-Geschwindigkeit
-asWert[9]  := VisuAv_Zahl( rWert := stlAchse.rpIstPosition,        uiNachkomma := 2, sEinheit := sEinheitPos );
-asWert[10] := VisuAv_Zahl( rWert := stlAchse.rpIstGeschwindigkeit, uiNachkomma := 1, sEinheit := sEinheitGeschw );
+fbSb.Init( ADR( asWert[9] ), SIZEOF( asWert[9] ) );
+fbSb.AddFix( stlAchse.rpIstPosition, 2 );
+fbSb.AddText( sEinheitPos );
+fbSb.Init( ADR( asWert[10] ), SIZEOF( asWert[10] ) );
+fbSb.AddFix( stlAchse.rpIstGeschwindigkeit, 1 );
+fbSb.AddText( sEinheitGeschw );
 adwFarbe[9]  := VISU_UEBERSICHT.cFARBE_TEXT;
 adwFarbe[10] := VISU_UEBERSICHT.cFARBE_TEXT;
 
@@ -122,7 +138,9 @@ adwFarbe[14] := SEL( stlAchse.bpLangsamfahrenAktiv, VISU_UEBERSICHT.cFARBE_GRAU,
 
 // 15 Master/Slave
 IF ( stlAchse.bpAchseSychron ) THEN
-  asWert[15] := CONCAT( 'synchron zu ', WORD_TO_STRING( stlAchse.wpMaster ) );
+  fbSb.Init( ADR( asWert[15] ), SIZEOF( asWert[15] ) );
+  fbSb.AddText( 'synchron zu ' );
+  fbSb.AddUDINT( stlAchse.wpMaster );
   adwFarbe[15] := VISU_UEBERSICHT.cFARBE_GRUEN;
 ELSE
   asWert[15] := 'nicht gekoppelt';      adwFarbe[15] := VISU_UEBERSICHT.cFARBE_GRAU;
@@ -151,21 +169,32 @@ ELSE
 END_IF
 
 // 18 / 19 Messtaster-Positionen
-asWert[18] := CONCAT( CONCAT( VisuAv_Zahl( rWert := stlAchse.rpPositionMesstaster1Positiv, uiNachkomma := 2, sEinheit := '' ), '  /  ' ),
-                      VisuAv_Zahl( rWert := stlAchse.rpPositionMesstaster1Negativ, uiNachkomma := 2, sEinheit := sEinheitPos ) );
-asWert[19] := CONCAT( CONCAT( VisuAv_Zahl( rWert := stlAchse.rpPositionMesstaster2Positiv, uiNachkomma := 2, sEinheit := '' ), '  /  ' ),
-                      VisuAv_Zahl( rWert := stlAchse.rpPositionMesstaster2Negativ, uiNachkomma := 2, sEinheit := sEinheitPos ) );
+fbSb.Init( ADR( asWert[18] ), SIZEOF( asWert[18] ) );
+fbSb.AddFix( stlAchse.rpPositionMesstaster1Positiv, 2 );
+fbSb.AddText( '  /  ' );
+fbSb.AddFix( stlAchse.rpPositionMesstaster1Negativ, 2 );
+fbSb.AddText( sEinheitPos );
+fbSb.Init( ADR( asWert[19] ), SIZEOF( asWert[19] ) );
+fbSb.AddFix( stlAchse.rpPositionMesstaster2Positiv, 2 );
+fbSb.AddText( '  /  ' );
+fbSb.AddFix( stlAchse.rpPositionMesstaster2Negativ, 2 );
+fbSb.AddText( sEinheitPos );
 adwFarbe[18] := VISU_UEBERSICHT.cFARBE_TEXT;
 adwFarbe[19] := VISU_UEBERSICHT.cFARBE_TEXT;
 
 // 20 Scheibenmessung
 IF ( stlAchse.bpMessungOk ) THEN
-  asWert[20] := CONCAT( 'OK  ', VisuAv_Zahl( rWert := stlAchse.rpMessErgebnis, uiNachkomma := 2, sEinheit := sEinheitPos ) );
+  fbSb.Init( ADR( asWert[20] ), SIZEOF( asWert[20] ) );
+  fbSb.AddText( 'OK  ' );
+  fbSb.AddFix( stlAchse.rpMessErgebnis, 2 );
+  fbSb.AddText( sEinheitPos );
   adwFarbe[20] := VISU_UEBERSICHT.cFARBE_GRUEN;
 ELSIF ( stlAchse.bpMessungFehlerhaft ) THEN
   asWert[20] := 'fehlerhaft';           adwFarbe[20] := VISU_UEBERSICHT.cFARBE_ROT;
 ELSE
-  asWert[20] := VisuAv_Zahl( rWert := stlAchse.rpMessErgebnis, uiNachkomma := 2, sEinheit := sEinheitPos );
+  fbSb.Init( ADR( asWert[20] ), SIZEOF( asWert[20] ) );
+  fbSb.AddFix( stlAchse.rpMessErgebnis, 2 );
+  fbSb.AddText( sEinheitPos );
   adwFarbe[20] := VISU_UEBERSICHT.cFARBE_GRAU;
 END_IF
 
@@ -183,25 +212,40 @@ ELSE
 END_IF
 
 // 23 Verfahrbereich aktiv (Software-Endschalter inkl. externer Eingrenzung)
-asWert[23] := CONCAT( CONCAT( VisuAv_Zahl( rWert := stlAchse.rpMinPosition, uiNachkomma := 1, sEinheit := '' ), '  ...  ' ),
-                      VisuAv_Zahl( rWert := stlAchse.rpMaxPosition, uiNachkomma := 1, sEinheit := sEinheitPos ) );
+fbSb.Init( ADR( asWert[23] ), SIZEOF( asWert[23] ) );
+fbSb.AddFix( stlAchse.rpMinPosition, 1 );
+fbSb.AddText( '  ...  ' );
+fbSb.AddFix( stlAchse.rpMaxPosition, 1 );
+fbSb.AddText( sEinheitPos );
 
 // 24 Software-Endschalter aus der MK-Achskonfiguration (0 / 0 = nicht aktiv)
-asWert[24] := CONCAT( CONCAT( VisuAv_Zahl( rWert := LREAL_TO_REAL( stlAchse.l_ts_MKAxisConfig.lrSoftwareLimitNegative ), uiNachkomma := 1, sEinheit := '' ), '  ...  ' ),
-                      VisuAv_Zahl( rWert := LREAL_TO_REAL( stlAchse.l_ts_MKAxisConfig.lrSoftwareLimitPositive ), uiNachkomma := 1, sEinheit := sEinheitPos ) );
+fbSb.Init( ADR( asWert[24] ), SIZEOF( asWert[24] ) );
+fbSb.AddFix( LREAL_TO_REAL( stlAchse.l_ts_MKAxisConfig.lrSoftwareLimitNegative ), 1 );
+fbSb.AddText( '  ...  ' );
+fbSb.AddFix( LREAL_TO_REAL( stlAchse.l_ts_MKAxisConfig.lrSoftwareLimitPositive ), 1 );
+fbSb.AddText( sEinheitPos );
 
 // 25 .. 27 Grenzwerte aus der SPS-MK (AntriebsInformationen): rotativ zusaetzlich in U/min, linear in m/min
 IF ( __ISVALIDREF( stlAchse.ppAntriebsInformationen ) ) THEN
+  fbSb.Init( ADR( asWert[25] ), SIZEOF( asWert[25] ) );
+  fbSb.AddFix( stlAchse.ppAntriebsInformationen.rpMaxGeschwindigkeit, 0 );
+  fbSb.AddText( sEinheitGeschw );
+  fbSb.AddText( '  =  ' );
   IF ( blRotativ ) THEN
-    asWert[25] := CONCAT( CONCAT( VisuAv_Zahl( rWert := stlAchse.ppAntriebsInformationen.rpMaxGeschwindigkeit, uiNachkomma := 0, sEinheit := sEinheitGeschw ), '  =  ' ),
-                          VisuAv_Zahl( rWert := stlAchse.ppAntriebsInformationen.rpMaxGeschwindigkeit * 60.0 / 360.0, uiNachkomma := 1, sEinheit := ' U/min' ) );
+    fbSb.AddFix( stlAchse.ppAntriebsInformationen.rpMaxGeschwindigkeit * 60.0 / 360.0, 1 );
+    fbSb.AddText( ' U/min' );
   ELSE
-    asWert[25] := CONCAT( CONCAT( VisuAv_Zahl( rWert := stlAchse.ppAntriebsInformationen.rpMaxGeschwindigkeit, uiNachkomma := 0, sEinheit := sEinheitGeschw ), '  =  ' ),
-                          VisuAv_Zahl( rWert := stlAchse.ppAntriebsInformationen.rpMaxGeschwindigkeit * 60.0 / 1000.0, uiNachkomma := 1, sEinheit := ' m/min' ) );
+    fbSb.AddFix( stlAchse.ppAntriebsInformationen.rpMaxGeschwindigkeit * 60.0 / 1000.0, 1 );
+    fbSb.AddText( ' m/min' );
   END_IF
-  asWert[26] := CONCAT( CONCAT( VisuAv_Zahl( rWert := stlAchse.ppAntriebsInformationen.rpMaxBeschleunigung, uiNachkomma := 0, sEinheit := '' ), '  /  ' ),
-                        VisuAv_Zahl( rWert := stlAchse.ppAntriebsInformationen.rpMaxVerzoegerung, uiNachkomma := 0, sEinheit := sEinheitBeschl ) );
-  asWert[27] := VisuAv_Zahl( rWert := stlAchse.ppAntriebsInformationen.rpMaxRuckzeit, uiNachkomma := 0, sEinheit := ' ms' );
+  fbSb.Init( ADR( asWert[26] ), SIZEOF( asWert[26] ) );
+  fbSb.AddFix( stlAchse.ppAntriebsInformationen.rpMaxBeschleunigung, 0 );
+  fbSb.AddText( '  /  ' );
+  fbSb.AddFix( stlAchse.ppAntriebsInformationen.rpMaxVerzoegerung, 0 );
+  fbSb.AddText( sEinheitBeschl );
+  fbSb.Init( ADR( asWert[27] ), SIZEOF( asWert[27] ) );
+  fbSb.AddFix( stlAchse.ppAntriebsInformationen.rpMaxRuckzeit, 0 );
+  fbSb.AddText( ' ms' );
 ELSE
   asWert[25] := '-';
   asWert[26] := '-';
@@ -209,10 +253,15 @@ ELSE
 END_IF
 
 // 28 / 29 Grenzwerte aus der MK-Achskonfiguration (E°ConSet), begrenzen die Fahrwerte im Baustein
-asWert[28] := CONCAT( CONCAT( CONCAT( VisuAv_Zahl( rWert := stlAchse.l_ts_MKAxisConfig.rVelocity, uiNachkomma := 0, sEinheit := '' ), '  /  ' ),
-                              CONCAT( VisuAv_Zahl( rWert := stlAchse.l_ts_MKAxisConfig.rAcceleration, uiNachkomma := 0, sEinheit := '' ), '  /  ' ) ),
-                      VisuAv_Zahl( rWert := stlAchse.l_ts_MKAxisConfig.rDeceleration, uiNachkomma := 0, sEinheit := '' ) );
-asWert[29] := VisuAv_Zahl( rWert := stlAchse.l_ts_MKAxisConfig.rRampTime, uiNachkomma := 3, sEinheit := ' s' );
+fbSb.Init( ADR( asWert[28] ), SIZEOF( asWert[28] ) );
+fbSb.AddFix( stlAchse.l_ts_MKAxisConfig.rVelocity, 0 );
+fbSb.AddText( '  /  ' );
+fbSb.AddFix( stlAchse.l_ts_MKAxisConfig.rAcceleration, 0 );
+fbSb.AddText( '  /  ' );
+fbSb.AddFix( stlAchse.l_ts_MKAxisConfig.rDeceleration, 0 );
+fbSb.Init( ADR( asWert[29] ), SIZEOF( asWert[29] ) );
+fbSb.AddFix( stlAchse.l_ts_MKAxisConfig.rRampTime, 3 );
+fbSb.AddText( ' s' );
 
 FOR wlNcZeile := 23 TO 29 DO
   adwFarbe[wlNcZeile] := VISU_UEBERSICHT.cFARBE_TEXT;
@@ -226,7 +275,10 @@ IF ( blAuswahlOffen ) THEN
   FOR wlNcIndex := 0 TO 65 DO
     IF ( pgAntriebe[wlNcIndex].slAchsname <> '' ) THEN
       awlAuswahlId[wlAuswahlAnzahl] := wlNcIndex;
-      asAuswahl[wlAuswahlAnzahl]    := CONCAT( CONCAT( WORD_TO_STRING( wlNcIndex ), '   ' ), pgAntriebe[wlNcIndex].slAchsname );
+      fbSb.Init( ADR( asAuswahl[wlAuswahlAnzahl] ), SIZEOF( asAuswahl[wlAuswahlAnzahl] ) );
+      fbSb.AddUDINT( wlNcIndex );
+      fbSb.AddText( '   ' );
+      fbSb.AddText( pgAntriebe[wlNcIndex].slAchsname );
       IF ( wlNcIndex = wgAuswahlAchsID ) THEN
         adwAuswahl[wlAuswahlAnzahl] := VISU_UEBERSICHT.cFARBE_BLAU;
       ELSIF ( pgAntriebe[wlNcIndex].bpFehler ) THEN
@@ -247,9 +299,11 @@ END_IF
 //-------------------------------------------------------------------------------------------------
 // OVERRIDE-LEISTE
 //-------------------------------------------------------------------------------------------------
-sOverride := VisuAv_Zahl( rWert := rpOverrideVisu, uiNachkomma := 0, sEinheit := ' %' );
+fbSb.Init( ADR( sOverride ), SIZEOF( sOverride ) );
+fbSb.AddFix( rpOverrideVisu, 0 );
+fbSb.AddText( ' %' );
 IF ( NOT bpOverrideWirksam ) THEN
-  sOverride := CONCAT( sOverride, '  (nicht aktiv)' );
+  fbSb.AddText( '  (nicht aktiv)' );
 END_IF
 
 FOR wlNcZeile := 1 TO 10 DO
@@ -263,9 +317,23 @@ END_FOR
 //-------------------------------------------------------------------------------------------------
 // NC-FEHLERLISTE (PRG_NcErrors, Ringpuffer mit 16 Eintraegen, neuester oben)
 //-------------------------------------------------------------------------------------------------
-sNcKopf := CONCAT( 'Einträge gesamt: ', UDINT_TO_STRING( PRG_NcErrors.udiErrorsLogged ) );
+(* Hinweis:
+   - Die Liste wird nur neu aufgebaut, wenn ein Eintrag dazugekommen ist (oder die Liste geloescht wurde)
+   - PRG_NcErrors laeuft in der SlowTask: nach einer Aenderung wird die Liste beim naechsten Mal noch
+     einmal aufgebaut, falls der Eintrag beim Lesen noch nicht vollstaendig geschrieben war
+*)
+blNcGeaendert := ( PRG_NcErrors.udiErrorsLogged <> udilNcLoggedAlt ) OR ( PRG_NcErrors.xOverrun <> blNcOverrunAlt );
+IF ( blNcGeaendert OR blNcNachlauf OR NOT blNcInit ) THEN
+blNcNachlauf    := blNcGeaendert;
+blNcInit        := TRUE;
+udilNcLoggedAlt := PRG_NcErrors.udiErrorsLogged;
+blNcOverrunAlt  := PRG_NcErrors.xOverrun;
+
+fbSb.Init( ADR( sNcKopf ), SIZEOF( sNcKopf ) );
+fbSb.AddText( 'Einträge gesamt: ' );
+fbSb.AddUDINT( PRG_NcErrors.udiErrorsLogged );
 IF ( PRG_NcErrors.xOverrun ) THEN
-  sNcKopf := CONCAT( sNcKopf, '   (NC-Puffer übergelaufen)' );
+  fbSb.AddText( '   (NC-Puffer übergelaufen)' );
 END_IF
 
 FOR wlNcZeile := 0 TO 15 DO
@@ -273,17 +341,25 @@ FOR wlNcZeile := 0 TO 15 DO
     wlNcIndex := ( UINT_TO_WORD( PRG_NcErrors.uiLogIdx ) + 15 - wlNcZeile ) MOD 16;
     wlNcAchse := UINT_TO_WORD( PRG_NcErrors.aInstance[wlNcIndex] );
 
-    asNc[wlNcZeile] := CONCAT( 'Achse ', WORD_TO_STRING( wlNcAchse ) );
+    fbSb.Init( ADR( asNc[wlNcZeile] ), SIZEOF( asNc[wlNcZeile] ) );
+    fbSb.AddText( 'Achse ' );
+    fbSb.AddUDINT( wlNcAchse );
     IF ( wlNcAchse <= 65 ) THEN
       IF ( pgAntriebe[wlNcAchse].slAchsname <> '' ) THEN
-        asNc[wlNcZeile] := CONCAT( CONCAT( asNc[wlNcZeile], ' (' ), CONCAT( pgAntriebe[wlNcAchse].slAchsname, ')' ) );
+        fbSb.AddText( ' (' );
+        fbSb.AddText( pgAntriebe[wlNcAchse].slAchsname );
+        fbSb.AddText( ')' );
       END_IF
     END_IF
-    asNc[wlNcZeile] := CONCAT( CONCAT( asNc[wlNcZeile], '   Kl. ' ), BYTE_TO_STRING( PRG_NcErrors.aCategory[wlNcIndex] ) );
-    asNc[wlNcZeile] := CONCAT( CONCAT( asNc[wlNcZeile], '   Code ' ), DINT_TO_STRING( PRG_NcErrors.aCode[wlNcIndex] ) );
-    asNc[wlNcZeile] := CONCAT( CONCAT( asNc[wlNcZeile], '   ' ), PRG_NcErrors.aMessage[wlNcIndex] );
+    fbSb.AddText( '   Kl. ' );
+    fbSb.AddUDINT( PRG_NcErrors.aCategory[wlNcIndex] );
+    fbSb.AddText( '   Code ' );
+    fbSb.AddDINT( PRG_NcErrors.aCode[wlNcIndex] );
+    fbSb.AddText( '   ' );
+    fbSb.AddText( PRG_NcErrors.aMessage[wlNcIndex] );
   ELSE
     asNc[wlNcZeile] := '';
   END_IF
 END_FOR
+END_IF
 END_ACTION

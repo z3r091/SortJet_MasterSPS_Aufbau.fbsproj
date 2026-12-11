@@ -45,45 +45,23 @@ SysMemCpy(ADR(aInByteSwapAuftragsdatenScheibenID_1_3), ADR(aInDWordAuftragsdaten
    - Anzeige der ID ins ASCII- Format
      => Visualisierung
 *)
-IF ( bpDatenformatASCII ) THEN
+IF ( bpDatenformatASCII ) AND VISU_VARS.bgVisuAktiv THEN // nur fuer die Visu
 
-  strScheibenID := ' ID: ';
-
-  strScheibenID:=CONCAT(STR1:=strScheibenID  , STR2:= '-');
-  strScheibenID:=CONCAT(STR1:=strScheibenID  , STR2:=  ascii[aInByteSwapAuftragsdatenScheibenID_1_0[0]] );
-  strScheibenID:=CONCAT(STR1:=strScheibenID  , STR2:= '-');
-  strScheibenID:=CONCAT(STR1:=strScheibenID  , STR2:=  ascii[aInByteSwapAuftragsdatenScheibenID_1_0[1]] );
-  strScheibenID:=CONCAT(STR1:=strScheibenID  , STR2:= '-');
-  strScheibenID:=CONCAT(STR1:=strScheibenID  , STR2:=  ascii[aInByteSwapAuftragsdatenScheibenID_1_0[2]] );
-  strScheibenID:=CONCAT(STR1:=strScheibenID  , STR2:= '-');
-  strScheibenID:=CONCAT(STR1:=strScheibenID  , STR2:=  ascii[aInByteSwapAuftragsdatenScheibenID_1_0[3]] );
-
-  strScheibenID:=CONCAT(STR1:=strScheibenID  , STR2:= '-');
-  strScheibenID:=CONCAT(STR1:=strScheibenID  , STR2:=  ascii[aInByteSwapAuftragsdatenScheibenID_1_1[0]] );
-  strScheibenID:=CONCAT(STR1:=strScheibenID  , STR2:= '-');
-  strScheibenID:=CONCAT(STR1:=strScheibenID  , STR2:=  ascii[aInByteSwapAuftragsdatenScheibenID_1_1[1]] );
-  strScheibenID:=CONCAT(STR1:=strScheibenID  , STR2:= '-');
-  strScheibenID:=CONCAT(STR1:=strScheibenID  , STR2:=  ascii[aInByteSwapAuftragsdatenScheibenID_1_1[2]] );
-  strScheibenID:=CONCAT(STR1:=strScheibenID  , STR2:= '-');
-  strScheibenID:=CONCAT(STR1:=strScheibenID  , STR2:=  ascii[aInByteSwapAuftragsdatenScheibenID_1_1[3]] );
-
-  strScheibenID:=CONCAT(STR1:=strScheibenID  , STR2:= '-');
-  strScheibenID:=CONCAT(STR1:=strScheibenID  , STR2:=  ascii[aInByteSwapAuftragsdatenScheibenID_1_2[0]] );
-  strScheibenID:=CONCAT(STR1:=strScheibenID  , STR2:= '-');
-  strScheibenID:=CONCAT(STR1:=strScheibenID  , STR2:=  ascii[aInByteSwapAuftragsdatenScheibenID_1_2[1]] );
-  strScheibenID:=CONCAT(STR1:=strScheibenID  , STR2:= '-');
-  strScheibenID:=CONCAT(STR1:=strScheibenID  , STR2:=  ascii[aInByteSwapAuftragsdatenScheibenID_1_2[2]] );
-  strScheibenID:=CONCAT(STR1:=strScheibenID  , STR2:= '-');
-  strScheibenID:=CONCAT(STR1:=strScheibenID  , STR2:=  ascii[aInByteSwapAuftragsdatenScheibenID_1_2[3]] );
-
-  strScheibenID:=CONCAT(STR1:=strScheibenID  , STR2:= '-');
-  strScheibenID:=CONCAT(STR1:=strScheibenID  , STR2:=  ascii[aInByteSwapAuftragsdatenScheibenID_1_3[0]] );
-  strScheibenID:=CONCAT(STR1:=strScheibenID  , STR2:= '-');
-  strScheibenID:=CONCAT(STR1:=strScheibenID  , STR2:=  ascii[aInByteSwapAuftragsdatenScheibenID_1_3[1]] );
-  strScheibenID:=CONCAT(STR1:=strScheibenID  , STR2:= '-');
-  strScheibenID:=CONCAT(STR1:=strScheibenID  , STR2:=  ascii[aInByteSwapAuftragsdatenScheibenID_1_3[2]] );
-  strScheibenID:=CONCAT(STR1:=strScheibenID  , STR2:= '-');
-  strScheibenID:=CONCAT(STR1:=strScheibenID  , STR2:=  ascii[aInByteSwapAuftragsdatenScheibenID_1_3[3]] );
+  // ID-Text ohne CONCAT: ' ID: -a-b-c-...' (je Byte ein Zeichen aus der ascii-Tabelle)
+  fbSb.Init( ADR( strScheibenID ), SIZEOF( strScheibenID ) );
+  fbSb.AddText( ' ID: ' );
+  FOR ilByte := 0 TO 3 DO
+    fbSb.AddByte( 45 ); fbSb.AddText( ascii[aInByteSwapAuftragsdatenScheibenID_1_0[ilByte]] );
+  END_FOR
+  FOR ilByte := 0 TO 3 DO
+    fbSb.AddByte( 45 ); fbSb.AddText( ascii[aInByteSwapAuftragsdatenScheibenID_1_1[ilByte]] );
+  END_FOR
+  FOR ilByte := 0 TO 3 DO
+    fbSb.AddByte( 45 ); fbSb.AddText( ascii[aInByteSwapAuftragsdatenScheibenID_1_2[ilByte]] );
+  END_FOR
+  FOR ilByte := 0 TO 3 DO
+    fbSb.AddByte( 45 ); fbSb.AddText( ascii[aInByteSwapAuftragsdatenScheibenID_1_3[ilByte]] );
+  END_FOR
 
 END_IF
 

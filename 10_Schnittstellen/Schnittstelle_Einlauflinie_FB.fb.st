@@ -77,6 +77,8 @@ VAR
 
   // STRING
   strScheibenID : STRING;
+  fbSb          : StringBuilder_FB; // ID-Text ohne CONCAT (Aktion Auswertung)
+  ilByte        : INT;
 
   // TRIGGER
   rtlAutomatikActiv                       : R_TRIG;

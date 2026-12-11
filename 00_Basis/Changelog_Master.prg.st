@@ -14,6 +14,30 @@ END_VAR
 #                                              CHANGELOG SORTJET MASTER-SPS                                                     #
 ##################################################################################################################################
 
+- 2026-12-11 - V1.0.0.3: Tobias Brekerbohm (Laufzeitoptimierung)
+  - Visu-Aufbereitung nur noch bei aktiver Visu: neuer Schalter 'Visu-Daten aktiv' in allen Visus mit SPS-Daten
+    (VISU_VARS.bgVisuSchalter, faellt nach 60 min automatisch ab, Auswertung in SlowTask -> VISU_VARS.bgVisuAktiv).
+    Ohne aktive Visu laufen A_VisuDaten, die Anzeigeteile von VisuInbetriebnahme_PRG und Interface_SLC.Visu,
+    VisuUebersicht_PRG und die ID-Texte der Schnittstellen (Glaston, Einlauflinie) nicht. VisuHand_PRG laeuft weiter,
+    weil es die Visu-Schalter zuruecksetzt, sobald eine Station gesperrt ist.
+    VISU_VARS.bgVisuClientVerbunden ist fuer eine automatische Client-Erkennung vorgesehen (noch offen), bis dahin FALSE.
+  - Neu: StringBuilder_FB (08_POUs/Basis Funktionsbausteine) als Ersatz fuer CONCAT-Ketten (schreibt direkt in den Zielstring,
+    Zahlen ohne *_TO_STRING). Umgestellt: A_VisuDaten, VisuAv_Zahl, VisuInbetriebnahme_PRG, Interface_SLC.Visu,
+    VisuUebersicht_PRG, VisuUeb_MmText, VisuUeb_Achse, VisuUeb_Station, Auswertung der Schnittstellen Glaston und Einlauflinie.
+  - A_VisuDaten: NC-Fehlerliste wird nur noch neu aufgebaut, wenn ein Eintrag dazugekommen ist.
+  - Visus: Feste Beschriftungen stehen jetzt direkt in der Visu statt ueber %s und String-Variablen (sL_*, sLbl*, asLbl,
+    asOverrideStufe, sgVisuAF* ...); die nicht mehr benutzten Variablen sind entfernt.
+  - Neu: VisuTaster_FB und Programm VisuTaster (Aufruf in Main): Visu-Taster werden in der MainTask erfasst und mit
+    Abholen() ausgewertet, damit in der SlowTask kein kurzer Klick verloren geht. Betrifft die Taster in VisuInbetriebnahme_PRG,
+    die Reset-Taster in VisuHand_PRG (VisuHand_Reset_FB: neuer Eingang bKlick statt eigener Flanke) und VisuUebersicht_PRG.
+  - Main: Aktion Visu entfernt. VisuAnlagenFunktionen direkt in Main (Tipp-Taster), WatchIO-Status und VisuInbetriebnahme_PRG
+    in der SlowTask. Entfernt: WatchIO-Umschalten ueber bgVISUSetWatchIO und die Durchmesserberechnung (bgBerechnen, biDurchmesser*,
+    biWeg* ) - in keiner Visu und nirgends sonst verwendet.
+  - Rexroth_ctrlX_Drive_Eckelmann_MC V01_02_03 (Nachtrag, reine Laufzeitoptimierung): unbelegte Instanzen setzen Defaults nur einmal,
+    l_fb_CoeS277Lesen im Ruhezustand nicht mehr jeden Zyklus, DiagnoseAuswertung nur bei geaenderter Fehlernummer,
+    Dummy-Achse 65 fuehrt Defaults nur noch einmal aus.
+  - Antriebe: Es werden nur noch belegte Achs-Instanzen aufgerufen (Liste, ca. alle 500 Zyklen neu ermittelt) plus Dummy-Achse 65.
+
 - 2026-12-10 - V1.0.0.2: Tobias Brekerbohm
   - Rexroth_ctrlX_Drive_Eckelmann_MC V01_02_02 -> V01_02_03:
     - BETRIEBSART_Messung: Die Flanken der Messtaster (bFalling Sensor 1, bRising Sensor 2) werden jetzt am Anfang der Aktion ausgewertet,
@@ -50,7 +74,7 @@ END_VAR
   - Inbetriebnahme-Visus neu gestaltet und generisch (Nummern / Anzahl aus den Konstanten):
     - Status: Systemcheck je Station / Shuttle als Tabelle mit Klartext und Farbe, Zusammenfassung in der Kopfleiste.
     - Auftraege_Stationen (neu, aus Regency): Auftraege von Stationen, Shuttles, Transfershuttles im Klartext
-      (Job_Stationen / Job_Shuttle; in Regency zeigte die Visu auf nicht vorhandene Programme Steuerung_*).
+      (Job_Stationen / Job_Shuttle; in Regency zeigte die Visu auf nicht vorhandene Programme Steuerung_* ).
     - Scheiben_Quittierung (neu, aus Regency): Button "Quittierung senden" (fehlte), Auftragstyp im Klartext
       (0 = Quelle ist Station, 1 = Quelle ist Shuttle), Plausibilitaetspruefung. Button "AKTIVIEREN" entfernt.
     - Schrittketten_Logger: Verlauf (32 Schritte je Schrittkette) als Tabelle, neuester Schritt oben. Eine Spalte wird nur

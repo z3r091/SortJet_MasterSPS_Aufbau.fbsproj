@@ -23,9 +23,6 @@ VAR
   // WORD
   wlIndex                    : WORD;
 
-  // TRIGGER
-  rtlChangeWatchIOStatus     : R_TRIG;
-
   // Events
   sCallbackOnlineChange      : CB.CB_CALLBACK;
   peCallbackStopOnlineChange : CB.ERROR;
@@ -81,7 +78,14 @@ IF ( blErsterZyklus ) THEN
 END_IF
 
 StatusAnlage();
-Visu();
+// Visu Anlagen_Funktionen: zwei Stationen gleichzeitig fahren (Tipp-Taster) - bewusst in der MainTask,
+// damit Anlauf und vor allem Stopp beim Loslassen ohne SlowTask-Verzoegerung kommen
+VisuAnlagenFunktionen();
+// Visu (WatchIO-Status, VisuInbetriebnahme_PRG) laeuft in der SlowTask
+// Hier nur die Flanken der Visu-Taster erfassen, damit in der SlowTask kein kurzer Klick verloren geht
+IF VISU_VARS.bgVisuAktiv THEN
+  VisuTaster();
+END_IF
 
 (* Hinweis:
    - Schrittketten Auswertung

@@ -287,8 +287,8 @@
 				},
 				"texts": {
 					"text": {
-						"text": "%s",
-						"id": "2456"
+						"text": "NOT-HALT",
+						"id": "5548"
 					}
 				},
 				"textProperties": {
@@ -302,9 +302,6 @@
 							"color": "RGBA(97,110,124,255)"
 						}
 					}
-				},
-				"textVariables": {
-					"text": "VISU_SAFETY.sLblNotHalt"
 				}
 			}
 		},
@@ -665,8 +662,8 @@
 				},
 				"texts": {
 					"text": {
-						"text": "%s",
-						"id": "2456"
+						"text": "EDM",
+						"id": "5547"
 					}
 				},
 				"textProperties": {
@@ -680,9 +677,6 @@
 							"color": "RGBA(97,110,124,255)"
 						}
 					}
-				},
-				"textVariables": {
-					"text": "VISU_SAFETY.sLblEDM"
 				}
 			}
 		},
@@ -1043,8 +1037,8 @@
 				},
 				"texts": {
 					"text": {
-						"text": "%s",
-						"id": "2456"
+						"text": "FSOE / OPERATOR ACK.",
+						"id": "5546"
 					}
 				},
 				"textProperties": {
@@ -1058,9 +1052,6 @@
 							"color": "RGBA(97,110,124,255)"
 						}
 					}
-				},
-				"textVariables": {
-					"text": "VISU_SAFETY.sLblOA"
 				}
 			}
 		},
@@ -1421,8 +1412,8 @@
 				},
 				"texts": {
 					"text": {
-						"text": "%s",
-						"id": "2456"
+						"text": "NOT-HALT-FREIGABE SPS",
+						"id": "5545"
 					}
 				},
 				"textProperties": {
@@ -1436,9 +1427,6 @@
 							"color": "RGBA(97,110,124,255)"
 						}
 					}
-				},
-				"textVariables": {
-					"text": "VISU_SAFETY.sLblSPS"
 				}
 			}
 		},
@@ -1738,8 +1726,8 @@
 				},
 				"texts": {
 					"text": {
-						"text": "%s",
-						"id": "2456"
+						"text": "SICHERHEITSKREISE",
+						"id": "5544"
 					}
 				},
 				"textProperties": {
@@ -1753,9 +1741,6 @@
 							"color": "RGBA(97,110,124,255)"
 						}
 					}
-				},
-				"textVariables": {
-					"text": "VISU_SAFETY.sLblSK"
 				}
 			}
 		},
@@ -2901,8 +2886,8 @@
 				},
 				"texts": {
 					"text": {
-						"text": "%s",
-						"id": "2456"
+						"text": "TÜREN",
+						"id": "5407"
 					}
 				},
 				"textProperties": {
@@ -2916,9 +2901,6 @@
 							"color": "RGBA(97,110,124,255)"
 						}
 					}
-				},
-				"textVariables": {
-					"text": "VISU_SAFETY.sLblTueren"
 				}
 			}
 		},
@@ -4293,6 +4275,75 @@
 					"tapFalse": false
 				}
 			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_67",
+				"type": "roundedRectangle",
+				"elementId": 67
+			},
+			"properties": {
+				"position": {
+					"x": 666,
+					"y": 404,
+					"width": 130,
+					"height": 22,
+					"angle": 0
+				},
+				"center": {
+					"x": 731,
+					"y": 415
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(150,160,170,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(225,228,232,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(39,140,70,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(200,240,210,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {
+						"text": "Visu-Daten aktiv",
+						"id": "5535"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Arial",
+						"size": 7.5,
+						"style": "Bold",
+						"fontColor": {
+							"color": "RGBA(31,41,51,255)"
+						}
+					}
+				},
+				"colorVariables": {
+					"toggleColor": "VISU_VARS.bgVisuAktiv"
+				}
+			},
+			"inputConfiguration": {
+				"toggle": {
+					"variable": "VISU_VARS.bgVisuSchalter"
+				}
+			}
 		}
 	],
 	"frameInterfaceConfiguration": [],
@@ -4301,7 +4352,7 @@
 			{
 				"version": 2,
 				"width": 800,
-				"height": 400
+				"height": 430
 			}
 		]
 	}

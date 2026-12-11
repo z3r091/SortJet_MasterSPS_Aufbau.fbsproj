@@ -13,9 +13,15 @@ ACTION _Fehlerauswertung
 /////////////////////////////////////////////////////////////////////////////////////////
 IF i_ui_Cia402_StatusWord.3 // Fehler am Umrichter aktiv
 THEN
-  Diagnose := DiagnoseAuswertung( wFehlernummer := udiErrorFromECat );
+  udilDiagnoseNr := udiErrorFromECat;
 ELSE
-  Diagnose := DiagnoseAuswertung( wFehlernummer := 0 );
+  udilDiagnoseNr := 0;
+END_IF
+// DiagnoseAuswertung nur bei geaenderter Fehlernummer (Ergebnis haengt nur von der Nummer ab)
+IF ( udilDiagnoseNr <> udilDiagnoseNrAlt ) OR NOT blDiagnoseGueltig THEN
+  Diagnose          := DiagnoseAuswertung( wFehlernummer := udilDiagnoseNr );
+  udilDiagnoseNrAlt := udilDiagnoseNr;
+  blDiagnoseGueltig := TRUE;
 END_IF
 
 IF NOT i_ui_Cia402_StatusWord.3 AND NOT blInternerFehler AND blFehlerAktiv AND NOT blFreigabeEntziehenAktiv THEN

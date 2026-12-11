@@ -27,6 +27,7 @@ VAR_INPUT
   rSkalaMax       : REAL;
 END_VAR
 VAR
+  fbSb    : StringBuilder_FB; // ohne CONCAT
   rSpanne : REAL;
   rFaktor : REAL;
   iWeg    : INT;
@@ -69,10 +70,28 @@ stAchse.rZielPos        := rZiel;
 stAchse.rSpeed          := rSpeed;
 stAchse.bPositionierung := bPositionierung;
 stAchse.bReferenziert   := bReferenziert;
-stAchse.sIstPos         := VisuUeb_MmText(sPrefix := 'Ist  ', rWert := rIst);
-stAchse.sZielPos        := SEL(bPositionierung, 'Ziel  -', VisuUeb_MmText(sPrefix := 'Ziel  ', rWert := rZiel));
-stAchse.sSpeed          := VisuUeb_MmText(sPrefix := 'v  ', rWert := rSpeed, sEinheit := ' mm/s');
-stAchse.sBereich        := CONCAT(CONCAT(VisuUeb_MmText(sPrefix := 'Bereich ', rWert := rMin), ' ... '), VisuUeb_MmText(sPrefix := '', rWert := rMax));
+fbSb.Init( ADR( stAchse.sIstPos ), SIZEOF( stAchse.sIstPos ) );
+fbSb.AddText( 'Ist  ' );
+fbSb.AddFix( rIst, 0 );
+fbSb.AddText( ' mm' );
+fbSb.Init( ADR( stAchse.sZielPos ), SIZEOF( stAchse.sZielPos ) );
+IF bPositionierung THEN
+  fbSb.AddText( 'Ziel  ' );
+  fbSb.AddFix( rZiel, 0 );
+  fbSb.AddText( ' mm' );
+ELSE
+  fbSb.AddText( 'Ziel  -' );
+END_IF
+fbSb.Init( ADR( stAchse.sSpeed ), SIZEOF( stAchse.sSpeed ) );
+fbSb.AddText( 'v  ' );
+fbSb.AddFix( rSpeed, 0 );
+fbSb.AddText( ' mm/s' );
+fbSb.Init( ADR( stAchse.sBereich ), SIZEOF( stAchse.sBereich ) );
+fbSb.AddText( 'Bereich ' );
+fbSb.AddFix( rMin, 0 );
+fbSb.AddText( ' mm ... ' );
+fbSb.AddFix( rMax, 0 );
+fbSb.AddText( ' mm' );
 
 IF bFehler THEN
   stAchse.dwKoerperFarbe := SEL(bBlink, 16#FF8C2F2F, VISU_UEBERSICHT.cFARBE_ROT);

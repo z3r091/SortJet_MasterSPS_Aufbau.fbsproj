@@ -115,12 +115,9 @@
 				},
 				"texts": {
 					"text": {
-						"text": "%s",
-						"id": "2456"
+						"text": "ZWEI STATIONEN GLEICHZEITIG FAHREN",
+						"id": "5542"
 					}
-				},
-				"textVariables": {
-					"text": "VISU_VARS.sgVisuAFTitel"
 				}
 			}
 		},
@@ -234,12 +231,9 @@
 				},
 				"texts": {
 					"text": {
-						"text": "%s",
-						"id": "2456"
+						"text": "STATION 1",
+						"id": "5541"
 					}
-				},
-				"textVariables": {
-					"text": "VISU_VARS.sgVisuAFStation1"
 				}
 			}
 		},
@@ -506,8 +500,8 @@
 				},
 				"texts": {
 					"text": {
-						"text": "%s",
-						"id": "2456"
+						"text": "Y-Riemen",
+						"id": "5539"
 					}
 				},
 				"textProperties": {
@@ -524,9 +518,6 @@
 				},
 				"colorVariables": {
 					"toggleColor": "VISU_VARS.bgStation1Y"
-				},
-				"textVariables": {
-					"text": "VISU_VARS.sgVisuLblY"
 				},
 				"stateVariables": {
 					"invisible": "VISU_VARS.bgVisuStation1OhneY",
@@ -594,12 +585,9 @@
 				},
 				"texts": {
 					"text": {
-						"text": "%s",
-						"id": "2456"
+						"text": "Sensoren Wand 1",
+						"id": "5538"
 					}
-				},
-				"textVariables": {
-					"text": "VISU_VARS.sgVisuAFSensorenW1"
 				}
 			}
 		},
@@ -718,12 +706,9 @@
 				},
 				"texts": {
 					"text": {
-						"text": "%s",
-						"id": "2456"
+						"text": "Einlauf",
+						"id": "3306"
 					}
-				},
-				"textVariables": {
-					"text": "VISU_VARS.sgVisuAFEinlauf"
 				}
 			}
 		},
@@ -837,12 +822,9 @@
 				},
 				"texts": {
 					"text": {
-						"text": "%s",
-						"id": "2456"
+						"text": "Auslauf",
+						"id": "3300"
 					}
-				},
-				"textVariables": {
-					"text": "VISU_VARS.sgVisuAFAuslauf"
 				}
 			}
 		},
@@ -961,12 +943,9 @@
 				},
 				"texts": {
 					"text": {
-						"text": "%s",
-						"id": "2456"
+						"text": "Sensoren Wand 2",
+						"id": "5537"
 					}
-				},
-				"textVariables": {
-					"text": "VISU_VARS.sgVisuAFSensorenW2"
 				}
 			}
 		},
@@ -1085,12 +1064,9 @@
 				},
 				"texts": {
 					"text": {
-						"text": "%s",
-						"id": "2456"
+						"text": "Einlauf",
+						"id": "3306"
 					}
-				},
-				"textVariables": {
-					"text": "VISU_VARS.sgVisuAFEinlauf"
 				}
 			}
 		},
@@ -1204,12 +1180,9 @@
 				},
 				"texts": {
 					"text": {
-						"text": "%s",
-						"id": "2456"
+						"text": "Auslauf",
+						"id": "3300"
 					}
-				},
-				"textVariables": {
-					"text": "VISU_VARS.sgVisuAFAuslauf"
 				}
 			}
 		},
@@ -1383,12 +1356,9 @@
 				},
 				"texts": {
 					"text": {
-						"text": "%s",
-						"id": "2456"
+						"text": "STATION 2",
+						"id": "5540"
 					}
-				},
-				"textVariables": {
-					"text": "VISU_VARS.sgVisuAFStation2"
 				}
 			}
 		},
@@ -1655,8 +1625,8 @@
 				},
 				"texts": {
 					"text": {
-						"text": "%s",
-						"id": "2456"
+						"text": "Y-Riemen",
+						"id": "5539"
 					}
 				},
 				"textProperties": {
@@ -1673,9 +1643,6 @@
 				},
 				"colorVariables": {
 					"toggleColor": "VISU_VARS.bgStation2Y"
-				},
-				"textVariables": {
-					"text": "VISU_VARS.sgVisuLblY"
 				},
 				"stateVariables": {
 					"invisible": "VISU_VARS.bgVisuStation2OhneY",
@@ -1743,12 +1710,9 @@
 				},
 				"texts": {
 					"text": {
-						"text": "%s",
-						"id": "2456"
+						"text": "Sensoren Wand 1",
+						"id": "5538"
 					}
-				},
-				"textVariables": {
-					"text": "VISU_VARS.sgVisuAFSensorenW1"
 				}
 			}
 		},
@@ -1867,12 +1831,9 @@
 				},
 				"texts": {
 					"text": {
-						"text": "%s",
-						"id": "2456"
+						"text": "Einlauf",
+						"id": "3306"
 					}
-				},
-				"textVariables": {
-					"text": "VISU_VARS.sgVisuAFEinlauf"
 				}
 			}
 		},
@@ -1986,12 +1947,9 @@
 				},
 				"texts": {
 					"text": {
-						"text": "%s",
-						"id": "2456"
+						"text": "Auslauf",
+						"id": "3300"
 					}
-				},
-				"textVariables": {
-					"text": "VISU_VARS.sgVisuAFAuslauf"
 				}
 			}
 		},
@@ -2110,12 +2068,9 @@
 				},
 				"texts": {
 					"text": {
-						"text": "%s",
-						"id": "2456"
+						"text": "Sensoren Wand 2",
+						"id": "5537"
 					}
-				},
-				"textVariables": {
-					"text": "VISU_VARS.sgVisuAFSensorenW2"
 				}
 			}
 		},
@@ -2234,12 +2189,9 @@
 				},
 				"texts": {
 					"text": {
-						"text": "%s",
-						"id": "2456"
+						"text": "Einlauf",
+						"id": "3306"
 					}
-				},
-				"textVariables": {
-					"text": "VISU_VARS.sgVisuAFEinlauf"
 				}
 			}
 		},
@@ -2353,12 +2305,9 @@
 				},
 				"texts": {
 					"text": {
-						"text": "%s",
-						"id": "2456"
+						"text": "Auslauf",
+						"id": "3300"
 					}
-				},
-				"textVariables": {
-					"text": "VISU_VARS.sgVisuAFAuslauf"
 				}
 			}
 		},
@@ -2532,12 +2481,9 @@
 				},
 				"texts": {
 					"text": {
-						"text": "%s",
-						"id": "2456"
+						"text": "FAHREN (solange gedrückt)",
+						"id": "5536"
 					}
-				},
-				"textVariables": {
-					"text": "VISU_VARS.sgVisuAFFahren"
 				}
 			}
 		},

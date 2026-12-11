@@ -11,5 +11,13 @@ VAR_INPUT
   rWert   : REAL;
   sEinheit: STRING(10) := ' mm';
 END_VAR
-VisuUeb_MmText := CONCAT(CONCAT(sPrefix, DINT_TO_STRING(REAL_TO_DINT(rWert))), sEinheit);
+VAR
+  fbSb  : StringBuilder_FB; // ohne CONCAT
+  sText : STRING(40);
+END_VAR
+fbSb.Init( ADR( sText ), SIZEOF( sText ) );
+fbSb.AddText( sPrefix );
+fbSb.AddFix( rWert, 0 );
+fbSb.AddText( sEinheit );
+VisuUeb_MmText := sText;
 END_FUNCTION

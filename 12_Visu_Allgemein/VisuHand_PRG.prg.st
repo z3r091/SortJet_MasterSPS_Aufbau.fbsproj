@@ -21,7 +21,7 @@ VAR
   afbResetSh       : ARRAY[101..102] OF VisuHand_Reset_FB;
   afbResetTS       : ARRAY[151..152] OF VisuHand_Reset_FB;
   afbResetFW       : ARRAY[301..305] OF VisuHand_Reset_FB;
-  rtlAnlageReset   : R_TRIG;  // Anlagen-Reset auf Flanke
+  blAnlageReset    : BOOL;    // Anlagen-Reset: Klick erfasst in VisuTaster (Main)
   tofAnlageReset   : TOF;     // Mindestanzeige "Reset aktiv"
   bResetLaeuft     : BOOL;
 
@@ -45,8 +45,8 @@ dwB  := VISU_UEBERSICHT.cFARBE_BLAU;
 // - Anlage: wie "Stopp" vom MMI (alle Automatikkreise stoppen + Reset aller Stationen)
 // - Station: BasisStationsParameter.bReset (nur ausserhalb der Automatik)
 // -------------------------------------------------------------------------------------------
-rtlAnlageReset(CLK := VISU_HAND.bAnlageResetTaster);
-IF rtlAnlageReset.Q THEN
+blAnlageReset := VisuTaster.fbAnlageReset.Abholen();
+IF blAnlageReset THEN
   MMI_Vars.tMmi2SpsInfo.wAutomatikStopArea   := Stations_Konfig.cSTOPP_ALLE_AUTOMATIKKREIS;
   MMI_Vars.M_SB0_MMI_SortierungAutomatik_Stop := TRUE;
 END_IF
@@ -63,13 +63,13 @@ FOR i := 201 TO 208 DO
     207: pH := ADR(VISU_HAND.st207);
     208: pH := ADR(VISU_HAND.st208);
   END_CASE
-  afbResetSt[i](stBP := StationBasisParameter.starrStationBasisParameter[i], stH := pH^);
+  afbResetSt[i](stBP := StationBasisParameter.starrStationBasisParameter[i], stH := pH^, bKlick := VisuTaster.afbResetSt[i].Abholen());
   bResetLaeuft := bResetLaeuft OR StationBasisParameter.starrStationBasisParameter[i].bReset;
 END_FOR
-afbResetSh[101](stBP := StationBasisParameter.starrShuttleBasisParameter[101], stH := VISU_HAND.st101);
-afbResetSh[102](stBP := StationBasisParameter.starrShuttleBasisParameter[102], stH := VISU_HAND.st102);
-afbResetTS[151](stBP := StationBasisParameter.starrTransfershuttleBasisParameter[151], stH := VISU_HAND.st151);
-afbResetTS[152](stBP := StationBasisParameter.starrTransfershuttleBasisParameter[152], stH := VISU_HAND.st152);
+afbResetSh[101](stBP := StationBasisParameter.starrShuttleBasisParameter[101], stH := VISU_HAND.st101, bKlick := VisuTaster.afbResetSh[101].Abholen());
+afbResetSh[102](stBP := StationBasisParameter.starrShuttleBasisParameter[102], stH := VISU_HAND.st102, bKlick := VisuTaster.afbResetSh[102].Abholen());
+afbResetTS[151](stBP := StationBasisParameter.starrTransfershuttleBasisParameter[151], stH := VISU_HAND.st151, bKlick := VisuTaster.afbResetTS[151].Abholen());
+afbResetTS[152](stBP := StationBasisParameter.starrTransfershuttleBasisParameter[152], stH := VISU_HAND.st152, bKlick := VisuTaster.afbResetTS[152].Abholen());
 FOR i := 101 TO 102 DO
   bResetLaeuft := bResetLaeuft OR StationBasisParameter.starrShuttleBasisParameter[i].bReset;
 END_FOR
@@ -77,12 +77,12 @@ FOR i := 151 TO 152 DO
   bResetLaeuft := bResetLaeuft OR StationBasisParameter.starrTransfershuttleBasisParameter[i].bReset;
 END_FOR
 FOR i := 301 TO 305 DO
-  afbResetFW[i](stBP := StationBasisParameter.starrFaecherwagenBasisParameter[i], stH := VISU_HAND.astFW[i]);
+  afbResetFW[i](stBP := StationBasisParameter.starrFaecherwagenBasisParameter[i], stH := VISU_HAND.astFW[i], bKlick := VisuTaster.afbResetFW[i].Abholen());
   bResetLaeuft := bResetLaeuft OR StationBasisParameter.starrFaecherwagenBasisParameter[i].bReset;
 END_FOR
 
 // Reset aktiv: min. 1 s nach Druck bzw. solange irgendeine Station ihren Reset noch nicht abgeschlossen hat
-tofAnlageReset(IN := rtlAnlageReset.Q, PT := T#1S);
+tofAnlageReset(IN := blAnlageReset, PT := T#1S);
 VISU_HAND.bAnlageResetAktiv := tofAnlageReset.Q OR bResetLaeuft;
 IF VISU_HAND.bAnlageResetAktiv THEN
   VISU_HAND.sAnlageReset       := 'RESET AKTIV ...';

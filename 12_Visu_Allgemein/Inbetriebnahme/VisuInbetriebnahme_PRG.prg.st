@@ -23,29 +23,17 @@ VAR
   blUnbenutzt           : BOOL;
   blFehler              : BOOL;
   blWarnung             : BOOL;
+  blAnzeige             : BOOL;   // Visu aktiv (VISU_VARS.bgVisuAktiv): reine Anzeigetexte / Tabellen aufbereiten
 
   // STRING
   slText                : STRING(120);
+  fbSb                  : StringBuilder_FB; // Texte ohne CONCAT
   aslLogKopfAlt         : ARRAY[0..7] OF STRING(60);
 
   // ENUM
   elGruppe              : Fehlerkategorien_EN;
 
   // TRIGGER
-  rtlQuittSenden        : R_TRIG;
-  rtlFehlerSenden       : R_TRIG;
-  rtlWatchIOSetzen      : R_TRIG;
-  rtlWatchIOZurueck     : R_TRIG;
-  rtlAKSystemcheck      : R_TRIG;
-  rtlAKAutomatik        : R_TRIG;
-  rtlAKStop             : R_TRIG;
-  rtlStopAlle           : R_TRIG;
-  rtlStAnlegen          : R_TRIG;
-  rtlStStation          : R_TRIG;
-  rtlStBelegt           : R_TRIG;
-  rtlShPositionieren    : R_TRIG;
-  rtlShEintransport     : R_TRIG;
-  rtlShAustransport     : R_TRIG;
 
   // Ablauftests
   wlAK                  : WORD;
@@ -71,6 +59,13 @@ END_VAR
 // - Die Visus verwenden VISU_IB bzw. VISU_VARS
 // *************************************************************************************************
 
+(* Hinweis:
+   - Reine Anzeige (Tabellen, Texte mit CONCAT) nur wenn eine Visu aktiv ist (VISU_VARS.bgVisuAktiv, s. SlowTask)
+   - Plausibilitaetspruefungen und Tasten laufen weiterhin in jedem Zyklus
+*)
+blAnzeige := VISU_VARS.bgVisuAktiv;
+
+IF blAnzeige THEN
 // -------------------------------------------------------------------------------------------------
 // STATUS / SYSTEMCHECK
 // -------------------------------------------------------------------------------------------------
@@ -110,8 +105,16 @@ FOR wlZ := 1 TO VISU_IB.cMAX_SHUTTLES DO
     END_IF
   END_IF
 END_FOR
-VISU_IB.sSysCheckStatus := CONCAT(CONCAT(CONCAT('Stationen ', WORD_TO_STRING(wlAktiv)), CONCAT(' / ', WORD_TO_STRING(wlAnzahl))),
-                           CONCAT(CONCAT('   |   Shuttles ', WORD_TO_STRING(wlAktivSh)), CONCAT(' / ', CONCAT(WORD_TO_STRING(wlAnzahlSh), ' aktiv'))));
+fbSb.Init( ADR( VISU_IB.sSysCheckStatus ), SIZEOF( VISU_IB.sSysCheckStatus ) );
+fbSb.AddText( 'Stationen ' );
+fbSb.AddUDINT( wlAktiv );
+fbSb.AddText( ' / ' );
+fbSb.AddUDINT( wlAnzahl );
+fbSb.AddText( '   |   Shuttles ' );
+fbSb.AddUDINT( wlAktivSh );
+fbSb.AddText( ' / ' );
+fbSb.AddUDINT( wlAnzahlSh );
+fbSb.AddText( ' aktiv' );
 
 // -------------------------------------------------------------------------------------------------
 // AUFTRAEGE (Job_Stationen / Job_Shuttle)
@@ -179,13 +182,17 @@ FOR wlI := 0 TO 7 DO
         VISU_IB.astLogZeile[wlR].astSpalte[wlI].dwFarbe := VISU_IB.cFARBE_HINTERGRUND;
       ELSE
         wlSchritt := Schrittketten_Logger.wlSchrittkette[wlI, 31 - wlR];
-        VISU_IB.astLogZeile[wlR].astSpalte[wlI].sText   := CONCAT('STEP_', CONCAT(WORD_TO_STRING(wlSchritt), '_E'));
+        fbSb.Init( ADR( VISU_IB.astLogZeile[wlR].astSpalte[wlI].sText ), SIZEOF( VISU_IB.astLogZeile[wlR].astSpalte[wlI].sText ) );
+        fbSb.AddText( 'STEP_' );
+        fbSb.AddUDINT( wlSchritt );
+        fbSb.AddText( '_E' );
         VISU_IB.astLogZeile[wlR].astSpalte[wlI].dwFarbe := SEL(wlR = 0, VISU_IB.cFARBE_WEISS, VISU_IB.cFARBE_BLAU_HELL);
       END_IF
     END_FOR
   END_IF
 END_FOR
 blLogInit := TRUE;
+END_IF // blAnzeige
 
 // -------------------------------------------------------------------------------------------------
 // ABLAUFTESTS AKTIV (Hauptschalter von Auftraege)
@@ -234,49 +241,63 @@ VISU_IB.bQuittGesperrt      := blFehler;
 VISU_IB.sQuittMeldung       := slText;
 VISU_IB.dwQuittMeldungFarbe := SEL(blFehler, SEL(blWarnung, VISU_IB.cFARBE_GRUEN, VISU_IB.cFARBE_ORANGE), VISU_IB.cFARBE_ROT);
 
-rtlQuittSenden( CLK := VISU_IB.bQuittSenden );
-IF rtlQuittSenden.Q AND NOT blFehler THEN
+IF VisuTaster.fbQuittSenden.Abholen() AND NOT blFehler THEN
   Auftraege.bgNachrichtQuitturungGenerieren := TRUE;
-  VISU_IB.sQuittLetzte := CONCAT(CONCAT(CONCAT('Zuletzt gesendet: ', WORD_TO_STRING(Auftraege.wgGlasSender)), ' -> '), WORD_TO_STRING(Auftraege.wgGlasEmpfaenger));
+  fbSb.Init( ADR( VISU_IB.sQuittLetzte ), SIZEOF( VISU_IB.sQuittLetzte ) );
+  fbSb.AddText( 'Zuletzt gesendet: ' );
+  fbSb.AddUDINT( Auftraege.wgGlasSender );
+  fbSb.AddText( ' -> ' );
+  fbSb.AddUDINT( Auftraege.wgGlasEmpfaenger );
 END_IF
 
 // -------------------------------------------------------------------------------------------------
 // WATCHIO: getrennt setzen / zuruecksetzen
 // -------------------------------------------------------------------------------------------------
-rtlWatchIOSetzen( CLK := bgVISUWatchIOSetzen );
-IF rtlWatchIOSetzen.Q THEN
+IF VisuTaster.fbWatchIOSetzen.Abholen() THEN
   WatchIo( TRUE, wgVISUWatchIONr );
 END_IF
-rtlWatchIOZurueck( CLK := bgVISUWatchIOZuruecksetzen );
-IF rtlWatchIOZurueck.Q THEN
+IF VisuTaster.fbWatchIOZurueck.Abholen() THEN
   WatchIo( FALSE, wgVISUWatchIONr );
 END_IF
 
 // -------------------------------------------------------------------------------------------------
 // FEHLER AUSLOESEN (SpsError mit Zusatzdaten awgFehlerDaten)
 // -------------------------------------------------------------------------------------------------
-elGruppe := wgVISUFehlerGruppe;
-sgVISUFehlerGruppe := TO_STRING(elGruppe);
-IF FIND(sgVISUFehlerGruppe, 'eFehler_') = 1 THEN
-  sgVISUFehlerGruppe := DELETE(sgVISUFehlerGruppe, 8, 1);
+IF blAnzeige THEN
+  elGruppe := wgVISUFehlerGruppe;
+  sgVISUFehlerGruppe := TO_STRING(elGruppe);
+  IF FIND(sgVISUFehlerGruppe, 'eFehler_') = 1 THEN
+    sgVISUFehlerGruppe := DELETE(sgVISUFehlerGruppe, 8, 1);
+  END_IF
 END_IF
 
-rtlFehlerSenden( CLK := bgVISUFehlerAusloesen );
-IF rtlFehlerSenden.Q THEN
+IF VisuTaster.fbFehlerAusloesen.Abholen() THEN
   SpsError( wpFehlerGruppe    := wgVISUFehlerGruppe,
             wpErrorNr         := wgVISUFehlerNr,
             wpStationsnummmer := wgVISUFehlerStation,
             wpAutomatikkreis  := wgVISUFehlerAK,
             awpDaten          := awgFehlerDaten );
-  sgVISUFehlerLetzter := CONCAT(CONCAT(CONCAT('Gesendet: Gruppe ', WORD_TO_STRING(wgVISUFehlerGruppe)), CONCAT(' / Nr. ', WORD_TO_STRING(wgVISUFehlerNr))),
-                         CONCAT(CONCAT(' / Station ', WORD_TO_STRING(wgVISUFehlerStation)), CONCAT(' / AK ', WORD_TO_STRING(wgVISUFehlerAK))));
+  fbSb.Init( ADR( sgVISUFehlerLetzter ), SIZEOF( sgVISUFehlerLetzter ) );
+  fbSb.AddText( 'Gesendet: Gruppe ' );
+  fbSb.AddUDINT( wgVISUFehlerGruppe );
+  fbSb.AddText( ' / Nr. ' );
+  fbSb.AddUDINT( wgVISUFehlerNr );
+  fbSb.AddText( ' / Station ' );
+  fbSb.AddUDINT( wgVISUFehlerStation );
+  fbSb.AddText( ' / AK ' );
+  fbSb.AddUDINT( wgVISUFehlerAK );
 END_IF
 
 // =================================================================================================
 // ABLAUFTESTS
 // =================================================================================================
 blAktiv := Auftraege.bgInbetriebnahmeAblaeufe;
-VISU_IB.sInitStatus := CONCAT('INIT: ', TO_STRING(Initialisierung.steplInitialisierung));
+IF blAnzeige THEN
+  slText := TO_STRING(Initialisierung.steplInitialisierung);
+  fbSb.Init( ADR( VISU_IB.sInitStatus ), SIZEOF( VISU_IB.sInitStatus ) );
+  fbSb.AddText( 'INIT: ' );
+  fbSb.AddText( slText );
+END_IF
 
 // -------------------------------------------------------------------------------------------------
 // Automatikkreise: Kacheln 1..cMAX_AK, ausgeblendet ausserhalb cERSTER..cLETZTER_AUTOMATIKKREIS
@@ -284,43 +305,46 @@ VISU_IB.sInitStatus := CONCAT('INIT: ', TO_STRING(Initialisierung.steplInitialis
 IF ( VISU_IB.wAKAuswahl < cERSTER_AUTOMATIKKREIS ) OR ( VISU_IB.wAKAuswahl > cLETZTER_AUTOMATIKKREIS ) THEN
   VISU_IB.wAKAuswahl := cERSTER_AUTOMATIKKREIS;
 END_IF
+IF blAnzeige THEN
 FOR wlAK := 1 TO VISU_IB.cMAX_AK DO
   VISU_IB.abAKAusblenden[wlAK] := ( wlAK < cERSTER_AUTOMATIKKREIS ) OR ( wlAK > cLETZTER_AUTOMATIKKREIS );
   IF NOT VISU_IB.abAKAusblenden[wlAK] THEN
-    IF Global_Vars.M_Automatik_Aktiv[wlAK] THEN
-      VISU_IB.astAK[wlAK].sText := 'Automatik';   VISU_IB.astAK[wlAK].dwFarbe := VISU_IB.cFARBE_BLAU_HELL;
-    ELSIF SystemCheck.abpCheck[wlAK] THEN
-      VISU_IB.astAK[wlAK].sText := 'Systemcheck'; VISU_IB.astAK[wlAK].dwFarbe := VISU_IB.cFARBE_GELB_HELL;
-    ELSIF Job_Stationen.abpReset[wlAK] THEN
-      VISU_IB.astAK[wlAK].sText := 'Reset';       VISU_IB.astAK[wlAK].dwFarbe := VISU_IB.cFARBE_ORANGE;
-    ELSE
-      VISU_IB.astAK[wlAK].sText := 'Hand';        VISU_IB.astAK[wlAK].dwFarbe := VISU_IB.cFARBE_GRAU_HELL;
-    END_IF
-    VISU_IB.astAK[wlAK].sText := CONCAT(CONCAT('AK ', WORD_TO_STRING(wlAK)), CONCAT(': ', VISU_IB.astAK[wlAK].sText));
+    fbSb.Init( ADR( VISU_IB.astAK[wlAK].sText ), SIZEOF( VISU_IB.astAK[wlAK].sText ) );
     IF wlAK = VISU_IB.wAKAuswahl THEN
-      VISU_IB.astAK[wlAK].sText := CONCAT('> ', VISU_IB.astAK[wlAK].sText);
+      fbSb.AddText( '> ' );
+    END_IF
+    fbSb.AddText( 'AK ' );
+    fbSb.AddUDINT( wlAK );
+    fbSb.AddText( ': ' );
+    IF Global_Vars.M_Automatik_Aktiv[wlAK] THEN
+      fbSb.AddText( 'Automatik' );   VISU_IB.astAK[wlAK].dwFarbe := VISU_IB.cFARBE_BLAU_HELL;
+    ELSIF SystemCheck.abpCheck[wlAK] THEN
+      fbSb.AddText( 'Systemcheck' ); VISU_IB.astAK[wlAK].dwFarbe := VISU_IB.cFARBE_GELB_HELL;
+    ELSIF Job_Stationen.abpReset[wlAK] THEN
+      fbSb.AddText( 'Reset' );       VISU_IB.astAK[wlAK].dwFarbe := VISU_IB.cFARBE_ORANGE;
+    ELSE
+      fbSb.AddText( 'Hand' );        VISU_IB.astAK[wlAK].dwFarbe := VISU_IB.cFARBE_GRAU_HELL;
     END_IF
   END_IF
 END_FOR
-VISU_IB.sAKAuswahl := CONCAT('Gewählter Automatikkreis: ', WORD_TO_STRING(VISU_IB.wAKAuswahl));
+fbSb.Init( ADR( VISU_IB.sAKAuswahl ), SIZEOF( VISU_IB.sAKAuswahl ) );
+fbSb.AddText( 'Gewählter Automatikkreis: ' );
+fbSb.AddUDINT( VISU_IB.wAKAuswahl );
+END_IF // blAnzeige
 
-rtlAKSystemcheck( CLK := VISU_IB.bAKSystemcheck );
-IF rtlAKSystemcheck.Q THEN
+IF VisuTaster.fbAKSystemcheck.Abholen() THEN
   SystemCheck.abpCheck[VISU_IB.wAKAuswahl] := TRUE;
 END_IF
-rtlAKAutomatik( CLK := VISU_IB.bAKAutomatik );
-IF rtlAKAutomatik.Q THEN
+IF VisuTaster.fbAKAutomatik.Abholen() THEN
   MMI_Vars.tMmi2SpsInfo.wAutomatikStartTransportLineNr := VISU_IB.wAKAuswahl;
   MMI_Vars.M_SB0_MMI_SORTIERUNGAUTOMATIKSTART          := TRUE;
 END_IF
 // Stopp: wAutomatikStopArea ist eine Bitmaske (AK n = Bit n-1)
-rtlAKStop( CLK := VISU_IB.bAKStop );
-IF rtlAKStop.Q THEN
+IF VisuTaster.fbAKStop.Abholen() THEN
   MMI_Vars.tMmi2SpsInfo.wAutomatikStopArea   := SHL(WORD#1, VISU_IB.wAKAuswahl - 1);
   MMI_Vars.M_SB0_MMI_SortierungAutomatik_Stop := TRUE;
 END_IF
-rtlStopAlle( CLK := VISU_IB.bStopAlle );
-IF rtlStopAlle.Q THEN
+IF VisuTaster.fbStopAlle.Abholen() THEN
   wlMaske := 0;
   FOR wlAK := cERSTER_AUTOMATIKKREIS TO cLETZTER_AUTOMATIKKREIS DO
     wlMaske := wlMaske OR SHL(WORD#1, wlAK - 1);
@@ -399,24 +423,30 @@ VISU_IB.bStStationGesperrt := blStStationFehler;
 VISU_IB.sStStationMeldung  := slStStation;
 VISU_IB.dwStStationFarbe   := SEL(blStStationFehler, SEL(blStStationWarnung, VISU_IB.cFARBE_GRUEN, VISU_IB.cFARBE_ORANGE), VISU_IB.cFARBE_ROT);
 
-rtlStAnlegen( CLK := VISU_IB.bStAnlegen );
-IF rtlStAnlegen.Q AND NOT blStAnlegenFehler THEN
+IF VisuTaster.fbStAnlegen.Abholen() AND NOT blStAnlegenFehler THEN
   Auftraege.bgInbetriebnahmeAnlegeAuftrag := TRUE;
-  VISU_IB.sLetzterAuftrag := CONCAT('Zuletzt gesendet: Anlegeauftrag Station ', WORD_TO_STRING(wlNr));
+  fbSb.Init( ADR( VISU_IB.sLetzterAuftrag ), SIZEOF( VISU_IB.sLetzterAuftrag ) );
+  fbSb.AddText( 'Zuletzt gesendet: Anlegeauftrag Station ' );
+  fbSb.AddUDINT( wlNr );
 END_IF
-rtlStStation( CLK := VISU_IB.bStStation );
-IF rtlStStation.Q AND NOT blStStationFehler THEN
+IF VisuTaster.fbStStation.Abholen() AND NOT blStStationFehler THEN
   Auftraege.bgInbetriebnahmeStationsauftrag := TRUE;
-  VISU_IB.sLetzterAuftrag := CONCAT('Zuletzt gesendet: Stationsauftrag Station ', WORD_TO_STRING(wlNr));
+  fbSb.Init( ADR( VISU_IB.sLetzterAuftrag ), SIZEOF( VISU_IB.sLetzterAuftrag ) );
+  fbSb.AddText( 'Zuletzt gesendet: Stationsauftrag Station ' );
+  fbSb.AddUDINT( wlNr );
 END_IF
 // Wand der Station als belegt setzen (Empfaenger-Wand)
-rtlStBelegt( CLK := VISU_IB.bStBelegt );
-IF rtlStBelegt.Q
+IF VisuTaster.fbStBelegt.Abholen()
    AND ( wlNr >= cERSTE_STATION ) AND ( wlNr <= cLETZTE_STATION )
    AND ( Auftraege.wlInbetriebnahmeQuellwand >= cWAND_1 ) AND ( Auftraege.wlInbetriebnahmeQuellwand <= cANZAHL_WAENDE )
 THEN
   Job_Stationen.AuftragsdatenWand[wlNr, Auftraege.wlInbetriebnahmeQuellwand].wAuftrag := eStation_Belegt;
-  VISU_IB.sLetzterAuftrag := CONCAT(CONCAT('Station ', WORD_TO_STRING(wlNr)), CONCAT(' Wand ', CONCAT(WORD_TO_STRING(Auftraege.wlInbetriebnahmeQuellwand), ' als belegt gesetzt')));
+  fbSb.Init( ADR( VISU_IB.sLetzterAuftrag ), SIZEOF( VISU_IB.sLetzterAuftrag ) );
+  fbSb.AddText( 'Station ' );
+  fbSb.AddUDINT( wlNr );
+  fbSb.AddText( ' Wand ' );
+  fbSb.AddUDINT( Auftraege.wlInbetriebnahmeQuellwand );
+  fbSb.AddText( ' als belegt gesetzt' );
 END_IF
 
 // -------------------------------------------------------------------------------------------------
@@ -477,35 +507,48 @@ VISU_IB.bShTransportGesperrt := blShTransportFehler;
 VISU_IB.sShTransportMeldung  := slShTransport;
 VISU_IB.dwShTransportFarbe   := SEL(blShTransportFehler, VISU_IB.cFARBE_GRUEN, VISU_IB.cFARBE_ROT);
 
-rtlShPositionieren( CLK := VISU_IB.bShPositionieren );
-IF rtlShPositionieren.Q AND NOT blShPosFehler THEN
+IF VisuTaster.fbShPositionieren.Abholen() AND NOT blShPosFehler THEN
   Auftraege.bgInbetriebnahmeShuttelverfahrAuftrag := TRUE;
-  VISU_IB.sLetzterAuftrag := CONCAT('Zuletzt gesendet: Positionieren Shuttle ', WORD_TO_STRING(wlNr));
+  fbSb.Init( ADR( VISU_IB.sLetzterAuftrag ), SIZEOF( VISU_IB.sLetzterAuftrag ) );
+  fbSb.AddText( 'Zuletzt gesendet: Positionieren Shuttle ' );
+  fbSb.AddUDINT( wlNr );
 END_IF
-rtlShEintransport( CLK := VISU_IB.bShEintransport );
-IF rtlShEintransport.Q AND NOT blShTransportFehler THEN
+IF VisuTaster.fbShEintransport.Abholen() AND NOT blShTransportFehler THEN
   Auftraege.bgInbetriebnahmeShuttleEintransportAuftrag := TRUE;
   Auftraege.bgInbetriebnahmeShuttleAustransportAuftrag := FALSE;
   Auftraege.bgInbetriebnahmeShuttelAuftrag             := TRUE;
-  VISU_IB.sLetzterAuftrag := CONCAT('Zuletzt gesendet: Eintransport Shuttle ', WORD_TO_STRING(wlNr));
+  fbSb.Init( ADR( VISU_IB.sLetzterAuftrag ), SIZEOF( VISU_IB.sLetzterAuftrag ) );
+  fbSb.AddText( 'Zuletzt gesendet: Eintransport Shuttle ' );
+  fbSb.AddUDINT( wlNr );
 END_IF
-rtlShAustransport( CLK := VISU_IB.bShAustransport );
-IF rtlShAustransport.Q AND NOT blShTransportFehler THEN
+IF VisuTaster.fbShAustransport.Abholen() AND NOT blShTransportFehler THEN
   Auftraege.bgInbetriebnahmeShuttleEintransportAuftrag := FALSE;
   Auftraege.bgInbetriebnahmeShuttleAustransportAuftrag := TRUE;
   Auftraege.bgInbetriebnahmeShuttelAuftrag             := TRUE;
-  VISU_IB.sLetzterAuftrag := CONCAT('Zuletzt gesendet: Austransport Shuttle ', WORD_TO_STRING(wlNr));
+  fbSb.Init( ADR( VISU_IB.sLetzterAuftrag ), SIZEOF( VISU_IB.sLetzterAuftrag ) );
+  fbSb.AddText( 'Zuletzt gesendet: Austransport Shuttle ' );
+  fbSb.AddUDINT( wlNr );
 END_IF
 
 // -------------------------------------------------------------------------------------------------
 // Aktuelle Position des gewaehlten Shuttles / Transfershuttles
+// - aus abgStationsstatusVisu (von den Stationen in der MainTask beschrieben): kein Zugriff auf die Stations-Instanzen
+//   aus der SlowTask, sonst gelten deren E/A-Kanaele als von zwei Tasks benutzt (C0373)
 // -------------------------------------------------------------------------------------------------
-wlNr := Auftraege.wlInbetriebnahmeShuttlenummer;
-IF ( wlNr >= cERSTES_SHUTTLE ) AND ( wlNr <= cLETZTES_SHUTTLE ) THEN
-  VISU_IB.sPosAktuell := CONCAT(CONCAT('Aktuelle Position: ', REAL_TO_STRING(Globale_Bausteine.aShuttle[wlNr].Querfahrt.rpAktPosition)), ' mm');
-ELSIF ( wlNr >= cERSTES_TRANSFERSHUTTLE ) AND ( wlNr <= cLETZTES_TRANSFERSHUTTLE ) THEN
-  VISU_IB.sPosAktuell := CONCAT(CONCAT('Aktuelle Position: ', REAL_TO_STRING(Globale_Bausteine.aTransfershuttles[wlNr].Querfahrt.rpAktPosition)), ' mm');
-ELSE
-  VISU_IB.sPosAktuell := 'Aktuelle Position: - (kein Shuttle gewählt)';
+IF blAnzeige THEN
+  wlNr := Auftraege.wlInbetriebnahmeShuttlenummer;
+  IF ( wlNr >= cERSTES_SHUTTLE ) AND ( wlNr <= cLETZTES_SHUTTLE ) THEN
+    fbSb.Init( ADR( VISU_IB.sPosAktuell ), SIZEOF( VISU_IB.sPosAktuell ) );
+    fbSb.AddText( 'Aktuelle Position: ' );
+    fbSb.AddFix( abgStationsstatusVisu[wlNr].rQuerfahrtIstPos, 1 );
+    fbSb.AddText( ' mm' );
+  ELSIF ( wlNr >= cERSTES_TRANSFERSHUTTLE ) AND ( wlNr <= cLETZTES_TRANSFERSHUTTLE ) THEN
+    fbSb.Init( ADR( VISU_IB.sPosAktuell ), SIZEOF( VISU_IB.sPosAktuell ) );
+    fbSb.AddText( 'Aktuelle Position: ' );
+    fbSb.AddFix( abgStationsstatusVisu[wlNr].rQuerfahrtIstPos, 1 );
+    fbSb.AddText( ' mm' );
+  ELSE
+    VISU_IB.sPosAktuell := 'Aktuelle Position: - (kein Shuttle gewählt)';
+  END_IF
 END_IF
 END_PROGRAM

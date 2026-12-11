@@ -107,15 +107,12 @@
 					"lineStyle": "hollow"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"SortJet  -  Handbetrieb Speicher","id":"5459"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "left",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":15,"style":"Bold","fontColor":{"color":"RGBA(255,255,255,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Titel2"
 				}
 			}
 		},
@@ -184,15 +181,12 @@
 					"lineStyle": "hollow"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"NOT-HALT OK","id":"5409"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":9,"style":"Bold","fontColor":{"color":"RGBA(255,255,255,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_UEBERSICHT.sLblNotHaltOK"
 				},
 				"stateVariables": {
 					"invisible": "NOT NotHalt.bpNotHaltOK"
@@ -220,15 +214,12 @@
 					"lineStyle": "hollow"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"NOT-HALT AUSGELÖST","id":"5408"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":9,"style":"Bold","fontColor":{"color":"RGBA(255,255,255,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_UEBERSICHT.sLblNotHaltAus"
 				},
 				"stateVariables": {
 					"invisible": "NotHalt.bpNotHaltOK OR NOT Global_Vars.gbFlashbit05sec"
@@ -256,15 +247,12 @@
 					"lineStyle": "hollow"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"NOT-HALT AUSGELÖST","id":"5408"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":9,"style":"Bold","fontColor":{"color":"RGBA(255,255,255,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_UEBERSICHT.sLblNotHaltAus"
 				},
 				"stateVariables": {
 					"invisible": "NotHalt.bpNotHaltOK OR Global_Vars.gbFlashbit05sec"
@@ -509,15 +497,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Reset","id":"43"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(214,69,69,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sLblReset"
 				},
 				"colorVariables": {
 					"toggleColor": "VISU_HAND.st101.bResetTaster"
@@ -553,15 +538,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Reset","id":"43"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(176,184,193,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sLblReset"
 				},
 				"stateVariables": {
 					"invisible": "NOT VISU_HAND.st101.bResetGesperrt"
@@ -589,15 +571,12 @@
 					"lineStyle": "hollow"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Riemen","id":"5418"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "left",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(31,41,51,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Riemen"
 				},
 				"stateVariables": {
 					"invisible": "NOT VISU_HAND.st101.abZeileVorhanden[1]"
@@ -625,15 +604,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"<< Zurück","id":"5417"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(47,128,237,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Zur_Zurueck"
 				},
 				"colorVariables": {
 					"toggleColor": "VISU_VARS.bgVISUGlastransportZurueck[101,1]"
@@ -669,15 +645,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"<< Zurück","id":"5417"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(176,184,193,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Zur_Zurueck"
 				},
 				"stateVariables": {
 					"invisible": "(NOT VISU_HAND.st101.bGesperrt) OR NOT VISU_HAND.st101.abZeileVorhanden[1]"
@@ -705,15 +678,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Vor >>","id":"5416"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(47,128,237,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Vor_Vor"
 				},
 				"colorVariables": {
 					"toggleColor": "VISU_VARS.bgVISUGlastransportVor[101,1]"
@@ -749,15 +719,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Vor >>","id":"5416"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(176,184,193,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Vor_Vor"
 				},
 				"stateVariables": {
 					"invisible": "(NOT VISU_HAND.st101.bGesperrt) OR NOT VISU_HAND.st101.abZeileVorhanden[1]"
@@ -853,15 +820,12 @@
 					"lineStyle": "hollow"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Gebläse","id":"5420"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "left",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(31,41,51,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Geblaese"
 				},
 				"stateVariables": {
 					"invisible": "NOT VISU_HAND.st101.abZeileVorhanden[2]"
@@ -889,15 +853,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Ein / Aus","id":"5419"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(28,79,153,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Ein_Aus"
 				},
 				"stateVariables": {
 					"invisible": "(VISU_HAND.st101.bGesperrt OR VISU_VARS.bgVISUGeblaese[101,1]) OR NOT VISU_HAND.st101.abZeileVorhanden[2]"
@@ -930,15 +891,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Ein / Aus","id":"5419"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(255,255,255,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Ein_Aus"
 				},
 				"stateVariables": {
 					"invisible": "(VISU_HAND.st101.bGesperrt OR NOT VISU_VARS.bgVISUGeblaese[101,1]) OR NOT VISU_HAND.st101.abZeileVorhanden[2]"
@@ -971,15 +929,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Ein / Aus","id":"5419"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(176,184,193,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Ein_Aus"
 				},
 				"stateVariables": {
 					"invisible": "(NOT VISU_HAND.st101.bGesperrt) OR NOT VISU_HAND.st101.abZeileVorhanden[2]"
@@ -1075,15 +1030,12 @@
 					"lineStyle": "hollow"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Öffnung","id":"5458"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "left",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(31,41,51,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Oeffnung"
 				},
 				"stateVariables": {
 					"invisible": "NOT VISU_HAND.st101.abZeileVorhanden[3]"
@@ -1111,15 +1063,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"16 mm","id":"5455"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(47,128,237,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_16mm"
 				},
 				"colorVariables": {
 					"toggleColor": "VISU_VARS.bgVISUGlastransportOeffnungMinimal[101,1]"
@@ -1155,15 +1104,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"16 mm","id":"5455"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(176,184,193,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_16mm"
 				},
 				"stateVariables": {
 					"invisible": "(NOT VISU_HAND.st101.bGesperrt) OR NOT VISU_HAND.st101.abZeileVorhanden[3]"
@@ -1191,15 +1137,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"23 mm","id":"5454"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(47,128,237,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_23mm"
 				},
 				"colorVariables": {
 					"toggleColor": "VISU_VARS.bgVISUGlastransportOeffnungMittel[101,1]"
@@ -1235,15 +1178,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"23 mm","id":"5454"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(176,184,193,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_23mm"
 				},
 				"stateVariables": {
 					"invisible": "(NOT VISU_HAND.st101.bGesperrt) OR NOT VISU_HAND.st101.abZeileVorhanden[3]"
@@ -1339,15 +1279,12 @@
 					"lineStyle": "hollow"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Querfahrt","id":"1922"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "left",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(31,41,51,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Querfahrt"
 				},
 				"stateVariables": {
 					"invisible": "NOT VISU_HAND.st101.abZeileVorhanden[5]"
@@ -1375,15 +1312,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"- Minus","id":"5446"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(47,128,237,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Minus_Minus"
 				},
 				"colorVariables": {
 					"toggleColor": "VISU_VARS.bgVISUQuerfahrtZurueck[101]"
@@ -1419,15 +1353,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"- Minus","id":"5446"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(176,184,193,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Minus_Minus"
 				},
 				"stateVariables": {
 					"invisible": "(NOT VISU_HAND.st101.bGesperrt) OR NOT VISU_HAND.st101.abZeileVorhanden[5]"
@@ -1455,15 +1386,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"+ Plus","id":"5445"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(47,128,237,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Plus_Plus"
 				},
 				"colorVariables": {
 					"toggleColor": "VISU_VARS.bgVISUQuerfahrtVor[101]"
@@ -1499,15 +1427,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"+ Plus","id":"5445"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(176,184,193,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Plus_Plus"
 				},
 				"stateVariables": {
 					"invisible": "(NOT VISU_HAND.st101.bGesperrt) OR NOT VISU_HAND.st101.abZeileVorhanden[5]"
@@ -1535,15 +1460,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Referenz","id":"591"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(47,128,237,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Referenz"
 				},
 				"colorVariables": {
 					"toggleColor": "VISU_VARS.bgVISUQuerfahrtReferenz[101]"
@@ -1579,15 +1501,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Referenz","id":"591"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(176,184,193,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Referenz"
 				},
 				"stateVariables": {
 					"invisible": "(NOT VISU_HAND.st101.bGesperrt) OR NOT VISU_HAND.st101.abZeileVorhanden[5]"
@@ -1683,15 +1602,12 @@
 					"lineStyle": "hollow"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Schmierung","id":"5444"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "left",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(31,41,51,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Schmierung"
 				},
 				"stateVariables": {
 					"invisible": "NOT VISU_HAND.st101.abZeileVorhanden[6]"
@@ -1719,15 +1635,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Starten","id":"5443"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(47,128,237,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Starten"
 				},
 				"colorVariables": {
 					"toggleColor": "VISU_VARS.bgVISUZentralschmierungStarten[101]"
@@ -1763,15 +1676,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Starten","id":"5443"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(176,184,193,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Starten"
 				},
 				"stateVariables": {
 					"invisible": "(NOT VISU_HAND.st101.bGesperrt) OR NOT VISU_HAND.st101.abZeileVorhanden[6]"
@@ -1981,15 +1891,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Reset","id":"43"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(214,69,69,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sLblReset"
 				},
 				"colorVariables": {
 					"toggleColor": "VISU_HAND.st102.bResetTaster"
@@ -2025,15 +1932,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Reset","id":"43"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(176,184,193,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sLblReset"
 				},
 				"stateVariables": {
 					"invisible": "NOT VISU_HAND.st102.bResetGesperrt"
@@ -2061,15 +1965,12 @@
 					"lineStyle": "hollow"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Riemen","id":"5418"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "left",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(31,41,51,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Riemen"
 				},
 				"stateVariables": {
 					"invisible": "NOT VISU_HAND.st102.abZeileVorhanden[1]"
@@ -2097,15 +1998,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"<< Zurück","id":"5417"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(47,128,237,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Zur_Zurueck"
 				},
 				"colorVariables": {
 					"toggleColor": "VISU_VARS.bgVISUGlastransportZurueck[102,1]"
@@ -2141,15 +2039,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"<< Zurück","id":"5417"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(176,184,193,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Zur_Zurueck"
 				},
 				"stateVariables": {
 					"invisible": "(NOT VISU_HAND.st102.bGesperrt) OR NOT VISU_HAND.st102.abZeileVorhanden[1]"
@@ -2177,15 +2072,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Vor >>","id":"5416"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(47,128,237,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Vor_Vor"
 				},
 				"colorVariables": {
 					"toggleColor": "VISU_VARS.bgVISUGlastransportVor[102,1]"
@@ -2221,15 +2113,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Vor >>","id":"5416"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(176,184,193,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Vor_Vor"
 				},
 				"stateVariables": {
 					"invisible": "(NOT VISU_HAND.st102.bGesperrt) OR NOT VISU_HAND.st102.abZeileVorhanden[1]"
@@ -2325,15 +2214,12 @@
 					"lineStyle": "hollow"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Gebläse","id":"5420"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "left",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(31,41,51,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Geblaese"
 				},
 				"stateVariables": {
 					"invisible": "NOT VISU_HAND.st102.abZeileVorhanden[2]"
@@ -2361,15 +2247,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Ein / Aus","id":"5419"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(28,79,153,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Ein_Aus"
 				},
 				"stateVariables": {
 					"invisible": "(VISU_HAND.st102.bGesperrt OR VISU_VARS.bgVISUGeblaese[102,1]) OR NOT VISU_HAND.st102.abZeileVorhanden[2]"
@@ -2402,15 +2285,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Ein / Aus","id":"5419"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(255,255,255,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Ein_Aus"
 				},
 				"stateVariables": {
 					"invisible": "(VISU_HAND.st102.bGesperrt OR NOT VISU_VARS.bgVISUGeblaese[102,1]) OR NOT VISU_HAND.st102.abZeileVorhanden[2]"
@@ -2443,15 +2323,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Ein / Aus","id":"5419"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(176,184,193,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Ein_Aus"
 				},
 				"stateVariables": {
 					"invisible": "(NOT VISU_HAND.st102.bGesperrt) OR NOT VISU_HAND.st102.abZeileVorhanden[2]"
@@ -2547,15 +2424,12 @@
 					"lineStyle": "hollow"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Öffnung","id":"5458"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "left",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(31,41,51,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Oeffnung"
 				},
 				"stateVariables": {
 					"invisible": "NOT VISU_HAND.st102.abZeileVorhanden[3]"
@@ -2583,15 +2457,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"16 mm","id":"5455"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(47,128,237,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_16mm"
 				},
 				"colorVariables": {
 					"toggleColor": "VISU_VARS.bgVISUGlastransportOeffnungMinimal[102,1]"
@@ -2627,15 +2498,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"16 mm","id":"5455"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(176,184,193,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_16mm"
 				},
 				"stateVariables": {
 					"invisible": "(NOT VISU_HAND.st102.bGesperrt) OR NOT VISU_HAND.st102.abZeileVorhanden[3]"
@@ -2663,15 +2531,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"23 mm","id":"5454"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(47,128,237,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_23mm"
 				},
 				"colorVariables": {
 					"toggleColor": "VISU_VARS.bgVISUGlastransportOeffnungMittel[102,1]"
@@ -2707,15 +2572,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"23 mm","id":"5454"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(176,184,193,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_23mm"
 				},
 				"stateVariables": {
 					"invisible": "(NOT VISU_HAND.st102.bGesperrt) OR NOT VISU_HAND.st102.abZeileVorhanden[3]"
@@ -2811,15 +2673,12 @@
 					"lineStyle": "hollow"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Querfahrt","id":"1922"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "left",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(31,41,51,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Querfahrt"
 				},
 				"stateVariables": {
 					"invisible": "NOT VISU_HAND.st102.abZeileVorhanden[5]"
@@ -2847,15 +2706,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"- Minus","id":"5446"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(47,128,237,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Minus_Minus"
 				},
 				"colorVariables": {
 					"toggleColor": "VISU_VARS.bgVISUQuerfahrtZurueck[102]"
@@ -2891,15 +2747,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"- Minus","id":"5446"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(176,184,193,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Minus_Minus"
 				},
 				"stateVariables": {
 					"invisible": "(NOT VISU_HAND.st102.bGesperrt) OR NOT VISU_HAND.st102.abZeileVorhanden[5]"
@@ -2927,15 +2780,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"+ Plus","id":"5445"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(47,128,237,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Plus_Plus"
 				},
 				"colorVariables": {
 					"toggleColor": "VISU_VARS.bgVISUQuerfahrtVor[102]"
@@ -2971,15 +2821,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"+ Plus","id":"5445"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(176,184,193,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Plus_Plus"
 				},
 				"stateVariables": {
 					"invisible": "(NOT VISU_HAND.st102.bGesperrt) OR NOT VISU_HAND.st102.abZeileVorhanden[5]"
@@ -3007,15 +2854,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Referenz","id":"591"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(47,128,237,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Referenz"
 				},
 				"colorVariables": {
 					"toggleColor": "VISU_VARS.bgVISUQuerfahrtReferenz[102]"
@@ -3051,15 +2895,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Referenz","id":"591"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(176,184,193,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Referenz"
 				},
 				"stateVariables": {
 					"invisible": "(NOT VISU_HAND.st102.bGesperrt) OR NOT VISU_HAND.st102.abZeileVorhanden[5]"
@@ -3155,15 +2996,12 @@
 					"lineStyle": "hollow"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Schmierung","id":"5444"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "left",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(31,41,51,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Schmierung"
 				},
 				"stateVariables": {
 					"invisible": "NOT VISU_HAND.st102.abZeileVorhanden[6]"
@@ -3191,15 +3029,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Starten","id":"5443"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(47,128,237,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Starten"
 				},
 				"colorVariables": {
 					"toggleColor": "VISU_VARS.bgVISUZentralschmierungStarten[102]"
@@ -3235,15 +3070,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Starten","id":"5443"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(176,184,193,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Starten"
 				},
 				"stateVariables": {
 					"invisible": "(NOT VISU_HAND.st102.bGesperrt) OR NOT VISU_HAND.st102.abZeileVorhanden[6]"
@@ -3339,15 +3171,12 @@
 					"lineStyle": "hollow"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Gr.-Achse","id":"5457"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "left",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(31,41,51,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Greiferachse"
 				},
 				"stateVariables": {
 					"invisible": "NOT VISU_HAND.st102.abZeileVorhanden[7]"
@@ -3375,15 +3204,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"<< Zurück","id":"5417"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(47,128,237,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Zur_Zurueck"
 				},
 				"colorVariables": {
 					"toggleColor": "VISU_VARS.bgVISUGreiferZurueck[102,1]"
@@ -3419,15 +3245,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"<< Zurück","id":"5417"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(176,184,193,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Zur_Zurueck"
 				},
 				"stateVariables": {
 					"invisible": "(NOT VISU_HAND.st102.bGesperrt) OR NOT VISU_HAND.st102.abZeileVorhanden[7]"
@@ -3455,15 +3278,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Vor >>","id":"5416"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(47,128,237,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Vor_Vor"
 				},
 				"colorVariables": {
 					"toggleColor": "VISU_VARS.bgVISUGreiferVor[102,1]"
@@ -3499,15 +3319,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Vor >>","id":"5416"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(176,184,193,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Vor_Vor"
 				},
 				"stateVariables": {
 					"invisible": "(NOT VISU_HAND.st102.bGesperrt) OR NOT VISU_HAND.st102.abZeileVorhanden[7]"
@@ -3535,15 +3352,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Referenz","id":"591"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(47,128,237,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Referenz"
 				},
 				"colorVariables": {
 					"toggleColor": "VISU_VARS.bgVISUGreiferReferenz[102,1]"
@@ -3579,15 +3393,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Referenz","id":"591"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(176,184,193,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Referenz"
 				},
 				"stateVariables": {
 					"invisible": "(NOT VISU_HAND.st102.bGesperrt) OR NOT VISU_HAND.st102.abZeileVorhanden[7]"
@@ -3683,15 +3494,12 @@
 					"lineStyle": "hollow"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Greifer","id":"1677"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "left",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(31,41,51,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Greifer"
 				},
 				"stateVariables": {
 					"invisible": "NOT VISU_HAND.st102.abZeileVorhanden[8]"
@@ -3719,15 +3527,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Einfahren","id":"5424"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(47,128,237,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Einfahren"
 				},
 				"colorVariables": {
 					"toggleColor": "VISU_VARS.bgVISUGreiferEinfahren[102,1]"
@@ -3763,15 +3568,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Einfahren","id":"5424"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(176,184,193,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Einfahren"
 				},
 				"stateVariables": {
 					"invisible": "(NOT VISU_HAND.st102.bGesperrt) OR NOT VISU_HAND.st102.abZeileVorhanden[8]"
@@ -3799,15 +3601,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Ausfahren","id":"5423"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(47,128,237,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Ausfahren"
 				},
 				"colorVariables": {
 					"toggleColor": "VISU_VARS.bgVISUGreiferAusfahren[102,1]"
@@ -3843,15 +3642,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Ausfahren","id":"5423"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(176,184,193,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Ausfahren"
 				},
 				"stateVariables": {
 					"invisible": "(NOT VISU_HAND.st102.bGesperrt) OR NOT VISU_HAND.st102.abZeileVorhanden[8]"
@@ -3947,15 +3743,12 @@
 					"lineStyle": "hollow"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Zange","id":"5456"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "left",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(31,41,51,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Zange"
 				},
 				"stateVariables": {
 					"invisible": "NOT VISU_HAND.st102.abZeileVorhanden[9]"
@@ -3983,15 +3776,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"16 mm","id":"5455"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":6.75,"style":"Bold","fontColor":{"color":"RGBA(47,128,237,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_16mm"
 				},
 				"colorVariables": {
 					"toggleColor": "VISU_VARS.bgVISUGreiferZangeOeffnen16mm[102,1]"
@@ -4027,15 +3817,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"16 mm","id":"5455"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":6.75,"style":"Bold","fontColor":{"color":"RGBA(176,184,193,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_16mm"
 				},
 				"stateVariables": {
 					"invisible": "(NOT VISU_HAND.st102.bGesperrt) OR NOT VISU_HAND.st102.abZeileVorhanden[9]"
@@ -4063,15 +3850,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"23 mm","id":"5454"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":6.75,"style":"Bold","fontColor":{"color":"RGBA(47,128,237,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_23mm"
 				},
 				"colorVariables": {
 					"toggleColor": "VISU_VARS.bgVISUGreiferZangeOeffnen23mm[102,1]"
@@ -4107,15 +3891,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"23 mm","id":"5454"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":6.75,"style":"Bold","fontColor":{"color":"RGBA(176,184,193,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_23mm"
 				},
 				"stateVariables": {
 					"invisible": "(NOT VISU_HAND.st102.bGesperrt) OR NOT VISU_HAND.st102.abZeileVorhanden[9]"
@@ -4143,15 +3924,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"29 mm","id":"5453"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":6.75,"style":"Bold","fontColor":{"color":"RGBA(47,128,237,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_29mm"
 				},
 				"colorVariables": {
 					"toggleColor": "VISU_VARS.bgVISUGreiferZangeOeffnen29mm[102,1]"
@@ -4187,15 +3965,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"29 mm","id":"5453"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":6.75,"style":"Bold","fontColor":{"color":"RGBA(176,184,193,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_29mm"
 				},
 				"stateVariables": {
 					"invisible": "(NOT VISU_HAND.st102.bGesperrt) OR NOT VISU_HAND.st102.abZeileVorhanden[9]"
@@ -4223,15 +3998,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Schließen","id":"5412"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":6.75,"style":"Bold","fontColor":{"color":"RGBA(47,128,237,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Schliessen"
 				},
 				"colorVariables": {
 					"toggleColor": "VISU_VARS.bgVISUGreiferZangeSchliessen[102,1]"
@@ -4267,15 +4039,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Schließen","id":"5412"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":6.75,"style":"Bold","fontColor":{"color":"RGBA(176,184,193,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Schliessen"
 				},
 				"stateVariables": {
 					"invisible": "(NOT VISU_HAND.st102.bGesperrt) OR NOT VISU_HAND.st102.abZeileVorhanden[9]"
@@ -4371,15 +4140,12 @@
 					"lineStyle": "hollow"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Rückhalter","id":"5452"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "left",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(31,41,51,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Rueckhalter"
 				},
 				"stateVariables": {
 					"invisible": "NOT VISU_HAND.st102.abZeileVorhanden[10]"
@@ -4407,15 +4173,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Ausfahren","id":"5423"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(47,128,237,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Ausfahren"
 				},
 				"colorVariables": {
 					"toggleColor": "VISU_VARS.bgVISUGreiferGlasRueckhalterAusfahren[102,1]"
@@ -4451,15 +4214,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Ausfahren","id":"5423"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(176,184,193,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Ausfahren"
 				},
 				"stateVariables": {
 					"invisible": "(NOT VISU_HAND.st102.bGesperrt) OR NOT VISU_HAND.st102.abZeileVorhanden[10]"
@@ -4669,15 +4429,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Reset","id":"43"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(214,69,69,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sLblReset"
 				},
 				"colorVariables": {
 					"toggleColor": "VISU_HAND.st151.bResetTaster"
@@ -4713,15 +4470,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Reset","id":"43"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(176,184,193,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sLblReset"
 				},
 				"stateVariables": {
 					"invisible": "NOT VISU_HAND.st151.bResetGesperrt"
@@ -4749,15 +4503,12 @@
 					"lineStyle": "hollow"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Riemen","id":"5418"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "left",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(31,41,51,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Riemen"
 				},
 				"stateVariables": {
 					"invisible": "NOT VISU_HAND.st151.abZeileVorhanden[1]"
@@ -4785,15 +4536,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"<< Zurück","id":"5417"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(47,128,237,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Zur_Zurueck"
 				},
 				"colorVariables": {
 					"toggleColor": "VISU_VARS.bgVISUGlastransportZurueck[151,1]"
@@ -4829,15 +4577,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"<< Zurück","id":"5417"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(176,184,193,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Zur_Zurueck"
 				},
 				"stateVariables": {
 					"invisible": "(NOT VISU_HAND.st151.bGesperrt) OR NOT VISU_HAND.st151.abZeileVorhanden[1]"
@@ -4865,15 +4610,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Vor >>","id":"5416"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(47,128,237,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Vor_Vor"
 				},
 				"colorVariables": {
 					"toggleColor": "VISU_VARS.bgVISUGlastransportVor[151,1]"
@@ -4909,15 +4651,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Vor >>","id":"5416"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(176,184,193,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Vor_Vor"
 				},
 				"stateVariables": {
 					"invisible": "(NOT VISU_HAND.st151.bGesperrt) OR NOT VISU_HAND.st151.abZeileVorhanden[1]"
@@ -5013,15 +4752,12 @@
 					"lineStyle": "hollow"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Riemen Hub","id":"5451"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "left",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(31,41,51,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Riemen_Hub"
 				},
 				"stateVariables": {
 					"invisible": "NOT VISU_HAND.st151.abZeileVorhanden[2]"
@@ -5049,15 +4785,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Anheben","id":"5450"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(28,79,153,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Anheben"
 				},
 				"stateVariables": {
 					"invisible": "(VISU_HAND.st151.bGesperrt OR VISU_VARS.bgVisuTFSRiemenAnheben[151]) OR NOT VISU_HAND.st151.abZeileVorhanden[2]"
@@ -5090,15 +4823,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Anheben","id":"5450"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(255,255,255,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Anheben"
 				},
 				"stateVariables": {
 					"invisible": "(VISU_HAND.st151.bGesperrt OR NOT VISU_VARS.bgVisuTFSRiemenAnheben[151]) OR NOT VISU_HAND.st151.abZeileVorhanden[2]"
@@ -5131,15 +4861,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Anheben","id":"5450"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(176,184,193,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Anheben"
 				},
 				"stateVariables": {
 					"invisible": "(NOT VISU_HAND.st151.bGesperrt) OR NOT VISU_HAND.st151.abZeileVorhanden[2]"
@@ -5235,15 +4962,12 @@
 					"lineStyle": "hollow"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Abfr. Einl.","id":"5449"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "left",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(31,41,51,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Abfr_Einl"
 				},
 				"stateVariables": {
 					"invisible": "NOT VISU_HAND.st151.abZeileVorhanden[3]"
@@ -5271,15 +4995,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Heben","id":"5431"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(28,79,153,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Heben"
 				},
 				"stateVariables": {
 					"invisible": "(VISU_HAND.st151.bGesperrt OR VISU_VARS.bgVisuTFSAbfrageEinlaufAuf[151]) OR NOT VISU_HAND.st151.abZeileVorhanden[3]"
@@ -5312,15 +5033,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Heben","id":"5431"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(255,255,255,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Heben"
 				},
 				"stateVariables": {
 					"invisible": "(VISU_HAND.st151.bGesperrt OR NOT VISU_VARS.bgVisuTFSAbfrageEinlaufAuf[151]) OR NOT VISU_HAND.st151.abZeileVorhanden[3]"
@@ -5353,15 +5071,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Heben","id":"5431"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(176,184,193,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Heben"
 				},
 				"stateVariables": {
 					"invisible": "(NOT VISU_HAND.st151.bGesperrt) OR NOT VISU_HAND.st151.abZeileVorhanden[3]"
@@ -5389,15 +5104,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Luft ein","id":"5447"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(28,79,153,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Luft_ein"
 				},
 				"stateVariables": {
 					"invisible": "(VISU_HAND.st151.bGesperrt OR VISU_VARS.bgVisuTFSAbfrageEinlaufEin[151]) OR NOT VISU_HAND.st151.abZeileVorhanden[3]"
@@ -5430,15 +5142,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Luft ein","id":"5447"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(255,255,255,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Luft_ein"
 				},
 				"stateVariables": {
 					"invisible": "(VISU_HAND.st151.bGesperrt OR NOT VISU_VARS.bgVisuTFSAbfrageEinlaufEin[151]) OR NOT VISU_HAND.st151.abZeileVorhanden[3]"
@@ -5471,15 +5180,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Luft ein","id":"5447"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(176,184,193,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Luft_ein"
 				},
 				"stateVariables": {
 					"invisible": "(NOT VISU_HAND.st151.bGesperrt) OR NOT VISU_HAND.st151.abZeileVorhanden[3]"
@@ -5575,15 +5281,12 @@
 					"lineStyle": "hollow"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Abfr. Ausl.","id":"5448"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "left",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(31,41,51,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Abfr_Ausl"
 				},
 				"stateVariables": {
 					"invisible": "NOT VISU_HAND.st151.abZeileVorhanden[4]"
@@ -5611,15 +5314,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Heben","id":"5431"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(28,79,153,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Heben"
 				},
 				"stateVariables": {
 					"invisible": "(VISU_HAND.st151.bGesperrt OR VISU_VARS.bgVisuTFSAbfrageAuslaufAuf[151]) OR NOT VISU_HAND.st151.abZeileVorhanden[4]"
@@ -5652,15 +5352,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Heben","id":"5431"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(255,255,255,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Heben"
 				},
 				"stateVariables": {
 					"invisible": "(VISU_HAND.st151.bGesperrt OR NOT VISU_VARS.bgVisuTFSAbfrageAuslaufAuf[151]) OR NOT VISU_HAND.st151.abZeileVorhanden[4]"
@@ -5693,15 +5390,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Heben","id":"5431"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(176,184,193,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Heben"
 				},
 				"stateVariables": {
 					"invisible": "(NOT VISU_HAND.st151.bGesperrt) OR NOT VISU_HAND.st151.abZeileVorhanden[4]"
@@ -5729,15 +5423,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Luft ein","id":"5447"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(28,79,153,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Luft_ein"
 				},
 				"stateVariables": {
 					"invisible": "(VISU_HAND.st151.bGesperrt OR VISU_VARS.bgVisuTFSAbfrageAuslaufEin[151]) OR NOT VISU_HAND.st151.abZeileVorhanden[4]"
@@ -5770,15 +5461,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Luft ein","id":"5447"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(255,255,255,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Luft_ein"
 				},
 				"stateVariables": {
 					"invisible": "(VISU_HAND.st151.bGesperrt OR NOT VISU_VARS.bgVisuTFSAbfrageAuslaufEin[151]) OR NOT VISU_HAND.st151.abZeileVorhanden[4]"
@@ -5811,15 +5499,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Luft ein","id":"5447"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(176,184,193,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Luft_ein"
 				},
 				"stateVariables": {
 					"invisible": "(NOT VISU_HAND.st151.bGesperrt) OR NOT VISU_HAND.st151.abZeileVorhanden[4]"
@@ -5915,15 +5600,12 @@
 					"lineStyle": "hollow"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Querfahrt","id":"1922"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "left",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(31,41,51,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Querfahrt"
 				},
 				"stateVariables": {
 					"invisible": "NOT VISU_HAND.st151.abZeileVorhanden[5]"
@@ -5951,15 +5633,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"- Minus","id":"5446"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(47,128,237,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Minus_Minus"
 				},
 				"colorVariables": {
 					"toggleColor": "VISU_VARS.bgVisuTFSQuerfahrtZurueck[151]"
@@ -5995,15 +5674,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"- Minus","id":"5446"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(176,184,193,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Minus_Minus"
 				},
 				"stateVariables": {
 					"invisible": "(NOT VISU_HAND.st151.bGesperrt) OR NOT VISU_HAND.st151.abZeileVorhanden[5]"
@@ -6031,15 +5707,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"+ Plus","id":"5445"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(47,128,237,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Plus_Plus"
 				},
 				"colorVariables": {
 					"toggleColor": "VISU_VARS.bgVisuTFSQuerfahrtVor[151]"
@@ -6075,15 +5748,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"+ Plus","id":"5445"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(176,184,193,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Plus_Plus"
 				},
 				"stateVariables": {
 					"invisible": "(NOT VISU_HAND.st151.bGesperrt) OR NOT VISU_HAND.st151.abZeileVorhanden[5]"
@@ -6111,15 +5781,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Referenz","id":"591"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(47,128,237,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Referenz"
 				},
 				"colorVariables": {
 					"toggleColor": "VISU_VARS.bgVisuTFSQuerfahrtReferenz[151]"
@@ -6155,15 +5822,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Referenz","id":"591"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(176,184,193,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Referenz"
 				},
 				"stateVariables": {
 					"invisible": "(NOT VISU_HAND.st151.bGesperrt) OR NOT VISU_HAND.st151.abZeileVorhanden[5]"
@@ -6259,15 +5923,12 @@
 					"lineStyle": "hollow"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Schmierung","id":"5444"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "left",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(31,41,51,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Schmierung"
 				},
 				"stateVariables": {
 					"invisible": "NOT VISU_HAND.st151.abZeileVorhanden[6]"
@@ -6295,15 +5956,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Starten","id":"5443"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(47,128,237,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Starten"
 				},
 				"colorVariables": {
 					"toggleColor": "VISU_VARS.bgVisuTFSZentralschmierungStarten[151]"
@@ -6339,15 +5997,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Starten","id":"5443"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(176,184,193,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Starten"
 				},
 				"stateVariables": {
 					"invisible": "(NOT VISU_HAND.st151.bGesperrt) OR NOT VISU_HAND.st151.abZeileVorhanden[6]"
@@ -6557,15 +6212,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Reset","id":"43"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(214,69,69,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sLblReset"
 				},
 				"colorVariables": {
 					"toggleColor": "VISU_HAND.st152.bResetTaster"
@@ -6601,15 +6253,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Reset","id":"43"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(176,184,193,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sLblReset"
 				},
 				"stateVariables": {
 					"invisible": "NOT VISU_HAND.st152.bResetGesperrt"
@@ -6637,15 +6286,12 @@
 					"lineStyle": "hollow"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Riemen","id":"5418"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "left",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(31,41,51,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Riemen"
 				},
 				"stateVariables": {
 					"invisible": "NOT VISU_HAND.st152.abZeileVorhanden[1]"
@@ -6673,15 +6319,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"<< Zurück","id":"5417"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(47,128,237,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Zur_Zurueck"
 				},
 				"colorVariables": {
 					"toggleColor": "VISU_VARS.bgVISUGlastransportZurueck[152,1]"
@@ -6717,15 +6360,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"<< Zurück","id":"5417"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(176,184,193,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Zur_Zurueck"
 				},
 				"stateVariables": {
 					"invisible": "(NOT VISU_HAND.st152.bGesperrt) OR NOT VISU_HAND.st152.abZeileVorhanden[1]"
@@ -6753,15 +6393,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Vor >>","id":"5416"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(47,128,237,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Vor_Vor"
 				},
 				"colorVariables": {
 					"toggleColor": "VISU_VARS.bgVISUGlastransportVor[152,1]"
@@ -6797,15 +6434,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Vor >>","id":"5416"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(176,184,193,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Vor_Vor"
 				},
 				"stateVariables": {
 					"invisible": "(NOT VISU_HAND.st152.bGesperrt) OR NOT VISU_HAND.st152.abZeileVorhanden[1]"
@@ -6901,15 +6535,12 @@
 					"lineStyle": "hollow"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Riemen Hub","id":"5451"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "left",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(31,41,51,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Riemen_Hub"
 				},
 				"stateVariables": {
 					"invisible": "NOT VISU_HAND.st152.abZeileVorhanden[2]"
@@ -6937,15 +6568,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Anheben","id":"5450"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(28,79,153,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Anheben"
 				},
 				"stateVariables": {
 					"invisible": "(VISU_HAND.st152.bGesperrt OR VISU_VARS.bgVisuTFSRiemenAnheben[152]) OR NOT VISU_HAND.st152.abZeileVorhanden[2]"
@@ -6978,15 +6606,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Anheben","id":"5450"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(255,255,255,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Anheben"
 				},
 				"stateVariables": {
 					"invisible": "(VISU_HAND.st152.bGesperrt OR NOT VISU_VARS.bgVisuTFSRiemenAnheben[152]) OR NOT VISU_HAND.st152.abZeileVorhanden[2]"
@@ -7019,15 +6644,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Anheben","id":"5450"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(176,184,193,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Anheben"
 				},
 				"stateVariables": {
 					"invisible": "(NOT VISU_HAND.st152.bGesperrt) OR NOT VISU_HAND.st152.abZeileVorhanden[2]"
@@ -7123,15 +6745,12 @@
 					"lineStyle": "hollow"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Abfr. Einl.","id":"5449"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "left",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(31,41,51,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Abfr_Einl"
 				},
 				"stateVariables": {
 					"invisible": "NOT VISU_HAND.st152.abZeileVorhanden[3]"
@@ -7159,15 +6778,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Heben","id":"5431"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(28,79,153,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Heben"
 				},
 				"stateVariables": {
 					"invisible": "(VISU_HAND.st152.bGesperrt OR VISU_VARS.bgVisuTFSAbfrageEinlaufAuf[152]) OR NOT VISU_HAND.st152.abZeileVorhanden[3]"
@@ -7200,15 +6816,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Heben","id":"5431"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(255,255,255,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Heben"
 				},
 				"stateVariables": {
 					"invisible": "(VISU_HAND.st152.bGesperrt OR NOT VISU_VARS.bgVisuTFSAbfrageEinlaufAuf[152]) OR NOT VISU_HAND.st152.abZeileVorhanden[3]"
@@ -7241,15 +6854,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Heben","id":"5431"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(176,184,193,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Heben"
 				},
 				"stateVariables": {
 					"invisible": "(NOT VISU_HAND.st152.bGesperrt) OR NOT VISU_HAND.st152.abZeileVorhanden[3]"
@@ -7277,15 +6887,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Luft ein","id":"5447"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(28,79,153,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Luft_ein"
 				},
 				"stateVariables": {
 					"invisible": "(VISU_HAND.st152.bGesperrt OR VISU_VARS.bgVisuTFSAbfrageEinlaufEin[152]) OR NOT VISU_HAND.st152.abZeileVorhanden[3]"
@@ -7318,15 +6925,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Luft ein","id":"5447"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(255,255,255,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Luft_ein"
 				},
 				"stateVariables": {
 					"invisible": "(VISU_HAND.st152.bGesperrt OR NOT VISU_VARS.bgVisuTFSAbfrageEinlaufEin[152]) OR NOT VISU_HAND.st152.abZeileVorhanden[3]"
@@ -7359,15 +6963,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Luft ein","id":"5447"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(176,184,193,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Luft_ein"
 				},
 				"stateVariables": {
 					"invisible": "(NOT VISU_HAND.st152.bGesperrt) OR NOT VISU_HAND.st152.abZeileVorhanden[3]"
@@ -7463,15 +7064,12 @@
 					"lineStyle": "hollow"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Abfr. Ausl.","id":"5448"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "left",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(31,41,51,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Abfr_Ausl"
 				},
 				"stateVariables": {
 					"invisible": "NOT VISU_HAND.st152.abZeileVorhanden[4]"
@@ -7499,15 +7097,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Heben","id":"5431"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(28,79,153,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Heben"
 				},
 				"stateVariables": {
 					"invisible": "(VISU_HAND.st152.bGesperrt OR VISU_VARS.bgVisuTFSAbfrageAuslaufAuf[152]) OR NOT VISU_HAND.st152.abZeileVorhanden[4]"
@@ -7540,15 +7135,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Heben","id":"5431"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(255,255,255,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Heben"
 				},
 				"stateVariables": {
 					"invisible": "(VISU_HAND.st152.bGesperrt OR NOT VISU_VARS.bgVisuTFSAbfrageAuslaufAuf[152]) OR NOT VISU_HAND.st152.abZeileVorhanden[4]"
@@ -7581,15 +7173,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Heben","id":"5431"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(176,184,193,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Heben"
 				},
 				"stateVariables": {
 					"invisible": "(NOT VISU_HAND.st152.bGesperrt) OR NOT VISU_HAND.st152.abZeileVorhanden[4]"
@@ -7617,15 +7206,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Luft ein","id":"5447"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(28,79,153,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Luft_ein"
 				},
 				"stateVariables": {
 					"invisible": "(VISU_HAND.st152.bGesperrt OR VISU_VARS.bgVisuTFSAbfrageAuslaufEin[152]) OR NOT VISU_HAND.st152.abZeileVorhanden[4]"
@@ -7658,15 +7244,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Luft ein","id":"5447"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(255,255,255,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Luft_ein"
 				},
 				"stateVariables": {
 					"invisible": "(VISU_HAND.st152.bGesperrt OR NOT VISU_VARS.bgVisuTFSAbfrageAuslaufEin[152]) OR NOT VISU_HAND.st152.abZeileVorhanden[4]"
@@ -7699,15 +7282,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Luft ein","id":"5447"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(176,184,193,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Luft_ein"
 				},
 				"stateVariables": {
 					"invisible": "(NOT VISU_HAND.st152.bGesperrt) OR NOT VISU_HAND.st152.abZeileVorhanden[4]"
@@ -7803,15 +7383,12 @@
 					"lineStyle": "hollow"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Querfahrt","id":"1922"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "left",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(31,41,51,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Querfahrt"
 				},
 				"stateVariables": {
 					"invisible": "NOT VISU_HAND.st152.abZeileVorhanden[5]"
@@ -7839,15 +7416,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"- Minus","id":"5446"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(47,128,237,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Minus_Minus"
 				},
 				"colorVariables": {
 					"toggleColor": "VISU_VARS.bgVisuTFSQuerfahrtZurueck[152]"
@@ -7883,15 +7457,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"- Minus","id":"5446"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(176,184,193,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Minus_Minus"
 				},
 				"stateVariables": {
 					"invisible": "(NOT VISU_HAND.st152.bGesperrt) OR NOT VISU_HAND.st152.abZeileVorhanden[5]"
@@ -7919,15 +7490,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"+ Plus","id":"5445"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(47,128,237,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Plus_Plus"
 				},
 				"colorVariables": {
 					"toggleColor": "VISU_VARS.bgVisuTFSQuerfahrtVor[152]"
@@ -7963,15 +7531,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"+ Plus","id":"5445"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(176,184,193,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Plus_Plus"
 				},
 				"stateVariables": {
 					"invisible": "(NOT VISU_HAND.st152.bGesperrt) OR NOT VISU_HAND.st152.abZeileVorhanden[5]"
@@ -7999,15 +7564,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Referenz","id":"591"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(47,128,237,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Referenz"
 				},
 				"colorVariables": {
 					"toggleColor": "VISU_VARS.bgVisuTFSQuerfahrtReferenz[152]"
@@ -8043,15 +7605,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Referenz","id":"591"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(176,184,193,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Referenz"
 				},
 				"stateVariables": {
 					"invisible": "(NOT VISU_HAND.st152.bGesperrt) OR NOT VISU_HAND.st152.abZeileVorhanden[5]"
@@ -8147,15 +7706,12 @@
 					"lineStyle": "hollow"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Schmierung","id":"5444"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "left",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(31,41,51,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Schmierung"
 				},
 				"stateVariables": {
 					"invisible": "NOT VISU_HAND.st152.abZeileVorhanden[6]"
@@ -8183,15 +7739,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Starten","id":"5443"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(47,128,237,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Starten"
 				},
 				"colorVariables": {
 					"toggleColor": "VISU_VARS.bgVisuTFSZentralschmierungStarten[152]"
@@ -8227,15 +7780,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Starten","id":"5443"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(176,184,193,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Starten"
 				},
 				"stateVariables": {
 					"invisible": "(NOT VISU_HAND.st152.bGesperrt) OR NOT VISU_HAND.st152.abZeileVorhanden[6]"
@@ -8445,15 +7995,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Reset","id":"43"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(214,69,69,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sLblReset"
 				},
 				"colorVariables": {
 					"toggleColor": "VISU_HAND.astFW[301].bResetTaster"
@@ -8489,15 +8036,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Reset","id":"43"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(176,184,193,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sLblReset"
 				},
 				"stateVariables": {
 					"invisible": "NOT VISU_HAND.astFW[301].bResetGesperrt"
@@ -8525,15 +8069,12 @@
 					"lineStyle": "hollow"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Rolltor","id":"1489"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "left",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(31,41,51,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Rolltor"
 				},
 				"stateVariables": {
 					"invisible": "NOT VISU_HAND.astFW[301].abZeileVorhanden[1]"
@@ -8561,15 +8102,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Runter","id":"5442"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(28,79,153,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Runter"
 				},
 				"stateVariables": {
 					"invisible": "(VISU_HAND.astFW[301].bGesperrt OR VISU_VARS.bgVISUFWRolltorRunter[301]) OR NOT VISU_HAND.astFW[301].abZeileVorhanden[1]"
@@ -8602,15 +8140,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Runter","id":"5442"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(255,255,255,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Runter"
 				},
 				"stateVariables": {
 					"invisible": "(VISU_HAND.astFW[301].bGesperrt OR NOT VISU_VARS.bgVISUFWRolltorRunter[301]) OR NOT VISU_HAND.astFW[301].abZeileVorhanden[1]"
@@ -8643,15 +8178,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Runter","id":"5442"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(176,184,193,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Runter"
 				},
 				"stateVariables": {
 					"invisible": "(NOT VISU_HAND.astFW[301].bGesperrt) OR NOT VISU_HAND.astFW[301].abZeileVorhanden[1]"
@@ -8679,15 +8211,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Hoch","id":"5441"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(28,79,153,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Hoch"
 				},
 				"stateVariables": {
 					"invisible": "(VISU_HAND.astFW[301].bGesperrt OR VISU_VARS.bgVISUFWRolltorHoch[301]) OR NOT VISU_HAND.astFW[301].abZeileVorhanden[1]"
@@ -8720,15 +8249,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Hoch","id":"5441"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(255,255,255,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Hoch"
 				},
 				"stateVariables": {
 					"invisible": "(VISU_HAND.astFW[301].bGesperrt OR NOT VISU_VARS.bgVISUFWRolltorHoch[301]) OR NOT VISU_HAND.astFW[301].abZeileVorhanden[1]"
@@ -8761,15 +8287,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Hoch","id":"5441"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(176,184,193,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Hoch"
 				},
 				"stateVariables": {
 					"invisible": "(NOT VISU_HAND.astFW[301].bGesperrt) OR NOT VISU_HAND.astFW[301].abZeileVorhanden[1]"
@@ -8865,15 +8388,12 @@
 					"lineStyle": "hollow"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Gegenhalter","id":"642"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "left",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(31,41,51,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Gegenhalter"
 				},
 				"stateVariables": {
 					"invisible": "NOT VISU_HAND.astFW[301].abZeileVorhanden[2]"
@@ -8901,15 +8421,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Öffnen","id":"106"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(47,128,237,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Oeffnen"
 				},
 				"colorVariables": {
 					"toggleColor": "VISU_VARS.bgVISUFWGegenhalterEinfahren[301]"
@@ -8945,15 +8462,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Öffnen","id":"106"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(176,184,193,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Oeffnen"
 				},
 				"stateVariables": {
 					"invisible": "(NOT VISU_HAND.astFW[301].bGesperrt) OR NOT VISU_HAND.astFW[301].abZeileVorhanden[2]"
@@ -8981,15 +8495,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Schließen","id":"5412"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(47,128,237,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Schliessen"
 				},
 				"colorVariables": {
 					"toggleColor": "VISU_VARS.bgVISUFWGegenhalterAusfahren[301]"
@@ -9025,15 +8536,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Schließen","id":"5412"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(176,184,193,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Schliessen"
 				},
 				"stateVariables": {
 					"invisible": "(NOT VISU_HAND.astFW[301].bGesperrt) OR NOT VISU_HAND.astFW[301].abZeileVorhanden[2]"
@@ -9243,15 +8751,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Reset","id":"43"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(214,69,69,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sLblReset"
 				},
 				"colorVariables": {
 					"toggleColor": "VISU_HAND.astFW[302].bResetTaster"
@@ -9287,15 +8792,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Reset","id":"43"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(176,184,193,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sLblReset"
 				},
 				"stateVariables": {
 					"invisible": "NOT VISU_HAND.astFW[302].bResetGesperrt"
@@ -9323,15 +8825,12 @@
 					"lineStyle": "hollow"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Rolltor","id":"1489"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "left",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(31,41,51,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Rolltor"
 				},
 				"stateVariables": {
 					"invisible": "NOT VISU_HAND.astFW[302].abZeileVorhanden[1]"
@@ -9359,15 +8858,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Runter","id":"5442"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(28,79,153,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Runter"
 				},
 				"stateVariables": {
 					"invisible": "(VISU_HAND.astFW[302].bGesperrt OR VISU_VARS.bgVISUFWRolltorRunter[302]) OR NOT VISU_HAND.astFW[302].abZeileVorhanden[1]"
@@ -9400,15 +8896,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Runter","id":"5442"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(255,255,255,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Runter"
 				},
 				"stateVariables": {
 					"invisible": "(VISU_HAND.astFW[302].bGesperrt OR NOT VISU_VARS.bgVISUFWRolltorRunter[302]) OR NOT VISU_HAND.astFW[302].abZeileVorhanden[1]"
@@ -9441,15 +8934,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Runter","id":"5442"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(176,184,193,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Runter"
 				},
 				"stateVariables": {
 					"invisible": "(NOT VISU_HAND.astFW[302].bGesperrt) OR NOT VISU_HAND.astFW[302].abZeileVorhanden[1]"
@@ -9477,15 +8967,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Hoch","id":"5441"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(28,79,153,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Hoch"
 				},
 				"stateVariables": {
 					"invisible": "(VISU_HAND.astFW[302].bGesperrt OR VISU_VARS.bgVISUFWRolltorHoch[302]) OR NOT VISU_HAND.astFW[302].abZeileVorhanden[1]"
@@ -9518,15 +9005,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Hoch","id":"5441"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(255,255,255,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Hoch"
 				},
 				"stateVariables": {
 					"invisible": "(VISU_HAND.astFW[302].bGesperrt OR NOT VISU_VARS.bgVISUFWRolltorHoch[302]) OR NOT VISU_HAND.astFW[302].abZeileVorhanden[1]"
@@ -9559,15 +9043,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Hoch","id":"5441"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(176,184,193,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Hoch"
 				},
 				"stateVariables": {
 					"invisible": "(NOT VISU_HAND.astFW[302].bGesperrt) OR NOT VISU_HAND.astFW[302].abZeileVorhanden[1]"
@@ -9663,15 +9144,12 @@
 					"lineStyle": "hollow"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Gegenhalter","id":"642"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "left",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(31,41,51,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Gegenhalter"
 				},
 				"stateVariables": {
 					"invisible": "NOT VISU_HAND.astFW[302].abZeileVorhanden[2]"
@@ -9699,15 +9177,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Öffnen","id":"106"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(47,128,237,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Oeffnen"
 				},
 				"colorVariables": {
 					"toggleColor": "VISU_VARS.bgVISUFWGegenhalterEinfahren[302]"
@@ -9743,15 +9218,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Öffnen","id":"106"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(176,184,193,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Oeffnen"
 				},
 				"stateVariables": {
 					"invisible": "(NOT VISU_HAND.astFW[302].bGesperrt) OR NOT VISU_HAND.astFW[302].abZeileVorhanden[2]"
@@ -9779,15 +9251,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Schließen","id":"5412"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(47,128,237,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Schliessen"
 				},
 				"colorVariables": {
 					"toggleColor": "VISU_VARS.bgVISUFWGegenhalterAusfahren[302]"
@@ -9823,15 +9292,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Schließen","id":"5412"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(176,184,193,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Schliessen"
 				},
 				"stateVariables": {
 					"invisible": "(NOT VISU_HAND.astFW[302].bGesperrt) OR NOT VISU_HAND.astFW[302].abZeileVorhanden[2]"
@@ -10041,15 +9507,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Reset","id":"43"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(214,69,69,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sLblReset"
 				},
 				"colorVariables": {
 					"toggleColor": "VISU_HAND.astFW[303].bResetTaster"
@@ -10085,15 +9548,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Reset","id":"43"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(176,184,193,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sLblReset"
 				},
 				"stateVariables": {
 					"invisible": "NOT VISU_HAND.astFW[303].bResetGesperrt"
@@ -10121,15 +9581,12 @@
 					"lineStyle": "hollow"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Rolltor","id":"1489"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "left",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(31,41,51,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Rolltor"
 				},
 				"stateVariables": {
 					"invisible": "NOT VISU_HAND.astFW[303].abZeileVorhanden[1]"
@@ -10157,15 +9614,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Runter","id":"5442"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(28,79,153,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Runter"
 				},
 				"stateVariables": {
 					"invisible": "(VISU_HAND.astFW[303].bGesperrt OR VISU_VARS.bgVISUFWRolltorRunter[303]) OR NOT VISU_HAND.astFW[303].abZeileVorhanden[1]"
@@ -10198,15 +9652,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Runter","id":"5442"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(255,255,255,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Runter"
 				},
 				"stateVariables": {
 					"invisible": "(VISU_HAND.astFW[303].bGesperrt OR NOT VISU_VARS.bgVISUFWRolltorRunter[303]) OR NOT VISU_HAND.astFW[303].abZeileVorhanden[1]"
@@ -10239,15 +9690,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Runter","id":"5442"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(176,184,193,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Runter"
 				},
 				"stateVariables": {
 					"invisible": "(NOT VISU_HAND.astFW[303].bGesperrt) OR NOT VISU_HAND.astFW[303].abZeileVorhanden[1]"
@@ -10275,15 +9723,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Hoch","id":"5441"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(28,79,153,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Hoch"
 				},
 				"stateVariables": {
 					"invisible": "(VISU_HAND.astFW[303].bGesperrt OR VISU_VARS.bgVISUFWRolltorHoch[303]) OR NOT VISU_HAND.astFW[303].abZeileVorhanden[1]"
@@ -10316,15 +9761,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Hoch","id":"5441"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(255,255,255,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Hoch"
 				},
 				"stateVariables": {
 					"invisible": "(VISU_HAND.astFW[303].bGesperrt OR NOT VISU_VARS.bgVISUFWRolltorHoch[303]) OR NOT VISU_HAND.astFW[303].abZeileVorhanden[1]"
@@ -10357,15 +9799,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Hoch","id":"5441"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(176,184,193,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Hoch"
 				},
 				"stateVariables": {
 					"invisible": "(NOT VISU_HAND.astFW[303].bGesperrt) OR NOT VISU_HAND.astFW[303].abZeileVorhanden[1]"
@@ -10461,15 +9900,12 @@
 					"lineStyle": "hollow"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Gegenhalter","id":"642"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "left",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(31,41,51,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Gegenhalter"
 				},
 				"stateVariables": {
 					"invisible": "NOT VISU_HAND.astFW[303].abZeileVorhanden[2]"
@@ -10497,15 +9933,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Öffnen","id":"106"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(47,128,237,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Oeffnen"
 				},
 				"colorVariables": {
 					"toggleColor": "VISU_VARS.bgVISUFWGegenhalterEinfahren[303]"
@@ -10541,15 +9974,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Öffnen","id":"106"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(176,184,193,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Oeffnen"
 				},
 				"stateVariables": {
 					"invisible": "(NOT VISU_HAND.astFW[303].bGesperrt) OR NOT VISU_HAND.astFW[303].abZeileVorhanden[2]"
@@ -10577,15 +10007,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Schließen","id":"5412"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(47,128,237,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Schliessen"
 				},
 				"colorVariables": {
 					"toggleColor": "VISU_VARS.bgVISUFWGegenhalterAusfahren[303]"
@@ -10621,15 +10048,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Schließen","id":"5412"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(176,184,193,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Schliessen"
 				},
 				"stateVariables": {
 					"invisible": "(NOT VISU_HAND.astFW[303].bGesperrt) OR NOT VISU_HAND.astFW[303].abZeileVorhanden[2]"
@@ -10839,15 +10263,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Reset","id":"43"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(214,69,69,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sLblReset"
 				},
 				"colorVariables": {
 					"toggleColor": "VISU_HAND.astFW[304].bResetTaster"
@@ -10883,15 +10304,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Reset","id":"43"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(176,184,193,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sLblReset"
 				},
 				"stateVariables": {
 					"invisible": "NOT VISU_HAND.astFW[304].bResetGesperrt"
@@ -10919,15 +10337,12 @@
 					"lineStyle": "hollow"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Rolltor","id":"1489"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "left",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(31,41,51,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Rolltor"
 				},
 				"stateVariables": {
 					"invisible": "NOT VISU_HAND.astFW[304].abZeileVorhanden[1]"
@@ -10955,15 +10370,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Runter","id":"5442"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(28,79,153,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Runter"
 				},
 				"stateVariables": {
 					"invisible": "(VISU_HAND.astFW[304].bGesperrt OR VISU_VARS.bgVISUFWRolltorRunter[304]) OR NOT VISU_HAND.astFW[304].abZeileVorhanden[1]"
@@ -10996,15 +10408,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Runter","id":"5442"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(255,255,255,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Runter"
 				},
 				"stateVariables": {
 					"invisible": "(VISU_HAND.astFW[304].bGesperrt OR NOT VISU_VARS.bgVISUFWRolltorRunter[304]) OR NOT VISU_HAND.astFW[304].abZeileVorhanden[1]"
@@ -11037,15 +10446,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Runter","id":"5442"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(176,184,193,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Runter"
 				},
 				"stateVariables": {
 					"invisible": "(NOT VISU_HAND.astFW[304].bGesperrt) OR NOT VISU_HAND.astFW[304].abZeileVorhanden[1]"
@@ -11073,15 +10479,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Hoch","id":"5441"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(28,79,153,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Hoch"
 				},
 				"stateVariables": {
 					"invisible": "(VISU_HAND.astFW[304].bGesperrt OR VISU_VARS.bgVISUFWRolltorHoch[304]) OR NOT VISU_HAND.astFW[304].abZeileVorhanden[1]"
@@ -11114,15 +10517,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Hoch","id":"5441"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(255,255,255,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Hoch"
 				},
 				"stateVariables": {
 					"invisible": "(VISU_HAND.astFW[304].bGesperrt OR NOT VISU_VARS.bgVISUFWRolltorHoch[304]) OR NOT VISU_HAND.astFW[304].abZeileVorhanden[1]"
@@ -11155,15 +10555,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Hoch","id":"5441"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(176,184,193,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Hoch"
 				},
 				"stateVariables": {
 					"invisible": "(NOT VISU_HAND.astFW[304].bGesperrt) OR NOT VISU_HAND.astFW[304].abZeileVorhanden[1]"
@@ -11259,15 +10656,12 @@
 					"lineStyle": "hollow"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Gegenhalter","id":"642"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "left",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(31,41,51,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Gegenhalter"
 				},
 				"stateVariables": {
 					"invisible": "NOT VISU_HAND.astFW[304].abZeileVorhanden[2]"
@@ -11295,15 +10689,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Öffnen","id":"106"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(47,128,237,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Oeffnen"
 				},
 				"colorVariables": {
 					"toggleColor": "VISU_VARS.bgVISUFWGegenhalterEinfahren[304]"
@@ -11339,15 +10730,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Öffnen","id":"106"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(176,184,193,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Oeffnen"
 				},
 				"stateVariables": {
 					"invisible": "(NOT VISU_HAND.astFW[304].bGesperrt) OR NOT VISU_HAND.astFW[304].abZeileVorhanden[2]"
@@ -11375,15 +10763,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Schließen","id":"5412"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(47,128,237,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Schliessen"
 				},
 				"colorVariables": {
 					"toggleColor": "VISU_VARS.bgVISUFWGegenhalterAusfahren[304]"
@@ -11419,15 +10804,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Schließen","id":"5412"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(176,184,193,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Schliessen"
 				},
 				"stateVariables": {
 					"invisible": "(NOT VISU_HAND.astFW[304].bGesperrt) OR NOT VISU_HAND.astFW[304].abZeileVorhanden[2]"
@@ -11637,15 +11019,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Reset","id":"43"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(214,69,69,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sLblReset"
 				},
 				"colorVariables": {
 					"toggleColor": "VISU_HAND.astFW[305].bResetTaster"
@@ -11681,15 +11060,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Reset","id":"43"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(176,184,193,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sLblReset"
 				},
 				"stateVariables": {
 					"invisible": "NOT VISU_HAND.astFW[305].bResetGesperrt"
@@ -11717,15 +11093,12 @@
 					"lineStyle": "hollow"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Rolltor","id":"1489"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "left",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(31,41,51,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Rolltor"
 				},
 				"stateVariables": {
 					"invisible": "NOT VISU_HAND.astFW[305].abZeileVorhanden[1]"
@@ -11753,15 +11126,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Runter","id":"5442"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(28,79,153,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Runter"
 				},
 				"stateVariables": {
 					"invisible": "(VISU_HAND.astFW[305].bGesperrt OR VISU_VARS.bgVISUFWRolltorRunter[305]) OR NOT VISU_HAND.astFW[305].abZeileVorhanden[1]"
@@ -11794,15 +11164,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Runter","id":"5442"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(255,255,255,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Runter"
 				},
 				"stateVariables": {
 					"invisible": "(VISU_HAND.astFW[305].bGesperrt OR NOT VISU_VARS.bgVISUFWRolltorRunter[305]) OR NOT VISU_HAND.astFW[305].abZeileVorhanden[1]"
@@ -11835,15 +11202,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Runter","id":"5442"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(176,184,193,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Runter"
 				},
 				"stateVariables": {
 					"invisible": "(NOT VISU_HAND.astFW[305].bGesperrt) OR NOT VISU_HAND.astFW[305].abZeileVorhanden[1]"
@@ -11871,15 +11235,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Hoch","id":"5441"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(28,79,153,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Hoch"
 				},
 				"stateVariables": {
 					"invisible": "(VISU_HAND.astFW[305].bGesperrt OR VISU_VARS.bgVISUFWRolltorHoch[305]) OR NOT VISU_HAND.astFW[305].abZeileVorhanden[1]"
@@ -11912,15 +11273,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Hoch","id":"5441"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(255,255,255,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Hoch"
 				},
 				"stateVariables": {
 					"invisible": "(VISU_HAND.astFW[305].bGesperrt OR NOT VISU_VARS.bgVISUFWRolltorHoch[305]) OR NOT VISU_HAND.astFW[305].abZeileVorhanden[1]"
@@ -11953,15 +11311,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Hoch","id":"5441"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(176,184,193,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Hoch"
 				},
 				"stateVariables": {
 					"invisible": "(NOT VISU_HAND.astFW[305].bGesperrt) OR NOT VISU_HAND.astFW[305].abZeileVorhanden[1]"
@@ -12057,15 +11412,12 @@
 					"lineStyle": "hollow"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Gegenhalter","id":"642"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "left",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(31,41,51,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Gegenhalter"
 				},
 				"stateVariables": {
 					"invisible": "NOT VISU_HAND.astFW[305].abZeileVorhanden[2]"
@@ -12093,15 +11445,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Öffnen","id":"106"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(47,128,237,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Oeffnen"
 				},
 				"colorVariables": {
 					"toggleColor": "VISU_VARS.bgVISUFWGegenhalterEinfahren[305]"
@@ -12137,15 +11486,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Öffnen","id":"106"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(176,184,193,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Oeffnen"
 				},
 				"stateVariables": {
 					"invisible": "(NOT VISU_HAND.astFW[305].bGesperrt) OR NOT VISU_HAND.astFW[305].abZeileVorhanden[2]"
@@ -12173,15 +11519,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Schließen","id":"5412"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(47,128,237,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Schliessen"
 				},
 				"colorVariables": {
 					"toggleColor": "VISU_VARS.bgVISUFWGegenhalterAusfahren[305]"
@@ -12217,15 +11560,12 @@
 					"lineStyle": "solid"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Schließen","id":"5412"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "centeredHorizontal",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Bold","fontColor":{"color":"RGBA(176,184,193,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Schliessen"
 				},
 				"stateVariables": {
 					"invisible": "(NOT VISU_HAND.astFW[305].bGesperrt) OR NOT VISU_HAND.astFW[305].abZeileVorhanden[2]"
@@ -12294,18 +11634,16 @@
 					"lineStyle": "hollow"
 				},
 				"texts": {
-					"text": {"text":"%s","id":"2456"}
+					"text": {"text":"Taster (weiß) = Tippbetrieb solange gedrückt   |   Schalter (blau hinterlegt wenn EIN) = Ein/Aus   |   Gesperrt = grau","id":"5411"}
 				},
 				"textProperties": {
 					"horizontalAlignment": "left",
 					"verticalAlignment": "centered",
 					"font": {"family":"Arial","size":7.5,"style":"Regular","fontColor":{"color":"RGBA(82,96,109,255)"}}
-				},
-				"textVariables": {
-					"text": "VISU_HAND.sL_Legende"
 				}
 			}
-		}
+		},
+		{"element": {"name": "GenElemInst_896", "type": "roundedRectangle", "elementId": 896}, "properties": {"position": {"x": 1147, "y": 805, "width": 130, "height": 22, "angle": 0}, "center": {"x": 1212, "y": 816}, "colors": {"normalColors": {"frameColor": {"color": "RGBA(150,160,170,255)"}, "fillColor": {"color": "RGBA(225,228,232,255)"}}, "alarmColors": {"frameColor": {"color": "RGBA(39,140,70,255)"}, "fillColor": {"color": "RGBA(200,240,210,255)"}}}, "appearance": {"lineWidth": 1, "fillAttributes": "filled", "lineStyle": "solid"}, "texts": {"text": {"text": "Visu-Daten aktiv", "id": "5535"}}, "textProperties": {"horizontalAlignment": "centeredHorizontal", "verticalAlignment": "centered", "font": {"family": "Arial", "size": 7.5, "style": "Bold", "fontColor": {"color": "RGBA(31,41,51,255)"}}}, "colorVariables": {"toggleColor": "VISU_VARS.bgVisuAktiv"}}, "inputConfiguration": {"toggle": {"variable": "VISU_VARS.bgVisuSchalter"}}}
 	],
 	"background": {
 		"useImage": false,
@@ -12317,7 +11655,7 @@
 			{
 				"version": 2,
 				"width": 1281,
-				"height": 801
+				"height": 831
 			}
 		]
 	}

@@ -219,8 +219,8 @@
 				},
 				"texts": {
 					"text": {
-						"text": "%s",
-						"id": "2456"
+						"text": "SCHRITTKETTEN-LOGGER   (Zeile 0 = neuester Schritt)",
+						"id": "5543"
 					}
 				},
 				"textProperties": {
@@ -234,9 +234,6 @@
 							"color": "RGBA(203,210,217,255)"
 						}
 					}
-				},
-				"textVariables": {
-					"text": "VISU_IB.sLblLogger"
 				}
 			}
 		},
@@ -20420,6 +20417,75 @@
 				},
 				"textVariables": {
 					"text": "VISU_IB.astLogZeile[31].astSpalte[7].sText"
+				}
+			}
+		},
+		{
+			"element": {
+				"name": "GenElemInst_302",
+				"type": "roundedRectangle",
+				"elementId": 302
+			},
+			"properties": {
+				"position": {
+					"x": 866,
+					"y": 614,
+					"width": 130,
+					"height": 22,
+					"angle": 0
+				},
+				"center": {
+					"x": 931,
+					"y": 625
+				},
+				"colors": {
+					"normalColors": {
+						"frameColor": {
+							"color": "RGBA(150,160,170,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(225,228,232,255)"
+						}
+					},
+					"alarmColors": {
+						"frameColor": {
+							"color": "RGBA(39,140,70,255)"
+						},
+						"fillColor": {
+							"color": "RGBA(200,240,210,255)"
+						}
+					}
+				},
+				"appearance": {
+					"lineWidth": 1,
+					"fillAttributes": "filled",
+					"lineStyle": "solid"
+				},
+				"texts": {
+					"text": {
+						"text": "Visu-Daten aktiv",
+						"id": "5535"
+					}
+				},
+				"textProperties": {
+					"horizontalAlignment": "centeredHorizontal",
+					"verticalAlignment": "centered",
+					"font": {
+						"family": "Arial",
+						"size": 7.5,
+						"style": "Bold",
+						"fontColor": {
+							"color": "RGBA(31,41,51,255)"
+						}
+					}
+				},
+				"colorVariables": {
+					"toggleColor": "VISU_VARS.bgVisuAktiv"
+				}
+			},
+			"inputConfiguration": {
+				"toggle": {
+					"variable": "VISU_VARS.bgVisuSchalter"
 				}
 			}
 		}

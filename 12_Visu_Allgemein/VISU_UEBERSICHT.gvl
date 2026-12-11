@@ -10,7 +10,6 @@ NAMESPACE VISU_UEBERSICHT
 VAR_GLOBAL
   // Kopfzeile / Anlagenstatus
   sTitel            : STRING(80) := 'SortJet -  Anlagenübersicht';
-  sUntertitel       : STRING(120) := 'Anlegetisch 201/205 > Eckübergabe 204 > Drehstation 207 > Shuttle 101 > Speicher > Shuttle 102 > Fächerwagen';
   stAutomatik       : VisuUeb_Lampe_ST;
   stSK1             : VisuUeb_Lampe_ST;
   stSK2             : VisuUeb_Lampe_ST;
@@ -21,7 +20,6 @@ VAR_GLOBAL
   astDurchgang          : ARRAY[1..cMAX_DURCHGAENGE] OF VisuUeb_Lampe_ST;
   abDurchgangVorhanden  : ARRAY[1..cMAX_DURCHGAENGE] OF BOOL;
   sLblTueren            : STRING(20) := 'TÜREN';
-  sLblDurchgaenge       : STRING(20) := 'DURCHGÄNGE';
   stDruckluft       : VisuUeb_Lampe_ST;
   stSchaltschrank   : VisuUeb_Lampe_ST;
   stEtherCAT        : VisuUeb_Lampe_ST;
@@ -59,29 +57,7 @@ VAR_GLOBAL
   stAchse152        : VisuUeb_Achse_ST;
 
   // feste Beschriftungen (Visu nutzt ausschließlich Textvariablen)
-  sLblSensoren      : STRING(40) := 'E       EV      AV       A';
-  sLblSpeicher      : STRING(40) := 'S O R T I E R S P E I C H E R';
-  sLblShuttle101    : STRING(40) := 'SHUTTLE 101';
-  sLblTS151         : STRING(40) := 'TRANSFERSHUTTLE 151';
   sLblReset         : STRING(40) := 'Skalierung neu lernen';
-  sLblLegende       : STRING(120) := 'Grün = Automatik    Orange = Hand    Blau = Reset / Referenz    Rot = Störung    Grau = deaktiviert';
-  sLblNotHaltOK     : STRING(40) := 'NOT-HALT OK';
-  sLblNotHaltAus    : STRING(40) := 'NOT-HALT AUSGELÖST';
-  sLblStatus        : STRING(40) := 'ANLAGENSTATUS';
-  sLblQuerfahrt     : STRING(40) := 'QUERFAHRT';
-  sLblIst           : STRING(20) := 'Ist';
-  sLblZiel          : STRING(20) := 'Ziel';
-  sLblSpeed         : STRING(20) := 'v';
-  sLblE             : STRING(4)  := 'E';
-  sLblEV            : STRING(4)  := 'EV';
-  sLblAV            : STRING(4)  := 'AV';
-  sLblA             : STRING(4)  := 'A';
-  sLblAS            : STRING(4)  := 'AS';
-  sLblQuer101       : STRING(60) := 'QUERFAHRT SHUTTLE 101';
-  sLblQuer102       : STRING(60) := 'QUERFAHRT SHUTTLE 102';
-  sLblWagen101      : STRING(20) := '101';
-  sLblWagen102      : STRING(20) := '102';
-  sLblZielMarke     : STRING(10) := 'ZIEL';
 
   // Bedienung
   bSkalierungNeuLernen : BOOL;

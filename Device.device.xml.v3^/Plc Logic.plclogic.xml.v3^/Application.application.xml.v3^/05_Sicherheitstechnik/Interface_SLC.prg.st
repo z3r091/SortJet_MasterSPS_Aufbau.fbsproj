@@ -51,6 +51,9 @@ VAR
   wVisuIndex                                     : WORD;
   sVisuStoerung                                  : STRING(160);
   sVisuOffen                                     : STRING(80);
+  blVisuNamenInit                                : BOOL; // Namen 'SK n' / 'Tuer n' einmalig gebildet
+  fbSb, fbSbStoerung, fbSbOffen                  : StringBuilder_FB; // Texte ohne CONCAT
+  blVisuStoerung, blVisuOffen                    : BOOL; // mind. ein Eintrag in sVisuStoerung / sVisuOffen
 
 END_VAR
 

@@ -212,6 +212,11 @@ VAR
   wlAktiveBetriebsart                 : AntriebsBetriebsart_EN;
   wlAngeforderteBetriebsart           : AntriebsBetriebsart_EN;
   udiErrorFromECat                    : UDINT;
+  blUnbenutztDefaultsGesetzt          : BOOL;  // unbelegte Instanz: Defaults einmalig ausgefuehrt
+  blDummyDefaultsGesetzt              : BOOL;  // Dummy-Achse 65: Defaults einmalig ausgefuehrt
+  udilDiagnoseNr                      : UDINT; // DiagnoseAuswertung nur bei Aenderung der Fehlernummer
+  udilDiagnoseNrAlt                   : UDINT;
+  blDiagnoseGueltig                   : BOOL;
   wlAusgaengeUmrichter                : WORD; // Ausgangssignale fuer _Steuerwort, im Normalzyklus aus wpAusgaengeUmrichter
   uilSchreibeUeberCoe                 : UINT;
   uilSchreibeUeberCoeTouchProbe       : UINT;
@@ -309,13 +314,22 @@ END_VAR
 /////////////////////////////////////////////////////////////////////////////////////////
 /////////////////////////////////////////////////////////////////////////////////////////
 
+// Unbelegte Instanz (keine Antriebsinformationen / keine Stationsnummer): Defaults nur einmal setzen, nicht jeden Zyklus
 IF NOT __ISVALIDREF(ppAntriebsInformationen) OR stStationsNummern.NummerSPS = 0 THEN
-  Defaults();
-  _Steuerwort();
+  IF NOT blUnbenutztDefaultsGesetzt THEN
+    Defaults();
+    _Steuerwort();
+    blUnbenutztDefaultsGesetzt := TRUE;
+  END_IF
   RETURN;
 END_IF
+blUnbenutztDefaultsGesetzt := FALSE;
+// Dummy-Achse 65 (Antriebe ohne echte Achse): Defaults nur einmal, danach nur noch fertig melden
 IF ppAntriebsInformationen.wAchsID = 65 THEN
-  Defaults();
+  IF NOT blDummyDefaultsGesetzt THEN
+    Defaults();
+    blDummyDefaultsGesetzt := TRUE;
+  END_IF
   bpFehler := FALSE;
   bpDone := TRUE;
   RETURN;
@@ -372,7 +386,8 @@ END_IF
 // Pruefen ob S277 Bit 11 auf 1 gesetzt wurde (Wichtig für Firmware 0612 beim referenzieren)
 IF blS277PruefungNotwendig AND Job.tonlMmiOk.Q THEN
   PruefeFirmwareReferenzBit();
-ELSE
+ELSIF l_fb_CoeS277Lesen.o_b_Busy OR l_fb_CoeS277Lesen.o_b_Done THEN
+  // Nur zuruecksetzen, solange der FB noch beschaeftigt ist bzw. Done meldet, im Ruhezustand nicht jeden Zyklus aufrufen
   l_fb_CoeS277Lesen( i_b_Execute   := FALSE );
 END_IF
 

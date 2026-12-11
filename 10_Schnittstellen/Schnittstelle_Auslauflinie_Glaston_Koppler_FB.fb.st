@@ -64,6 +64,7 @@ VAR
 
   // STRING
   strScheibenID  : STRING;
+  fbSb           : StringBuilder_FB; // ID-Text ohne CONCAT (Aktion Auswertung)
 
   // STRUCT
   stlAuftragsdatenLeer : Schnittstelle_Auftragsdaten_ST; // Leere Auftragsdaten zum Loeschen beim Reset

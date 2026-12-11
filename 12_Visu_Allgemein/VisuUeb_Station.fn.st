@@ -17,6 +17,7 @@ VAR_INPUT
   bReferenzRelevant : BOOL := TRUE; // FALSE: Station hat keine referenzierbaren Achsen (z.B. Faecherwagen)
 END_VAR
 VAR
+  fbSb         : StringBuilder_FB; // ohne CONCAT
   bDeaktiviert : BOOL;
 END_VAR
 stKarte.sTitel := sTitel;
@@ -65,7 +66,9 @@ END_IF
 IF bDeaktiviert THEN
   stKarte.sFunktion := '-';
 ELSIF stBP.bFehler THEN
-  stKarte.sFunktion := CONCAT('Fehlernummer ', WORD_TO_STRING(stBP.wFehlerNummer));
+  fbSb.Init( ADR( stKarte.sFunktion ), SIZEOF( stKarte.sFunktion ) );
+  fbSb.AddText( 'Fehlernummer ' );
+  fbSb.AddUDINT( stBP.wFehlerNummer );
 ELSIF stBP.bAnlegen THEN                      stKarte.sFunktion := 'Anlegen';
 ELSIF stBP.bAbnehmen THEN                     stKarte.sFunktion := 'Abnehmen';
 ELSIF stBP.bEintransport[cWAND_1] THEN        stKarte.sFunktion := 'Eintransport';

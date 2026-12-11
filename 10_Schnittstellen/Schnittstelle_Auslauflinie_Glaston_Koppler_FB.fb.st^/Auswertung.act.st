@@ -20,12 +20,13 @@ SysMemCpy( ADR( aOutByteLadeID ), ADR( out_awSenderLadeID ), SIZEOF( aOutByteLad
    - Anzeige der ID ins ASCII- Format
      => Visualisierung
 *)
-IF ( bpDatenformatASCII ) THEN
+IF ( bpDatenformatASCII ) AND VISU_VARS.bgVisuAktiv THEN // nur fuer die Visu
 
-  strScheibenID := ' ID: ';
-
+  // ID-Text ohne CONCAT (StringBuilder_FB)
+  fbSb.Init( ADR( strScheibenID ), SIZEOF( strScheibenID ) );
+  fbSb.AddText( ' ID: ' );
   FOR ilIndex := 0 TO 15 DO
-    strScheibenID := CONCAT( STR1 := strScheibenID, STR2 := ascii[aOutByteLadeID[ilIndex]] );
+    fbSb.AddText( ascii[aOutByteLadeID[ilIndex]] );
   END_FOR
 
 END_IF

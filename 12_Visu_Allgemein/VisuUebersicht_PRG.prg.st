@@ -24,15 +24,19 @@ VAR
   rQuerMax      : REAL;
   bDummy        : BOOL;
   wIdx          : WORD;
-  sNr           : STRING(5);
+  fbSb          : StringBuilder_FB; // Texte ohne CONCAT
 END_VAR
 // *************************************************************************************************
 // DATENAUFBEREITUNG FUER DIE VISU "Anlagenuebersicht"
 // - Visu verwendet ausschliesslich die Variablen aus VISU_UEBERSICHT (Texte, Farben, Pixel)
+// - Nur wenn eine Visu aktiv ist (VISU_VARS.bgVisuAktiv, s. SlowTask), sonst keine Rechenzeit
 // *************************************************************************************************
+IF NOT VISU_VARS.bgVisuAktiv THEN
+  RETURN;
+END_IF
+
 bBlink  := Global_Vars.gbFlashbit05sec;
-bLernen := VISU_UEBERSICHT.bSkalierungNeuLernen;
-VISU_UEBERSICHT.bSkalierungNeuLernen := FALSE;
+bLernen := VisuTaster.fbSkalierungNeuLernen.Abholen(); // Klick erfasst in VisuTaster (Main)
 
 // -------------------------------------------------------------------------------------------
 // KOPFZEILE
@@ -51,15 +55,17 @@ bDummy := VisuUeb_Lampe(stLampe := VISU_UEBERSICHT.stSK4,            sText := SE
 FOR wIdx := 1 TO VISU_UEBERSICHT.cMAX_TUEREN DO
   VISU_UEBERSICHT.abTuerVorhanden[wIdx] := (wIdx >= Stations_Konfig.cERSTE_TUER) AND (wIdx <= Stations_Konfig.cLETZTE_TUER);
   IF VISU_UEBERSICHT.abTuerVorhanden[wIdx] THEN
-    sNr := WORD_TO_STRING(wIdx);
+    fbSb.Init( ADR( VISU_UEBERSICHT.astTuer[wIdx].sText ), SIZEOF( VISU_UEBERSICHT.astTuer[wIdx].sText ) );
+    fbSb.AddText( 'Tür ' );
+    fbSb.AddUDINT( wIdx );
     IF Globale_Bausteine.aTuer[wIdx].bpStatusTuerNichtGeschlossen THEN
-      VISU_UEBERSICHT.astTuer[wIdx].sText   := CONCAT(CONCAT('Tür ', sNr), ' offen');
+      fbSb.AddText( ' offen' );
       VISU_UEBERSICHT.astTuer[wIdx].dwFarbe := VISU_UEBERSICHT.cFARBE_ROT;
     ELSIF Globale_Bausteine.aTuer[wIdx].bpAnforderungZumTuerOffnenGestellt THEN
-      VISU_UEBERSICHT.astTuer[wIdx].sText   := CONCAT(CONCAT('Tür ', sNr), ' Anford.');
+      fbSb.AddText( ' Anford.' );
       VISU_UEBERSICHT.astTuer[wIdx].dwFarbe := SEL(bBlink, VISU_UEBERSICHT.cFARBE_GRAU, VISU_UEBERSICHT.cFARBE_ORANGE);
     ELSE
-      VISU_UEBERSICHT.astTuer[wIdx].sText   := CONCAT(CONCAT('Tür ', sNr), ' zu');
+      fbSb.AddText( ' zu' );
       VISU_UEBERSICHT.astTuer[wIdx].dwFarbe := VISU_UEBERSICHT.cFARBE_GRUEN;
     END_IF
   END_IF
@@ -69,15 +75,17 @@ END_FOR
 FOR wIdx := 1 TO VISU_UEBERSICHT.cMAX_DURCHGAENGE DO
   VISU_UEBERSICHT.abDurchgangVorhanden[wIdx] := (wIdx >= Stations_Konfig.cERSTER_DURCHGANG) AND (wIdx <= Stations_Konfig.cLETZTER_DURCHGANG);
   IF VISU_UEBERSICHT.abDurchgangVorhanden[wIdx] THEN
-    sNr := WORD_TO_STRING(wIdx);
+    fbSb.Init( ADR( VISU_UEBERSICHT.astDurchgang[wIdx].sText ), SIZEOF( VISU_UEBERSICHT.astDurchgang[wIdx].sText ) );
+    fbSb.AddText( 'Durchgang ' );
+    fbSb.AddUDINT( wIdx );
     IF Globale_Bausteine.aDurchgang[wIdx].bpStatusDurchgangNichtGeschlossen THEN
-      VISU_UEBERSICHT.astDurchgang[wIdx].sText   := CONCAT(CONCAT('Durchgang ', sNr), ' offen');
+      fbSb.AddText( ' offen' );
       VISU_UEBERSICHT.astDurchgang[wIdx].dwFarbe := VISU_UEBERSICHT.cFARBE_ROT;
     ELSIF Globale_Bausteine.aDurchgang[wIdx].bpAnforderungZumDurchgangOffnenGestellt THEN
-      VISU_UEBERSICHT.astDurchgang[wIdx].sText   := CONCAT(CONCAT('Durchgang ', sNr), ' Anf.');
+      fbSb.AddText( ' Anf.' );
       VISU_UEBERSICHT.astDurchgang[wIdx].dwFarbe := SEL(bBlink, VISU_UEBERSICHT.cFARBE_GRAU, VISU_UEBERSICHT.cFARBE_ORANGE);
     ELSE
-      VISU_UEBERSICHT.astDurchgang[wIdx].sText   := CONCAT(CONCAT('Durchgang ', sNr), ' zu');
+      fbSb.AddText( ' zu' );
       VISU_UEBERSICHT.astDurchgang[wIdx].dwFarbe := VISU_UEBERSICHT.cFARBE_GRUEN;
     END_IF
   END_IF
@@ -125,12 +133,36 @@ FOR wIdx := 201 TO 208 DO
 
   // Anlegetisch: Messachse, Anschlag, Hubrahmen, Ampel
   IF wIdx = 201 OR wIdx = 205 THEN
-    pKarte^.sInfo1 := VisuUeb_MmText(sPrefix := 'Messachse ', rWert := abgStationsstatusVisu[wIdx].rMessachseIstPos);
+    fbSb.Init( ADR( pKarte^.sInfo1 ), SIZEOF( pKarte^.sInfo1 ) );
+    fbSb.AddText( 'Messachse ' );
+    fbSb.AddFix( abgStationsstatusVisu[wIdx].rMessachseIstPos, 0 );
+    fbSb.AddText( ' mm' );
     pKarte^.dwInfo1Farbe := SEL(abgStationsstatusVisu[wIdx].bMessachseFehler, VISU_UEBERSICHT.cFARBE_TEXT, VISU_UEBERSICHT.cFARBE_ROT);
-    pKarte^.sInfo2 := CONCAT(CONCAT('Anschlag ', SEL(abgStationsstatusVisu[wIdx].bAnschlagSensorAusgefahren, SEL(abgStationsstatusVisu[wIdx].bAnschlagSensorEingefahren, '?', 'unten'), 'oben')),
-                             CONCAT(' | Hubrahmen ', SEL(abgStationsstatusVisu[wIdx].bHubpaletteSensorAusgefahren, SEL(abgStationsstatusVisu[wIdx].bHubpaletteSensorEingefahren, '?', 'unten'), 'oben')));
+    fbSb.Init( ADR( pKarte^.sInfo2 ), SIZEOF( pKarte^.sInfo2 ) );
+    fbSb.AddText( 'Anschlag ' );
+    IF abgStationsstatusVisu[wIdx].bAnschlagSensorAusgefahren THEN
+      fbSb.AddText( 'oben' );
+    ELSIF abgStationsstatusVisu[wIdx].bAnschlagSensorEingefahren THEN
+      fbSb.AddText( 'unten' );
+    ELSE
+      fbSb.AddText( '?' );
+    END_IF
+    fbSb.AddText( ' | Hubrahmen ' );
+    IF abgStationsstatusVisu[wIdx].bHubpaletteSensorAusgefahren THEN
+      fbSb.AddText( 'oben' );
+    ELSIF abgStationsstatusVisu[wIdx].bHubpaletteSensorEingefahren THEN
+      fbSb.AddText( 'unten' );
+    ELSE
+      fbSb.AddText( '?' );
+    END_IF
     pKarte^.dwInfo2Farbe := SEL(abgStationsstatusVisu[wIdx].bAnschlagFehler OR abgStationsstatusVisu[wIdx].bHubpaletteFehler, VISU_UEBERSICHT.cFARBE_TEXT, VISU_UEBERSICHT.cFARBE_ROT);
-    pKarte^.sInfo3 := CONCAT('Ampel ', SEL(abgStationsstatusVisu[wIdx].bAmpelRot, SEL(abgStationsstatusVisu[wIdx].bAmpelGruen, 'aus', 'grün'), 'rot'));
+    IF abgStationsstatusVisu[wIdx].bAmpelRot THEN
+      pKarte^.sInfo3 := 'Ampel rot';
+    ELSIF abgStationsstatusVisu[wIdx].bAmpelGruen THEN
+      pKarte^.sInfo3 := 'Ampel grün';
+    ELSE
+      pKarte^.sInfo3 := 'Ampel aus';
+    END_IF
   END_IF
 END_FOR
 
@@ -144,7 +176,12 @@ CASE abgStationsstatusVisu[206].epKippStatus OF
   Kippen_EN.eKippen_Fehler:            sKipp := 'FEHLER';
   ELSE                                   sKipp := 'Zwischenpos.';
 END_CASE
-VISU_UEBERSICHT.st206.sInfo1 := CONCAT(CONCAT('Kippen ', sKipp), VisuUeb_MmText(sPrefix := '  (', rWert := abgStationsstatusVisu[206].rKippenIstPos, sEinheit := ')'));
+fbSb.Init( ADR( VISU_UEBERSICHT.st206.sInfo1 ), SIZEOF( VISU_UEBERSICHT.st206.sInfo1 ) );
+fbSb.AddText( 'Kippen ' );
+fbSb.AddText( sKipp );
+fbSb.AddText( '  (' );
+fbSb.AddFix( abgStationsstatusVisu[206].rKippenIstPos, 0 );
+fbSb.AddText( ')' );
 VISU_UEBERSICHT.st206.dwInfo1Farbe := SEL(abgStationsstatusVisu[206].bKippenFehler OR NOT abgStationsstatusVisu[206].bKippenAntriebReferenziert, VISU_UEBERSICHT.cFARBE_TEXT, VISU_UEBERSICHT.cFARBE_ROT);
 VISU_UEBERSICHT.st206.sInfo2 := SEL(abgStationsstatusVisu[206].bKippenMinEndschalter OR abgStationsstatusVisu[206].bKippenMaxEndschalter, 'Endschalter frei', 'ENDSCHALTER BELEGT');
 VISU_UEBERSICHT.st206.dwInfo2Farbe := SEL(abgStationsstatusVisu[206].bKippenMinEndschalter OR abgStationsstatusVisu[206].bKippenMaxEndschalter, VISU_UEBERSICHT.cFARBE_TEXT, VISU_UEBERSICHT.cFARBE_ROT);
@@ -157,16 +194,36 @@ CASE abgStationsstatusVisu[207].epDrehIstPosition OF
   Drehen_EN.eDrehPosition270Grad: sDreh := '270°';
   ELSE                              sDreh := 'Zwischenpos.';
 END_CASE
-VISU_UEBERSICHT.st207.sInfo1 := CONCAT(CONCAT('Drehen ', sDreh), VisuUeb_MmText(sPrefix := '  (', rWert := abgStationsstatusVisu[207].rDrehenIstPos, sEinheit := ')'));
+fbSb.Init( ADR( VISU_UEBERSICHT.st207.sInfo1 ), SIZEOF( VISU_UEBERSICHT.st207.sInfo1 ) );
+fbSb.AddText( 'Drehen ' );
+fbSb.AddText( sDreh );
+fbSb.AddText( '  (' );
+fbSb.AddFix( abgStationsstatusVisu[207].rDrehenIstPos, 0 );
+fbSb.AddText( ')' );
 VISU_UEBERSICHT.st207.dwInfo1Farbe := SEL(abgStationsstatusVisu[207].bDrehenFehler OR NOT abgStationsstatusVisu[207].bDrehenAntriebReferenziert, VISU_UEBERSICHT.cFARBE_TEXT, VISU_UEBERSICHT.cFARBE_ROT);
-VISU_UEBERSICHT.st207.sInfo2 := CONCAT('Arretierung ', SEL(abgStationsstatusVisu[207].bDrehenArretierungAusgefahren, SEL(abgStationsstatusVisu[207].bDrehenArretierungEingefahren, '?', 'eingefahren'), 'ausgefahren'));
+IF abgStationsstatusVisu[207].bDrehenArretierungAusgefahren THEN
+  VISU_UEBERSICHT.st207.sInfo2 := 'Arretierung ausgefahren';
+ELSIF abgStationsstatusVisu[207].bDrehenArretierungEingefahren THEN
+  VISU_UEBERSICHT.st207.sInfo2 := 'Arretierung eingefahren';
+ELSE
+  VISU_UEBERSICHT.st207.sInfo2 := 'Arretierung ?';
+END_IF
 VISU_UEBERSICHT.st207.sInfo3 := SEL(EV_ToPLC_b207_geschlossen, 'Durchfassperre 208 OFFEN', 'Durchfassperre 208 zu');
 VISU_UEBERSICHT.st207.dwInfo3Farbe := SEL(EV_ToPLC_b207_geschlossen, VISU_UEBERSICHT.cFARBE_ROT, VISU_UEBERSICHT.cFARBE_TEXT);
 
 // [208] Anlegewand
-VISU_UEBERSICHT.st208.sInfo1 := VisuUeb_MmText(sPrefix := 'Messachse ', rWert := abgStationsstatusVisu[208].rMessachseIstPos);
+fbSb.Init( ADR( VISU_UEBERSICHT.st208.sInfo1 ), SIZEOF( VISU_UEBERSICHT.st208.sInfo1 ) );
+fbSb.AddText( 'Messachse ' );
+fbSb.AddFix( abgStationsstatusVisu[208].rMessachseIstPos, 0 );
+fbSb.AddText( ' mm' );
 VISU_UEBERSICHT.st208.dwInfo1Farbe := SEL(abgStationsstatusVisu[208].bMessachseFehler, VISU_UEBERSICHT.cFARBE_TEXT, VISU_UEBERSICHT.cFARBE_ROT);
-VISU_UEBERSICHT.st208.sInfo2 := CONCAT('Ampel ', SEL(abgStationsstatusVisu[208].bAmpelRot, SEL(abgStationsstatusVisu[208].bAmpelGruen, 'aus', 'grün'), 'rot'));
+IF abgStationsstatusVisu[208].bAmpelRot THEN
+  VISU_UEBERSICHT.st208.sInfo2 := 'Ampel rot';
+ELSIF abgStationsstatusVisu[208].bAmpelGruen THEN
+  VISU_UEBERSICHT.st208.sInfo2 := 'Ampel grün';
+ELSE
+  VISU_UEBERSICHT.st208.sInfo2 := 'Ampel aus';
+END_IF
 
 // [101] / [102] Shuttle
 // Beide Querfahrten gehoeren zum selben Koordinatensystem: gemeinsamer Darstellungsbereich,
@@ -203,7 +260,13 @@ FOR wIdx := 101 TO 102 DO
     ELSE                                   sKipp := 'Kippen Zwischenpos.';
   END_CASE
   IF ( Globale_Bausteine.aShuttle[wIdx].Kippen.bpAktivieren ) THEN
-    pKarte^.sInfo1 := CONCAT(sKipp, SEL(abgStationsstatusVisu[wIdx].bGeblaeseLaeuft[1], ' | Gebläse aus', ' | Gebläse EIN'));
+    fbSb.Init( ADR( pKarte^.sInfo1 ), SIZEOF( pKarte^.sInfo1 ) );
+    fbSb.AddText( sKipp );
+    IF abgStationsstatusVisu[wIdx].bGeblaeseLaeuft[1] THEN
+      fbSb.AddText( ' | Gebläse EIN' );
+    ELSE
+      fbSb.AddText( ' | Gebläse aus' );
+    END_IF
   ELSE
     pKarte^.sInfo1 := SEL(abgStationsstatusVisu[wIdx].bGeblaeseLaeuft[1], 'Gebläse aus', 'Gebläse EIN');
   END_IF
@@ -270,7 +333,10 @@ FOR wIdx := 151 TO 152 DO
                  rSkalaMin       := 0.0,
                  rSkalaMax       := 0.0);
   pKarte^.sInfo2 := pAchse^.sIstPos;
-  pKarte^.sInfo3 := CONCAT(CONCAT(pAchse^.sZielPos, '   '), pAchse^.sSpeed);
+  fbSb.Init( ADR( pKarte^.sInfo3 ), SIZEOF( pKarte^.sInfo3 ) );
+  fbSb.AddText( pAchse^.sZielPos );
+  fbSb.AddText( '   ' );
+  fbSb.AddText( pAchse^.sSpeed );
 END_FOR
 
 // [301] - [305] Faecherwagen
@@ -282,11 +348,24 @@ FOR wIdx := 301 TO 305 DO
     304: pKarte := ADR(VISU_UEBERSICHT.st304);
     305: pKarte := ADR(VISU_UEBERSICHT.st305);
   END_CASE
-  sTitel := CONCAT(WORD_TO_STRING(wIdx), '  Fächerwagen');
+  fbSb.Init( ADR( sTitel ), SIZEOF( sTitel ) );
+  fbSb.AddUDINT( wIdx );
+  fbSb.AddText( '  Fächerwagen' );
   IF VisuUeb_Station(stBP := StationBasisParameter.starrFaecherwagenBasisParameter[wIdx], stKarte := pKarte^, sTitel := sTitel, bBlink := bBlink, bReferenzRelevant := FALSE,
                       bGlasZusatz := VISU_VARS.astgFaecherwagenstatusVisu[wIdx].bStatusStationInBeladePosition) THEN wAnzStoerung := wAnzStoerung + 1; END_IF
-  pKarte^.sInfo1 := CONCAT(SEL(VISU_VARS.astgFaecherwagenstatusVisu[wIdx].bWagenErkannt, 'Kein Fächerwagen', 'Fächerwagen vorhanden'),
-                           SEL(VISU_VARS.astgFaecherwagenstatusVisu[wIdx].bRolltorUnten, SEL(VISU_VARS.astgFaecherwagenstatusVisu[wIdx].bRolltorOben, ' | Rolltor ?', ' | Rolltor oben'), ' | Rolltor unten'));
+  fbSb.Init( ADR( pKarte^.sInfo1 ), SIZEOF( pKarte^.sInfo1 ) );
+  IF VISU_VARS.astgFaecherwagenstatusVisu[wIdx].bWagenErkannt THEN
+    fbSb.AddText( 'Fächerwagen vorhanden' );
+  ELSE
+    fbSb.AddText( 'Kein Fächerwagen' );
+  END_IF
+  IF VISU_VARS.astgFaecherwagenstatusVisu[wIdx].bRolltorUnten THEN
+    fbSb.AddText( ' | Rolltor unten' );
+  ELSIF VISU_VARS.astgFaecherwagenstatusVisu[wIdx].bRolltorOben THEN
+    fbSb.AddText( ' | Rolltor oben' );
+  ELSE
+    fbSb.AddText( ' | Rolltor ?' );
+  END_IF
   pKarte^.dwInfo1Farbe := VISU_UEBERSICHT.cFARBE_TEXT;
   IF VISU_VARS.astgFaecherwagenstatusVisu[wIdx].bAuftragAktiv THEN
     pKarte^.sInfo2 := 'Ein-/Ausschleusen aktiv';
@@ -302,7 +381,13 @@ END_FOR
 // -------------------------------------------------------------------------------------------
 bStoerung := wAnzStoerung > 0;
 IF bStoerung THEN
-  VISU_UEBERSICHT.sStoerungen       := CONCAT(WORD_TO_STRING(wAnzStoerung), SEL(wAnzStoerung = 1, ' Stationen in Störung', ' Station in Störung'));
+  fbSb.Init( ADR( VISU_UEBERSICHT.sStoerungen ), SIZEOF( VISU_UEBERSICHT.sStoerungen ) );
+  fbSb.AddUDINT( wAnzStoerung );
+  IF ( wAnzStoerung = 1 ) THEN
+    fbSb.AddText( ' Station in Störung' );
+  ELSE
+    fbSb.AddText( ' Stationen in Störung' );
+  END_IF
   VISU_UEBERSICHT.dwStoerungenFarbe := SEL(bBlink, 16#FFA83232, VISU_UEBERSICHT.cFARBE_ROT);
 ELSE
   VISU_UEBERSICHT.sStoerungen       := 'Keine Störung';

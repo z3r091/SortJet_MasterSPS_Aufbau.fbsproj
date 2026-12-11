@@ -73,14 +73,6 @@ VAR_GLOBAL
   sLetzterAuftrag      : STRING(120) := 'Zuletzt gesendet: -';
 
   // Beschriftungen
-  sLblStationen        : STRING(40) := 'STATIONEN';
-  sLblShuttles         : STRING(40) := 'SHUTTLES';
-  sLblTS               : STRING(40) := 'TRANSFERSHUTTLES';
-  sLblSysCheck         : STRING(40) := 'SYSTEMCHECK';
-  sLblAuftraege        : STRING(40) := 'AUFTRÄGE';
-  sLblLogger           : STRING(60) := 'SCHRITTKETTEN-LOGGER   (Zeile 0 = neuester Schritt)';
-  sLblQuitt            : STRING(40) := 'SCHEIBEN-QUITTIERUNG';
-  sLblWatchIO          : STRING(40) := 'WATCHIO & FEHLER';
 END_VAR
 
 VAR_GLOBAL CONSTANT
